@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "comparison_interpretation": "architecture_pretraining_bundle_comparison_not_architecture_only",
+  "network_download_allowed": false,
+  "models": {
+    "deeplabv3_resnet50": {
+      "bundle_label": "torchvision DeepLabV3 ResNet-50 with ImageNet-1K V1 backbone",
+      "encoder_pretraining": "ImageNet-1K V1 classification",
+      "decoder_initialization": "fresh_seeded_three_class_head",
+      "files": [
+        {
+          "role": "resnet50_imagenet1k_v1",
+          "path": "/home/choi/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth",
+          "size_bytes": 102530333,
+          "sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a"
+        }
+      ]
+    },
+    "segformer_mit_b3": {
+      "bundle_label": "NVIDIA SegFormer MiT-B3 encoder from ADE20K-finetuned SegFormer-B3",
+      "repository_id": "nvidia/segformer-b3-finetuned-ade-512-512",
+      "revision": "a820c29fc1e53723079d94ca0e09a14d2657fae6",
+      "encoder_pretraining": "ImageNet pretraining followed by ADE20K semantic-segmentation fine-tuning",
+      "decoder_initialization": "ADE20K_finetuned_decoder_features_plus_fresh_seeded_three_class_classifier",
+      "disclosure": "This is not a pure ImageNet-only architecture comparison; model-family results compare architecture-pretraining bundles.",
+      "files": [
+        {
+          "role": "segformer_b3_config",
+          "path": "/home/choi/.cache/huggingface/hub/models--nvidia--segformer-b3-finetuned-ade-512-512/blobs/d7a69e5f619b5f31ab62f7aca127d293adb4ff86",
+          "size_bytes": 6886,
+          "sha256": "584a43ba145025239709d377404311f3ca4f4633e122b0266047106907557ccc"
+        },
+        {
+          "role": "segformer_b3_pytorch_model",
+          "path": "/home/choi/.cache/huggingface/hub/models--nvidia--segformer-b3-finetuned-ade-512-512/blobs/31d778ef37ffcb5fad6f8d4a41a6cb15e0f1eafac38077e5ba3aa7a5b55b5c33",
+          "size_bytes": 189607929,
+          "sha256": "31d778ef37ffcb5fad6f8d4a41a6cb15e0f1eafac38077e5ba3aa7a5b55b5c33"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,110 @@
+contract_id: nia_spatter_sensor_labels_v1
+status: frozen_for_framework_implementation
+source_policy:
+  raw_json_is_immutable: true
+  raw_spatter_type_is_authoritative: true
+  corrections_are_never_written_to_raw_json: true
+  audit_report: artifacts/audit/g2_label_audit.json
+  audit_report_sha256: 43c8cbdc1c1dfd76f407fbd8dbc424cc4293be2eb76fabeae30fb2349df724e2
+  eligibility_manifest: manifests/g2_eligibility.csv.gz
+  eligibility_manifest_sha256: da06d95f13f6c594e2c0154a12bb7354bc9824fdd1aa2f62da0dabe0a97e4340
+  full_mask_audit: artifacts/audit/g2_mask_validation.json
+  full_mask_audit_sha256: 9d2939e17e062e25159a9d1843728323dfc8df13950b606915ffc0a9fe239396
+  final_pair_targets: manifests/g2_pair_targets.csv.gz
+  final_pair_targets_sha256: 03e236d3baeb076b3b9e3e6163019149f6801fce5e3816b4c11acba1002511c9
+  final_target_audit: artifacts/audit/g2_final_targets.json
+  final_target_audit_sha256: 4e73d1ff330e73771143988b904257329a84a6fc86d56a620e1662624ad94509
+
+tasks:
+  rgb_primary:
+    name: distance_defined_spatter_segmentation
+    sensor: RGB
+    classes:
+      0: valid_background
+      1: distance_normal_spatter
+      2: distance_abnormal_spatter
+      255: ignore
+    operational_definition:
+      normal: spatter_distance <= 400 px
+      abnormal: spatter_distance > 400 px
+    target_source: spatter_annotations[].spatter_type
+    threshold_qc_source: annotations_auto[].spatter_distance
+    boundary_policy:
+      main: retain_raw_spatter_type
+      sensitivity_1: reclassify raw type2 at recorded distance 400 as normal
+      sensitivity_2: ignore objects at recorded distance 400
+  ir_secondary:
+    name: temperature_defined_spatter_segmentation
+    sensor: IR
+    classes:
+      0: valid_background
+      1: temperature_normal_spatter
+      2: temperature_abnormal_spatter
+      255: ignore
+    operational_definition:
+      normal: spatter_temp < 200 degC
+      abnormal: spatter_temp >= 200 degC
+    target_source: spatter_annotations[].spatter_type
+    threshold_qc_source: annotations_auto[].spatter_temp
+  paired_phenotype:
+    semantics: separate_sensor_abnormal_presence_bits
+    values: ["00", "10", "01", "11"]
+    common_spatial_ground_truth: false
+    event_derivation: source_resolution_post_ignore_sensor_mask_contains_class_2_pixels
+    raw_object_presence_use: annotation_qc_only
+
+geometry:
+  raw_coordinates: normalized_xy
+  raw_domain: [0.0, 1.0]
+  out_of_fov_policy: sutherland_hodgman_clip_to_unit_square
+  primary_pixel_conversion:
+    x: round(x * (width - 1))
+    y: round(y * (height - 1))
+  coordinate_sensitivity:
+    x: floor(x * width), clipped to [0, width-1]
+    y: floor(y * height), clipped to [0, height-1]
+    rationale: official documents do not specify the inverse-normalization rounding rule
+  polygon_fill: pillow_inclusive_polygon
+  valid_polygon:
+    minimum_points: 3
+    finite_coordinates_required: true
+    positive_area_required: true
+    self_intersection_allowed: false
+  annotation_protocol_deviation:
+    valid_three_point_polygons: retain_and_flag
+  invalid_polygon_policy: exclude_affected_sensor_frame
+
+overlap:
+  same_class: union
+  cross_class: exclude_affected_sensor_frame
+  weld_zone:
+    raster_value: 255
+    priority: ignore_wins
+    affected_frame_policy: retain
+  deterministic_priority: [ignore_255, abnormal_2, normal_1, background_0]
+
+eligibility:
+  sensor_specific: true
+  rgb_primary_column: rgb_primary_eligible
+  ir_secondary_column: ir_secondary_eligible
+  paired_column: paired_phenotype_eligible
+  source_identity_conflict: exclude_affected_sensor_frame_and_paired_analysis
+  source_creation_time_conflict_only: retain_filename_and_archive_identity
+  official_ir_exact_content_duplicate:
+    main_w_disjoint: retain_because_duplicates_remain_within_W_and_fold
+    official_split_sensitivity: exclude_flagged_validation_items
+
+resize:
+  mask_interpolation: nearest
+  ignore_value_must_be_preserved: true
+  candidate_512x512_is_final: false
+  candidate_512x512_lost_objects:
+    RGB: 122
+    IR: 5
+  requirement_before_training_resolution_freeze: audit_object_survival_at_each_candidate_resolution
+
+excluded_uses:
+  weld_progress_as_confirmatory_target: true
+  weld_progress_as_model_input: true
+  rgb_and_ir_masks_as_one_common_ground_truth: true
+  ir_type2_as_long_range_label: true

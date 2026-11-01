@@ -1,0 +1,148 @@
+schema_version: '1.0'
+optimizer_updates: 10000
+budget_freeze_source: post_result_model_replication_user_authorized_20260927
+data:
+  width: 640
+  height: 480
+  rgb_mean:
+  - 0.485
+  - 0.456
+  - 0.406
+  rgb_std:
+  - 0.229
+  - 0.224
+  - 0.225
+  ir_mean:
+  - 0.5
+  - 0.5
+  - 0.5
+  ir_std:
+  - 0.25
+  - 0.25
+  - 0.25
+  horizontal_flip_probability: 0.5
+  rgb_brightness_jitter: 0.1
+  rgb_contrast_jitter: 0.1
+  mask_interpolation: nearest
+  ir_geometry: native_640x480_identity_then_shared_flip
+model:
+  name: unet_resnet50
+  backbone_initialization: imagenet1k_encoder_only_hash_verified
+  num_classes: 3
+  auxiliary_head: false
+  fresh_decoder: true
+training:
+  batch_size: 16
+  evaluation_batch_size: 16
+  num_workers: 4
+  optimizer: adamw
+  learning_rate: 0.0001
+  weight_decay: 0.0001
+  scheduler: polynomial
+  scheduler_horizon_updates: 10000
+  polynomial_power: 0.9
+  gradient_accumulation_steps: 1
+  gradient_clip_norm: 1.0
+  precision: bfloat16
+  log_interval_updates: 50
+  deterministic_algorithms: true
+  deterministic_algorithms_warn_only: true
+  drop_last: true
+  sampler_namespace_leakage: nia_spatter_p1t_matched_pool_v2_a2
+  sampler_namespace_corrected: nia_spatter_p2_paired_v1
+loss:
+  name: safe_cross_entropy_plus_soft_dice
+  class_weight_policy: fixed_uniform
+  ignore_index: 255
+  cross_entropy_weight: 1.0
+  dice_weight: 1.0
+  class_weights:
+  - 1.0
+  - 1.0
+  - 1.0
+checkpoint:
+  rule: fixed_update_terminal_checkpoint
+  resume: false
+  warm_start: false
+  selection_metric: null
+  early_stopping: false
+validation:
+  source: permanent_development_12w_paired
+  timing: terminal_only
+  checkpoint_selection: false
+  include_in_confirmatory_estimate: false
+evaluation:
+  timing: terminal_checkpoint_only
+  primary: W_macro_pooled_RGB_distance_abnormal_IoU_on_reference_positive_W
+  save_per_w_confusion: true
+  decision_status: FROZEN
+  component:
+    connectivity: 8
+    matching: Hungarian_minimum_centroid_distance_then_filter_by_tolerance
+    primary_tolerance_px: 10
+    tolerance_sensitivity_px:
+    - 5
+    - 20
+    overlap_matching_rule: reference_component_has_at_least_one_predicted_overlap_pixel
+    component_recall_rule: reference_component_has_any_valid_predicted_overlap
+    zero_positive_burden: predicted_components_per_1000_frames
+  size_strata:
+    fit_partition: none_result_independent_fixed_candidate
+    source_measure: raster_component_area_pixels_at_640x480
+    bins_inclusive_pixels:
+    - name: tiny
+      minimum: 1
+      maximum: 4
+    - name: small
+      minimum: 5
+      maximum: 16
+    - name: medium
+      minimum: 17
+      maximum: 64
+    - name: large
+      minimum: 65
+      maximum: null
+  frame_event:
+    target: valid_mask_contains_class_2
+    score: max_class_2_softmax_probability_over_valid_pixels
+    threshold_fit_partition: permanent_development_monitor_only
+    threshold_rule: maximize_W_balanced_F1
+    threshold_balance: inverse_frame_count_per_W_then_pooled_F1
+    threshold_tie_breaker: higher_threshold
+    pr_auc_aggregation: W_macro
+  undefined_endpoints:
+    eligibility_basis: reference_support_only_never_prediction_or_score
+    positive_W_precision_zero_denominator: set_to_0
+    class_macro_empty_reference_class: exclude_class_from_within_W_macro
+    size_stratum_zero_reference: report_null_and_omit_W_with_explicit_reason
+    zero_positive_burden_support: reference_zero_W_only
+    seed_rule: include_W_only_if_endpoint_defined_for_all_three_seeds
+    paired_support_rule: require_identical_defined_W_support_no_intersection
+    omission_rule: only_mathematically_undefined_values_report_every_omission
+    insufficient_cluster_rule: mark_sensitivity_UNAVAILABLE_do_not_abort_family
+  statistics:
+    seed_first_within_W: true
+    bootstrap_unit: W
+    bootstrap_replicates: 10000
+    bootstrap_seed: 20260804
+    bootstrap_resampling_order: seed_mean_within_W_then_resample_W
+    paired_analysis: sign_and_sign_flip_permutation
+    permutation_replicates: 100000
+    permutation_seed: 20260805
+    design_cell_cluster_sensitivity: true
+    design_cell_cluster_unit: design_cell
+    multiplicity_adjustment: Holm
+    secondary_holm_family: []
+    primary_holm_family:
+    - segformer_b0:adjacent_minus_w_excluded
+    - segformer_b0:adjacent_minus_embargo_1000ms
+    - segformer_b0:embargo_1000ms_minus_w_excluded
+    - unet_resnet50:adjacent_minus_w_excluded
+    - unet_resnet50:adjacent_minus_embargo_1000ms
+    - unet_resnet50:embargo_1000ms_minus_w_excluded
+  efficiency:
+    synthetic_input_only: true
+    inference_batch_size: 1
+    warmup_iterations: 100
+    measured_iterations: 1000
+    synchronize_each_iteration: true

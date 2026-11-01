@@ -1,0 +1,176 @@
+contract_id: nia_process_environment_metadata_v1
+status: frozen_for_protocol_implementation
+
+population:
+  rgb_ir_pairs: 68844
+  paired_eligible_pairs: 68505
+  work_groups: 60
+
+source_policy:
+  raw_json_is_immutable: true
+  audit_report: artifacts/audit/g3_metadata_audit.json
+  audit_report_sha256: e30e44c66de3e2eab22333c0977c7402b0d6bf20d7b14b7fce6d341052aecf17
+  pair_metadata: manifests/g3_pair_metadata.csv.gz
+  pair_metadata_sha256: 897fc1c618eaa9936ca8ea574ecfd16b056671c7ec930da0ba3a1ad5bc0f3e75
+  field_summary: manifests/g3_metadata_fields.csv
+  field_summary_sha256: 16c5795b5da19cbc434fe910054b1ead0faca9a138e1d7fc79305adfd8f31d37
+  conflict_manifest: manifests/g3_metadata_conflicts.csv.gz
+  conflict_manifest_sha256: 07cb1e2c302443a9d9891d7cb4ac7ec66f4308f796f6d35252d3024ff6aaf9c4
+  design_cells: manifests/g3_design_cells.csv
+  design_cells_sha256: 52bb439774e2641a156bf6e0469468319596bbd21ae54cb770bcf6fe77279d46
+  work_design_cell_map: manifests/g3_work_design_cells.csv
+  work_design_cell_map_sha256: c6eee8f9befb01f7b9afb495e33d4abe07db9c11f72bfd8f72ebc09a71f620eb
+
+pair_canonicalization:
+  rule: use_value_only_when_rgb_and_ir_are_exactly_equal
+  disagreement_policy: canonical_value_is_missing_and_field_policy_applies
+  sensor_preference: none
+  model_input_mismatch_count_in_paired_eligible_population: 0
+  prohibited_field_conflicts:
+    environment.pm2_5:
+      all_pairs: 31275
+      paired_eligible_pairs: 30958
+    work_process.work_datetime:
+      all_pairs: 2
+      paired_eligible_pairs: 1
+
+input_sets:
+  confirmatory_process:
+    purpose: primary_process_metadata_ablation
+    fields:
+      - work_process.work_method
+      - work_process.work_location
+      - work_process.material_type
+      - work_process.material_max_thickness
+      - work_process.material_min_thickness
+    missing_values_in_paired_eligible_population: 0
+  exploratory:
+    purpose: separate_prespecified_sensitivity_ablation_only
+    fields:
+      - work_process.input_gas_type_1
+      - environment.temperature
+      - environment.humidity
+      - environment.atmospheric_pressure
+      - environment.wind_speed
+    may_be_appended_to_confirmatory_results: false
+    causal_or_physical_effect_claims_allowed: false
+
+field_contract:
+  work_process.work_method:
+    policy: allowed_confirmatory
+    type: categorical
+    codes: {1: MIG, 2: arc, 3: laser, 4: oxygen}
+  work_process.work_location:
+    policy: allowed_confirmatory
+    type: categorical
+    codes: {1: indoor, 2: outdoor}
+  work_process.material_type:
+    policy: allowed_confirmatory
+    type: categorical
+    codes: {1: metal, 2: non_metal}
+  work_process.material_max_thickness:
+    policy: allowed_confirmatory
+    type: continuous
+    unit: mm
+  work_process.material_min_thickness:
+    policy: allowed_confirmatory
+    type: continuous
+    unit: mm
+  work_process.input_gas_type_1:
+    policy: exploratory_only
+    type: categorical
+    reason: four_single_W_signatures_when_added_to_confirmatory_design
+  environment.temperature:
+    policy: exploratory_only
+    type: continuous
+    unit: degC
+    W_normalized_mutual_information: 0.747
+  environment.humidity:
+    policy: exploratory_only
+    type: continuous
+    unit: percent
+    W_normalized_mutual_information: 0.704
+  environment.atmospheric_pressure:
+    policy: exploratory_only
+    type: continuous
+    unit: hPa
+    W_normalized_mutual_information: 0.718
+  environment.wind_speed:
+    policy: exploratory_only
+    type: continuous
+    unit: m_per_s
+    W_normalized_mutual_information: 0.260
+  work_process.work_id:
+    policy: prohibited_model_input
+    reason: direct_group_identifier
+  work_process.work_datetime:
+    policy: prohibited_model_input
+    reason: timestamp_and_one_eligible_RGB_IR_conflict
+  work_process.work_type:
+    policy: excluded_redundant
+    reason: deterministically_encoded_by_work_method
+  work_process.input_current:
+    policy: withheld
+    reason: field_name_says_current_but_documentation_defines_input_power_W
+  work_process.input_gas_1_pressure:
+    policy: withheld
+    reason: unit_unspecified_and_missingness_deterministically_encodes_work_method_2
+  work_process.input_gas_2_pressure:
+    policy: withheld
+    reason: unit_unspecified_and_all_paired_eligible_values_missing
+  work_process.input_gas_type_2:
+    policy: excluded_constant
+    reason: constant_code_6
+  environment.locations:
+    policy: prohibited_model_input
+    reason: identifier_like_and_single_site_string
+  environment.pm2_5:
+    policy: prohibited_model_input
+    reason: massive_RGB_IR_scale_and_value_conflict
+  environment.oxygen_level:
+    policy: excluded_constant
+    reason: constant_20_9_percent
+
+preprocessing:
+  fit_scope: outer_training_partition_only
+  categorical:
+    encoder: one_hot
+    unknown_category_policy: explicit_unknown_level
+  continuous:
+    scaling: train_partition_standardization
+    imputation: train_partition_only
+    missing_indicator: allowed_only_for_a_field_in_an_approved_input_set
+  joint_rules:
+    validation_or_test_statistics_must_not_be_used: true
+    identifiers_timestamps_labels_and_outcomes_must_not_be_used: true
+    NaN_or_Inf_after_preprocessing: fail_fast
+
+design_structure:
+  definition_fields:
+    - work_process.work_method
+    - work_process.work_location
+    - work_process.material_type
+    - work_process.material_max_thickness
+    - work_process.material_min_thickness
+  design_cell_count: 30
+  work_groups_per_design_cell: 2
+  all_cells_have_exactly_two_work_groups: true
+  design_cell_W_normalized_mutual_information: 0.9123651680242897
+  design_cell_id_as_model_input: prohibited
+  primary_split:
+    grouping_unit: W
+    requirement: W_disjoint_and_condition_balanced
+    replicate_policy: place_the_two_W_replicates_of_each_design_cell_in_different_folds_when_feasible
+    estimand: matched_process_condition_new_W_generalization
+  sensitivity_split:
+    grouping_unit: design_cell
+    requirement: keep_both_W_replicates_together
+    estimand: unseen_process_condition_generalization
+
+interpretation_limits:
+  environment_values_reported_as_corrected_or_interpolated: true
+  environment_results_are_predictive_associations_only: true
+  independent_gas_pressure_effect_claim: prohibited
+  independent_input_current_or_power_effect_claim: prohibited
+  metadata_gain_as_sensor_physics_claim: prohibited
+  condition_or_session_generalization_claim_requires_matching_split: true

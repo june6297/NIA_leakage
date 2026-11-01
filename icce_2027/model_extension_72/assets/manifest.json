@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0",
+  "network_download_allowed": false,
+  "comparison_interpretation": "within_model_A_E1000_X_exposure_contrast_replication",
+  "models": {
+    "segformer_b0": {
+      "architecture": "SegFormer-MiT-B0",
+      "initialization": "ImageNet1K_encoder_only_fresh_full_segmentation_decoder",
+      "repository_id": "nvidia/mit-b0",
+      "revision": "80983a413c30d36a39c20203974ae7807835e2b4",
+      "model_card_url": "https://huggingface.co/nvidia/mit-b0/tree/80983a413c30d36a39c20203974ae7807835e2b4",
+      "segmentation_pretraining": false,
+      "files": [
+        {
+          "role": "architecture_config",
+          "path": "mit_b0_config.json",
+          "size_bytes": 70043,
+          "sha256": "e2378ac7c7a6981d6bdd1d9ccf29b611264c382afce89c561f39c9291164ff91",
+          "source_url": "https://huggingface.co/nvidia/mit-b0/resolve/80983a413c30d36a39c20203974ae7807835e2b4/config.json"
+        },
+        {
+          "role": "encoder_pretrained_weights_with_discarded_imagenet_classifier",
+          "path": "mit_b0_imagenet1k.bin",
+          "size_bytes": 14380029,
+          "sha256": "4af8348c2a802bf76115d34797ff5ce1d9f110bb8593c22d9b66d8bd7fa227fc",
+          "source_url": "https://huggingface.co/nvidia/mit-b0/resolve/80983a413c30d36a39c20203974ae7807835e2b4/pytorch_model.bin"
+        },
+        {
+          "role": "upstream_model_card",
+          "path": "MIT_B0_MODEL_CARD.md",
+          "size_bytes": 3346,
+          "sha256": "70dd05617d227fea8bab2dba202dbccd2a250fbb8279798b9005eb231c87556e",
+          "source_url": "https://huggingface.co/nvidia/mit-b0/resolve/80983a413c30d36a39c20203974ae7807835e2b4/README.md"
+        }
+      ]
+    },
+    "unet_resnet50": {
+      "architecture": "U-Net-ResNet50-SMP-style",
+      "initialization": "ImageNet1K_V1_encoder_only_fresh_full_segmentation_decoder",
+      "encoder_source": "torchvision.models.resnet50",
+      "encoder_output_stride": 32,
+      "decoder_reference": "https://github.com/qubvel-org/segmentation_models.pytorch/tree/v0.5.0/segmentation_models_pytorch/decoders/unet",
+      "segmentation_pretraining": false,
+      "files": [
+        {
+          "role": "encoder_pretrained_weights_with_discarded_imagenet_classifier",
+          "path": "/home/choi/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth",
+          "size_bytes": 102530333,
+          "sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+          "source_url": "https://download.pytorch.org/models/resnet50-0676ba61.pth"
+        },
+        {
+          "role": "reference_implementation_license",
+          "path": "SMP_LICENSE.txt",
+          "size_bytes": 1079,
+          "sha256": "a9acb108113b9d7582a69a7cbeadef1ff6042bb93cd4890eae2c970727be538c",
+          "source_url": "https://raw.githubusercontent.com/qubvel-org/segmentation_models.pytorch/v0.5.0/LICENSE"
+        }
+      ]
+    }
+  }
+}

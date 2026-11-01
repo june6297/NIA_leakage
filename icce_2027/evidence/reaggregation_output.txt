@@ -1,0 +1,60 @@
+# ICCE 2027 read-only re-aggregation, generated 2026-09-07T00:14:39Z
+# source: core222_analysis/evidence/leakage72_official_aggregate/leakage_per_w.csv
+# sha256: e58b611354bc0383f883a40c1738a5251dbe6ad08b27e2c6a5b04dd11ba9653a
+
+reference-positive W: 45   all W: 48
+
+=== A. W-macro absolute, reference-positive W (n=45) ===
+metric                            adjacent  embargo_1000ms      w_excluded       A - W
+abnormal_iou                       0.30424         0.30404         0.28377    +0.02047
+normal_iou                         0.34330         0.34321         0.33800    +0.00530
+background_iou                     0.99946         0.99947         0.99946    +0.00000
+spatter_mIoU                       0.32377         0.32363         0.31089    +0.01288
+three_class_mIoU                   0.54900         0.54891         0.54041    +0.00859
+abnormal_dice                      0.45009         0.45005         0.42613    +0.02395
+frame_pr_auc                       0.84969         0.83489         0.83429    +0.01540
+component_overlap_recall           0.63268         0.64263         0.63736    -0.00468
+centroid_f1                        0.68617         0.68483         0.64529    +0.04088
+
+=== B. Global-pooled vs W-macro abnormal IoU ===
+variant              W-macro   global-pooled    gap (pp)
+adjacent             0.30424         0.38120        7.70
+embargo_1000ms       0.30404         0.38129        7.72
+w_excluded           0.28377         0.36543        8.17
+
+=== C. Target prevalence and object size (label-side, condition-independent) ===
+valid pixels            1,817,462,778
+abnormal reference px   94,270  = 0.0052% of valid
+normal   reference px   795,715  = 0.0438% of valid
+frames                  6,060
+
+reference abnormal components by size (640x480), total 6,729
+  tiny         791   11.76%   cumulative  11.76%
+  small      4,193   62.31%   cumulative  74.07%
+  medium     1,680   24.97%   cumulative  99.03%
+  large         65    0.97%   cumulative 100.00%
+
+per-W abnormal reference pixels: min 3, median 990, max 15,254
+
+=== D. Focal contrast direction across W ===
+abnormal_iou               mean  +0.02047  median  +0.00684  + 33 / -  9 / 0:3
+spatter_mIoU               mean  +0.01288  median  +0.00566  + 36 / -  9 / 0:0
+three_class_mIoU           mean  +0.00859  median  +0.00377  + 36 / -  9 / 0:0
+centroid_f1                mean  +0.04088  median  +0.01657  + 34 / -  8 / 0:3
+frame_pr_auc               mean  +0.01540  median  +0.00755  + 33 / - 11 / 0:1
+component_overlap_recall   mean  -0.00468  median  +0.00000  + 22 / - 13 / 0:10
+
+===== BOOTSTRAP / SIGN-FLIP (frozen recipe) =====
+endpoint                           A    W-excl       A-W  95% CI low      high  signflip p
+abnormal_iou                 0.30424   0.28377  +0.02047    +0.00985  +0.03274     0.00016  *
+abnormal_dice                0.45009   0.42613  +0.02395    +0.01121  +0.03930     0.00012  *
+normal_iou                   0.34330   0.33800  +0.00530    +0.00274  +0.00835     0.00008  *
+spatter_mIoU                 0.32377   0.31089  +0.01288    +0.00718  +0.01954     0.00001  *
+three_class_mIoU             0.54900   0.54041  +0.00859    +0.00488  +0.01306     0.00001  *
+background_iou               0.99946   0.99946  +0.00000    -0.00001  +0.00001     0.84741
+frame_pr_auc                 0.84969   0.83429  +0.01540    -0.01082  +0.04271     0.27816
+component_overlap_recall     0.63268   0.63736  -0.00468    -0.02661  +0.01300     0.66433
+centroid_f1                  0.68617   0.64529  +0.04088    +0.01847  +0.06639     0.00063  *
+
+* = 95% W-bootstrap interval excludes zero. Secondary endpoints are exploratory;
+  the frozen Holm family does not cover them.

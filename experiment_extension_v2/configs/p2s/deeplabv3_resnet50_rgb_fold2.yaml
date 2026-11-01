@@ -1,0 +1,9 @@
+block: p2s
+protocol: p2s
+pool: paired
+model_family: deeplabv3_resnet50
+input_mode: rgb
+condition: null
+fold: 2
+fold_scope: outer4
+

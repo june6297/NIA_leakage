@@ -1,0 +1,5 @@
+hypothesis,raw_p,Holm_adjusted_p,conclusion_at_0_05
+DeepLab_META5_minus_RGB,0.081839182,0.327356726,not_rejected
+DeepLab_global_IR_minus_RGB,0.956060439,1.000000000,not_rejected
+SegFormer_META5_minus_RGB,0.592084000,1.000000000,not_rejected
+SegFormer_global_IR_minus_RGB,0.193728000,0.581184189,not_rejected

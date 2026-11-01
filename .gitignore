@@ -1,0 +1,77 @@
+# NIA_leakage (main). Local path: /ssd1/choi/nia_develop.
+# Whitelist: only the code, frozen inputs, frozen protocols, and final results needed to
+# verify or re-run the study are tracked. Run commands, logs, run outputs, checkpoints,
+# manuscripts, superseded drafts, exploratory suites, and tool settings are excluded.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/04_PAPER_DESIGN.md
+!/figures/
+!/upstream/
+
+# 72-run confirmatory suite (P1T matched A/E1000/W, P2 DeepLab inputs)
+!/leakage_72/
+/leakage_72/*
+!/leakage_72/__init__.py
+!/leakage_72/frozen_assets.json
+!/leakage_72/src/
+!/leakage_72/configs/
+!/leakage_72/decisions/
+
+# 150-run extension suite (executed under the directory name core222_extension_v2)
+!/experiment_extension_v2/
+/experiment_extension_v2/*
+!/experiment_extension_v2/__init__.py
+!/experiment_extension_v2/ANALYSIS_LOCK.md
+!/experiment_extension_v2/pretrained_assets.json
+!/experiment_extension_v2/src/
+!/experiment_extension_v2/configs/
+!/experiment_extension_v2/contracts/
+!/experiment_extension_v2/decisions/
+/experiment_extension_v2/decisions/superseded_pre_validator_hardening/
+
+# Core222 results: official aggregate and compact tables
+!/core222_analysis/
+/core222_analysis/*
+!/core222_analysis/results/
+!/core222_analysis/evidence/
+
+# Follow-up suites (10k-update budget, two additional models) and their analyses
+!/icce_2027/
+/icce_2027/*
+!/icce_2027/__init__.py
+!/icce_2027/evidence/
+!/icce_2027/long_budget_36/
+!/icce_2027/model_extension_72/
+!/icce_2027/long_budget_analysis_20260920/
+!/icce_2027/model_extension_analysis_20261007/
+!/icce_2027/revision_analysis_20261019/
+/icce_2027/*/runs/
+/icce_2027/*/logs/
+/icce_2027/*/operator_commands/
+/icce_2027/*/tests/
+/icce_2027/*/evidence/
+/icce_2027/*/analysis/
+/icce_2027/*/README.md
+/icce_2027/*/*_KO.md
+/icce_2027/*/*.png
+/icce_2027/*/*.pdf
+
+# Everywhere
+*.json.example
+.gitkeep
+__pycache__/
+*.py[cod]
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.bin
+*.safetensors
+*.tar
+*.tar.gz
+*.zip
+*.log
+*.out
+.DS_Store

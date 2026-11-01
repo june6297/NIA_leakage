@@ -1,0 +1,6 @@
+cohort,model_bundle,input,normal_IoU,spatter_mIoU,three_class_mIoU,abnormal_Dice,frame_PR_AUC,component_overlap_recall,inferential_status
+P2,SegFormer-MiT-B3,rgb,0.479601,0.420576,0.614127,0.519648,0.796964,0.705750,exploratory_secondary
+P2,SegFormer-MiT-B3,rgb_meta5,0.486540,0.429553,0.621130,0.520246,0.799974,0.708459,exploratory_secondary
+P2,SegFormer-MiT-B3,rgb_global_ir,0.486514,0.431551,0.622480,0.526333,0.807395,0.720266,exploratory_secondary
+P2S,DeepLabV3-ResNet50,rgb,0.339176,0.323186,0.550681,0.456104,0.824044,0.653485,exploratory_secondary
+P2S,SegFormer-MiT-B3,rgb,0.488230,0.433940,0.623559,0.534683,0.803759,0.712810,exploratory_secondary

@@ -1,0 +1,14 @@
+review_order,cohort,contrast,inferential_role,reference_positive_W,mean_difference,ci95_W_low,ci95_W_high,paired_sign_flip_raw_p,multiplicity_status
+1,P1T_matched,adjacent_minus_w_excluded,frozen_primary,45,0.020466611,0.009848944,0.032735512,0.000139999,no_Holm_family_for_P1T
+1,P1T_matched,adjacent_minus_embargo_1000ms,frozen_primary,45,0.000197549,-0.010595553,0.009729303,0.972670273,no_Holm_family_for_P1T
+1,P1T_matched,embargo_1000ms_minus_w_excluded,frozen_primary,45,0.020269062,0.007413437,0.036199060,0.000919991,no_Holm_family_for_P1T
+1,P1T_matched,adjacent_minus_embargo_100ms,secondary_dose_profile,45,-0.003084220,-0.012380791,0.004319713,0.539204608,not_in_multiplicity_family
+1,P1T_matched,adjacent_minus_embargo_500ms,secondary_dose_profile,45,0.000670374,-0.005829779,0.006480826,0.850271497,not_in_multiplicity_family
+2,P1T_natural,adjacent_minus_w_excluded,sensitivity,45,0.038235000,0.021683000,0.058262000,0.000010000,not_primary_pool
+2,P1T_natural,adjacent_minus_embargo_1000ms,sensitivity,45,0.008467000,0.002872000,0.014159000,0.004480000,not_primary_pool
+2,P1T_natural,embargo_1000ms_minus_w_excluded,sensitivity,45,0.029768000,0.013138000,0.050121000,0.000040000,not_primary_pool
+3,P2_DeepLab,rgb_meta5_minus_rgb,frozen_secondary_Holm,47,0.004309450,-0.000318841,0.009120164,0.081839182,joint_four_test_Holm
+3,P2_DeepLab,rgb_global_ir_minus_rgb,frozen_secondary_Holm,47,0.000101359,-0.003499260,0.003386935,0.956060439,joint_four_test_Holm
+3,P2_SegFormer,rgb_meta5_minus_rgb,frozen_secondary_Holm,47,0.003296000,-0.008001000,0.012488000,0.592084000,joint_four_test_Holm
+3,P2_SegFormer,rgb_global_ir_minus_rgb,frozen_secondary_Holm,47,0.007512000,-0.004297000,0.017066000,0.193728000,joint_four_test_Holm
+4,P2S,SegFormer_minus_DeepLab_rgb,descriptive_bundle_effect,47,0.074801000,0.057852000,0.090728000,0.000010000,not_in_frozen_Holm_family

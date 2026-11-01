@@ -1,0 +1,7 @@
+model_bundle,input,parameters,MACs_per_frame,FLOPs_per_frame,peak_VRAM_bytes,latency_p50_ms,latency_p95_ms,throughput_fps,device,precision,measurement_scope,evidence_source
+DeepLabV3-ResNet50,rgb,39634243,191672434688,383344869376,386069504,6.376019,6.478514,156.135531,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,leakage_72_gate
+DeepLabV3-ResNet50,rgb_meta5,40180931,191672977024,383345954048,390023168,7.004922,7.109199,142.522570,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,leakage_72_gate
+DeepLabV3-ResNet50,rgb_global_ir,40171987,191794614272,383589228544,392854016,7.167703,7.270258,139.309302,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,leakage_72_gate
+SegFormer-MiT-B3,rgb,47224771,83446579200,166893158400,874649600,37.784771,38.218402,26.424129,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,core222_extension_v2_gate
+SegFormer-MiT-B3,rgb_meta5,47440707,83446793344,166893586688,876053504,38.429664,38.596168,26.013156,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,core222_extension_v2_gate
+SegFormer-MiT-B3,rgb_global_ir,47432275,83568431104,167136862208,880112128,38.556152,38.766625,25.892558,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,core222_extension_v2_gate

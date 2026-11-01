@@ -1,0 +1,32 @@
+{
+  "status": "PASS",
+  "created_at": "2026-10-07T14:36:40+00:00",
+  "scope": "ICCE two-new-model 72-run suite",
+  "complete": 72,
+  "not_started": 0,
+  "in_progress": 0,
+  "failed": 0,
+  "excluded_attempts": 0,
+  "condition_counts": {
+    "segformer_b0:adjacent": 12,
+    "segformer_b0:embargo_1000ms": 12,
+    "segformer_b0:w_excluded": 12,
+    "unet_resnet50:adjacent": 12,
+    "unet_resnet50:embargo_1000ms": 12,
+    "unet_resnet50:w_excluded": 12
+  },
+  "last_completed_utc": "2026-09-30T14:42:10+00:00",
+  "log_notes": [
+    {
+      "run": "rgb10k_segformer_b0_adjacent_fold2_seed29",
+      "log": "icce_2027/model_extension_72/logs/rgb10k_segformer_b0_adjacent_fold2_seed29.out",
+      "interpretation": "duplicate launch rejected while original single scientific attempt completed",
+      "log_sha256": "57d92c1c311ee4f87c29a28290e14837076582975b7e1984ee810261a1242121"
+    }
+  ],
+  "independent_primary_means_agree": true,
+  "audit_sha256": "b5d05ebaa8bf197d817f681f389a927541b90e148313ded41493ad9bbd41ad47",
+  "primary_review_sha256": "8141f21651293113d5f84145169d367a71d4c3de0e8b7e889777d577a3e601c8",
+  "training_or_inference_started": false,
+  "original_outputs_modified": false
+}

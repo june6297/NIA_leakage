@@ -1,0 +1,4501 @@
+{
+  "audit": "completed_icce_model_extension_72_integrity",
+  "audit_elapsed_seconds": 17.32554168626666,
+  "created_at": "2026-10-07T14:31:39.624924+00:00",
+  "errors": [],
+  "freeze_created_at": "2026-09-27T02:58:15+00:00",
+  "freeze_sha256": "e228a4d0325da35d63256ac4e0ec2a0b02261710e17b994390c17da3c9107794",
+  "freeze_verified": true,
+  "frozen_source_files": 110,
+  "method": {
+    "all_marked_output_sha256_checks_per_run": 1,
+    "checkpoint_load": "torch.load CPU mmap; metadata/optimizer step inspection only",
+    "completion_api": "leakage_72.src.status.resolve_complete_attempt",
+    "cuda_access": false,
+    "inference": false,
+    "original_results_modified": false,
+    "training": false
+  },
+  "runs": [
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "20b507e0864f07a215ba8ae31841b6993006086312ba8f78ab16069b54778ca7",
+      "completed_at": "2026-09-27T14:49:16+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold0_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45643476,
+      "output_files_verified": 23,
+      "output_marker_sha256": "2c66755c7d8d32d90acc55d072cfdd238b9cb5e3cd903e1d79e224e5c7ea7c58",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold0/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-27T03:13:08+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 41768.0,
+      "training_elapsed_seconds": 41038.322351383045,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "7f89df3e4f7166567f01c1d7bf803c3aef2fcd1636c22c2c8375957a067962bb",
+      "completed_at": "2026-09-27T15:01:33+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold0_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45652514,
+      "output_files_verified": 23,
+      "output_marker_sha256": "891f1804e42a19272533fad25144888710f54bad289a65c358b4ee39a2e2dd33",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold0/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-27T03:15:00+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42393.0,
+      "training_elapsed_seconds": 41855.2667894084,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "7fa09969f1af355369ad76c69bf926b75ad4c5c339920e21bdff8694ed7538c9",
+      "completed_at": "2026-09-27T15:01:40+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold0_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45648340,
+      "output_files_verified": 23,
+      "output_marker_sha256": "f679d55814ca622ac7a7c6566a2575e258df1e46804faf8721b0ecfca6f7f15b",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold0/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-27T03:15:02+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42398.0,
+      "training_elapsed_seconds": 41859.111196707,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "4380a717db3de5c5fd079964d50a8b86bdeabba8f011ff8b43d61034af5a351a",
+      "completed_at": "2026-09-27T15:02:10+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold1_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45660176,
+      "output_files_verified": 23,
+      "output_marker_sha256": "fdd319030e54110706f3f015fc7787c6dcdeb52a1b95d14e20632390b33327bb",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold1/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-27T03:15:06+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42424.0,
+      "training_elapsed_seconds": 41871.372814017814,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "f6443c45acfc255b820ca348e3eef52a34c5f2839b7a50c31aca72f6a143b9cb",
+      "completed_at": "2026-09-27T15:02:09+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold1_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45660836,
+      "output_files_verified": 23,
+      "output_marker_sha256": "654608ee4dae68b0d47ae46dda5d4486e7103aae449cb490ee03a63e2aa1285e",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold1/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-27T03:15:09+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42420.0,
+      "training_elapsed_seconds": 41872.428282584995,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "35d7e2f53d6098d23de2fb32a5b66ab84f5c8441e358b053b6fc7daed07b3c2b",
+      "completed_at": "2026-09-27T15:02:14+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold1_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45649543,
+      "output_files_verified": 23,
+      "output_marker_sha256": "db555c931bd483675448e8a59e901ef13534aa16ffeb6ef570276c83d7cad08f",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold1/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-27T03:15:12+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42422.0,
+      "training_elapsed_seconds": 41871.65583462501,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "a407c2034af04be818c6fc79ce1407233cd935c3c69b4ec4253dffb986188e8c",
+      "completed_at": "2026-09-27T15:02:28+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold2_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45651916,
+      "output_files_verified": 23,
+      "output_marker_sha256": "9077843eb7108bec2c47a79c5cf15fd3a4b7dbbdfc650023df3e7a0d9523cbe4",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold2/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-27T03:16:38+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42350.0,
+      "training_elapsed_seconds": 41839.74303145567,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "05ebd947cf3fd11ac7c6c8b5f3b518568d4a9e59b7dc9c3919e52d20663642d2",
+      "completed_at": "2026-09-27T15:02:36+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold2_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45647204,
+      "output_files_verified": 23,
+      "output_marker_sha256": "d0cbe690043ed2cd4d0bc8d4ddc306bd753e0766d67230c9d0877470ae6bd6a4",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold2/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-27T03:16:41+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42355.0,
+      "training_elapsed_seconds": 41837.14170909487,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "142fccc2082f72e03088d98f3f98aa1e552ba15e3a85427e214c1d01d071b6ba",
+      "completed_at": "2026-09-29T17:38:26+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold2_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45644801,
+      "output_files_verified": 23,
+      "output_marker_sha256": "ec472ad650f50133f22473b8d59137542ebe4b91dd98c4ccd7f741d10d9c2750",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold2/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T06:51:29+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 38817.0,
+      "training_elapsed_seconds": 38064.7479224843,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "78bfabfdd6a928e76de2dcf5193518a627e3499803a694cddb134c33928509c8",
+      "completed_at": "2026-09-29T17:39:31+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold3_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45642971,
+      "output_files_verified": 23,
+      "output_marker_sha256": "14cf3b43246698697c60fe4d73aa26e9dc814de5840e04a819d2d687bebecfa1",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold3/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T06:51:30+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 38881.0,
+      "training_elapsed_seconds": 38119.78998229001,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "fe2f9f77d5524f39fc9243b9b9ad1e6b2317ef2727371a57c4a19f71f5527094",
+      "completed_at": "2026-09-29T17:41:09+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold3_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45648648,
+      "output_files_verified": 23,
+      "output_marker_sha256": "2c4cb0c5c31ffbabe0fad028d6bb5bff5e4b1651ae4c7678bc64cd37e2150efb",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold3/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T06:51:34+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 38975.0,
+      "training_elapsed_seconds": 38233.007486108225,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885270,
+      "checkpoint_sha256": "b786ba1be234a87c96d50704ab35586a2fa4ef4daa44d377aca555c5235159bd",
+      "completed_at": "2026-09-29T17:40:22+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_adjacent_fold3_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45645564,
+      "output_files_verified": 23,
+      "output_marker_sha256": "1be0d3b51fb2fa4eb5a186f1bd90c8680d799cf8c964189447bc1378835a6f1e",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/adjacent/fold3/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T06:51:37+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 38925.0,
+      "training_elapsed_seconds": 38160.90951092867,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "2977b657f9f540a6d11cc42700c41d0612d83835d828bf4b212f9f4021413244",
+      "completed_at": "2026-09-29T18:48:27+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold0_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45653833,
+      "output_files_verified": 23,
+      "output_marker_sha256": "db4b68096b8754df1d42c6e0cc8bfbc302b2cec92feea5391bd2dcb43be97cd7",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold0/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T07:58:49+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 38978.0,
+      "training_elapsed_seconds": 38553.65365541261,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "458eb00652538c66199962013eccb6d95bbc6b9c9b1cd44f3b484db331dc77b8",
+      "completed_at": "2026-09-29T18:48:34+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold0_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45650339,
+      "output_files_verified": 23,
+      "output_marker_sha256": "63addc058e292a4513489f08e7a98b807d8fc64174aac5deae05156f3fad60cd",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold0/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:00:14+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 38900.0,
+      "training_elapsed_seconds": 38482.445090527646,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "219e8e39f27b6b73fd4280a2fa6f9576080571f8fc248d1d5d009eba77beaf28",
+      "completed_at": "2026-09-29T18:49:11+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold0_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45648186,
+      "output_files_verified": 23,
+      "output_marker_sha256": "03574ac1b83346f9ec7f09ad9c2a873ac64037544ea0eecdcff5a3a8d26a51f7",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold0/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:00:17+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 38934.0,
+      "training_elapsed_seconds": 38526.507275141776,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "ab229de44fb03ecc748f759ac6ff3bab7485dbecb1baf0129f87d3d0aef8d863",
+      "completed_at": "2026-09-29T18:49:24+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold1_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45661338,
+      "output_files_verified": 23,
+      "output_marker_sha256": "d57de67754023047eb8a54d113a6092b5cb838884e8d67b12ca064a6eaffaf58",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold1/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:00:22+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 38942.0,
+      "training_elapsed_seconds": 38522.80923393788,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "3b4f0de2df1ecae9eaddfc5f13b6cfb55afe92c4397cf078c1515226602cb33b",
+      "completed_at": "2026-09-29T18:24:43+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold1_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45657856,
+      "output_files_verified": 23,
+      "output_marker_sha256": "8489baf5582a735e888dd6bca80c902a8ad8805682acf9f9752e4bb6aa024c59",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold1/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:01:41+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 37382.0,
+      "training_elapsed_seconds": 36671.871787668206,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "1c975e3d64326b094c5099e8f80dc1b8208c601336964e733c013b18e6fdc767",
+      "completed_at": "2026-09-29T18:27:06+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold1_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45652158,
+      "output_files_verified": 23,
+      "output_marker_sha256": "70f8301387fcba10973f7dc520ef23826d12ee76eb2930d4b8352a9c589f7a13",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold1/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:01:45+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 37521.0,
+      "training_elapsed_seconds": 36864.72054822603,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "690261ab2dc6450d1e12efa3258cb901aa7b7e034fa0d30f66c0e869249282ae",
+      "completed_at": "2026-09-29T18:27:51+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold2_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45648042,
+      "output_files_verified": 23,
+      "output_marker_sha256": "b3d6d4aeaf23464e1f467509a213a931514936e7f4485334d17e08bf38a55e59",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold2/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:02:47+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 37504.0,
+      "training_elapsed_seconds": 36884.73953767819,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "34aece8281914a142c24831a5a1d76f8d3134804f8f89f1689d39bd259c21385",
+      "completed_at": "2026-09-29T18:30:31+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold2_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45647455,
+      "output_files_verified": 23,
+      "output_marker_sha256": "b717fed32de81bdf740b77a47e131a2d63f7a39e6148148f221695871b55f811",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold2/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:03:43+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 37608.0,
+      "training_elapsed_seconds": 37045.899912663735,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "5ea1a45f3e49c4a2f5ecf17e70cb7e61f48b8694218a0f71754d50da0b096075",
+      "completed_at": "2026-09-29T18:29:23+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold2_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45650094,
+      "output_files_verified": 23,
+      "output_marker_sha256": "7c1aa750d6698aa0077747608afcac983b1828f3f0b55cd53f7a1fa32114cd8b",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold2/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:03:48+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 37535.0,
+      "training_elapsed_seconds": 36968.94357080199,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "7720f316a97d33dd349072b4e7e8aeff99dff8046401428906815cdb289e23bf",
+      "completed_at": "2026-09-29T18:30:39+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold3_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45649493,
+      "output_files_verified": 23,
+      "output_marker_sha256": "53489ea31e1d49ec36fc0b5ec1296821133454ed43a4d25395eb08f19ec9cb25",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold3/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:04:16+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 37583.0,
+      "training_elapsed_seconds": 37036.0979842972,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "3539af81c8a1f47a6691e1c114915ee72b03994a35ed7d5c7a4c29f223bc1d50",
+      "completed_at": "2026-09-29T18:30:43+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold3_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45649183,
+      "output_files_verified": 23,
+      "output_marker_sha256": "119ef9cf12e47951779d63e46ab230fd81d6169c7f678acab5a9f170ba79e2cd",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold3/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:04:20+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 37583.0,
+      "training_elapsed_seconds": 37036.055209331214,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885334,
+      "checkpoint_sha256": "e8b5fe43a6c42ac73f174dc42c6ac23df761f5c448c7b704931706eec499a2fe",
+      "completed_at": "2026-09-29T19:45:32+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_embargo_1000ms_fold3_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45644124,
+      "output_files_verified": 23,
+      "output_marker_sha256": "55831c5a9f7c86b29e2f8d84c96bb64d28c6a2850940a180d99a9d9613bcf709",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/embargo_1000ms/fold3/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:04:45+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42047.0,
+      "training_elapsed_seconds": 41331.8605144918,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "f3be25a798239ebd2586a2f052c5c2c9f374b377f7e29aa93284e647b5d4b28e",
+      "completed_at": "2026-09-29T19:56:53+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold0_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45648959,
+      "output_files_verified": 23,
+      "output_marker_sha256": "fd762ab0d03c6c24cc4de4894f91a1847c4fad86a6ea228e10f3a02e7172b085",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold0/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:07:02+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42591.0,
+      "training_elapsed_seconds": 42033.50209301012,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "8e7154893d23f025d4177c43c803af55dcc174e5e6e3ab7b2b35c8ec3fe6770e",
+      "completed_at": "2026-09-29T19:58:05+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold0_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45646576,
+      "output_files_verified": 23,
+      "output_marker_sha256": "5417f76dc55be9aacdefc261403f66856fc92df69e9da82c5de5ecf8816d4c86",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold0/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:07:06+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42659.0,
+      "training_elapsed_seconds": 42146.22474141698,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "d7da5ba0febaa428c79067ee32ccfd9f5e6dabff473702968285ce941c77f97e",
+      "completed_at": "2026-09-29T19:57:58+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold0_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45646327,
+      "output_files_verified": 23,
+      "output_marker_sha256": "65b76ac69c831aaab118ae2d9a66e91cb7c89ce8bb4b609d766fb5757e05ca42",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold0/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:07:10+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42648.0,
+      "training_elapsed_seconds": 42124.42766469577,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "bc026d1aa9d331d27a2be5ced9ab56f6d0dbe3993a53bfcef808e519b3ec2036",
+      "completed_at": "2026-09-29T19:57:57+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold1_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45666061,
+      "output_files_verified": 23,
+      "output_marker_sha256": "8bf5da9632fcdfbb1ed3d2556180ef4e44ff4a648797ef421f6d794e5fb6f8e0",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold1/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:07:14+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42643.0,
+      "training_elapsed_seconds": 42114.166390471626,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "f6e370d4635fe9ec5651a33abb6f0ce7dcfa77f905fa030fa232d6c7aa82bb38",
+      "completed_at": "2026-09-29T19:58:10+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold1_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45654462,
+      "output_files_verified": 23,
+      "output_marker_sha256": "30b85b050744f878d7c4e94ed46e3011608e4e1877e9511d17eb123dca80f48e",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold1/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:07:18+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42652.0,
+      "training_elapsed_seconds": 42130.21550363768,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "c2969ff267b63830724f420d66df3e958f05aaf992b529b901ba75569cf22af2",
+      "completed_at": "2026-09-29T19:58:09+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold1_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45649105,
+      "output_files_verified": 23,
+      "output_marker_sha256": "f7a1a55a0863bbba93f51158a3132e060cc8ec61a790f11ddc773e477b384836",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold1/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:07:21+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42648.0,
+      "training_elapsed_seconds": 42135.58358648792,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "23ee8e1fc4cedeb73185ab04666820c7e4155f1aa73f295dda0b6b67a87d925a",
+      "completed_at": "2026-09-29T19:57:58+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold2_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45653028,
+      "output_files_verified": 23,
+      "output_marker_sha256": "0b6e0e1655450a97f230373742f94eed7ec9560776c8b5246da4c070850ecea6",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold2/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:07:27+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 42631.0,
+      "training_elapsed_seconds": 42111.976523063146,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "d5a5aa8beb393e92b10d6f8fa620e41dba87f9703bc73892193f1724820053aa",
+      "completed_at": "2026-09-29T17:25:34+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold2_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45646571,
+      "output_files_verified": 23,
+      "output_marker_sha256": "978dd646031c067bbc5ea306d8484bda8ba05e1061947be4427302e8b194828e",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold2/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:08:37+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 33417.0,
+      "training_elapsed_seconds": 32808.9301192672,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "fa3d61fe3ac79fb2336fab1c24c6e85eed4fc38501192ef5715a7911e19e67f5",
+      "completed_at": "2026-09-29T17:25:44+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold2_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45648988,
+      "output_files_verified": 23,
+      "output_marker_sha256": "340dc6b619a259c865aba48ca93d1a827bcc915979d03e92c8c81769f2998294",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold2/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:08:41+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 33423.0,
+      "training_elapsed_seconds": 32824.29394658608,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "a2a9029e0eca58ef39b1696ef2c96ff4f6da7df1cc49a7ce8fef3eb7c5c50ba5",
+      "completed_at": "2026-09-29T17:25:49+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold3_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "f350281e7cdf0330e6fa825c66856b7f445b3f5b791b2ed71dba59bcc8814fd0",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45646429,
+      "output_files_verified": 23,
+      "output_marker_sha256": "fba7b334f04d796799370460c101c9731b21b50d52079fd2aa80ae00bc953e0c",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold3/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:08:44+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 33425.0,
+      "training_elapsed_seconds": 32824.928108802065,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "8e3a76d555c1a5e8ac4dc5739ec0b4f9d2177527e53939b770e3a337f055f416",
+      "completed_at": "2026-09-29T17:25:40+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold3_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "9e26f094c7caf91f187f30db78ac61c7e3bbc09208c09afa2271229af9156d96",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45647273,
+      "output_files_verified": 23,
+      "output_marker_sha256": "3264b8a61480951ec4ef0b0064d51137ec71f6113f8a9567a1ad37781b613424",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold3/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:08:48+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 33412.0,
+      "training_elapsed_seconds": 32816.532006930094,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 44885206,
+      "checkpoint_sha256": "bff66cbe721576436cc2671b0b9c2a9dbd02fc379e2ba18e71f869c9d362221b",
+      "completed_at": "2026-09-29T17:23:54+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "segformer_b0",
+        "name": "rgb10k_segformer_b0_w_excluded_fold3_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "3465cf6995df155f2c3e79a0ea4e321e8efa5af5c7dfee7b7851be51a69cbc8d",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 45645584,
+      "output_files_verified": 23,
+      "output_marker_sha256": "6d9fde7e9dfc76f519c048954c87dd7987ce18a800ad1149d5d3c88ed217ab67",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/segformer_b0/w_excluded/fold3/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:08:51+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 33303.0,
+      "training_elapsed_seconds": 32725.333005940076,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "2845593ab02f28a1c9b039b187d752449a768a0b6c45d97748909c26aae16301",
+      "completed_at": "2026-09-29T14:48:33+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold0_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391566073,
+      "output_files_verified": 23,
+      "output_marker_sha256": "1e1752243269848e5553c6b9dd12daf1758db7ee1ba278293d2cb9a5df521e3e",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold0/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:08:56+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23977.0,
+      "training_elapsed_seconds": 23332.569287030026,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "f7f6ab701b6022e97c488e7b7e093a4a9c64dad539b940d667ebe6c423e91cc9",
+      "completed_at": "2026-09-29T14:54:07+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold0_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391553350,
+      "output_files_verified": 23,
+      "output_marker_sha256": "526aef30e4f38ad2ac30ef6566904449bb6581002f18b6ddfa998cf49f76747f",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold0/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:13:03+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 24064.0,
+      "training_elapsed_seconds": 23418.61458438076,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "83f592d8d4d6cd61ee371c062f46dfeac39988c248c03d3972b9774d7eb3afa9",
+      "completed_at": "2026-09-29T14:54:24+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold0_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391572323,
+      "output_files_verified": 23,
+      "output_marker_sha256": "d4b2f62bb72fee875e8152b7a4f43f0faae73a1a333cb2d641c9f0cecd0d2df2",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold0/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-29T08:13:06+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 24078.0,
+      "training_elapsed_seconds": 23423.097352896817,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "97b4b6a090968bf2af95ed7935cc7f27b4aca3c9b59aabb698def132fc62105b",
+      "completed_at": "2026-09-30T14:35:34+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold1_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391555530,
+      "output_files_verified": 23,
+      "output_marker_sha256": "81b2d4d13dd444ee9c3daac1af11ef2f39c326894e39274b060745ccdde4c5aa",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold1/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:06:34+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23340.0,
+      "training_elapsed_seconds": 22472.89839317184,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "4e1905c488cc88df5f0d9f1bdb5c754bc59a30c10e0f3a9acaf1246d19494b5f",
+      "completed_at": "2026-09-30T14:15:42+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold1_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391562641,
+      "output_files_verified": 23,
+      "output_marker_sha256": "519d287ff14f4e5406f5b463dcbde40cba0814f4ff25f310f26ed4f85dc04fe2",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold1/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:06:37+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 22145.0,
+      "training_elapsed_seconds": 20531.742803453002,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "437678fe7955de59c1e4c675a1dab9a8dc1cb057e34bdba6d18e72d3efed7d3d",
+      "completed_at": "2026-09-30T14:15:41+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold1_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391565584,
+      "output_files_verified": 23,
+      "output_marker_sha256": "730c141da3f63c506ed278e1a0256ecc468689137e301799a41865d164ca5206",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold1/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:06:39+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 22142.0,
+      "training_elapsed_seconds": 20786.00714377314,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "eacb3cf0204fe59a013c7f7f1fd27d33d39ed9713fdbceae6156889a0ba58b5d",
+      "completed_at": "2026-09-30T14:34:16+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold2_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391558985,
+      "output_files_verified": 23,
+      "output_marker_sha256": "f4cb033f5c6d2274ad47c5b20d4a37ee01e6c763e9c1686bd817a19235fa7d8a",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold2/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:06:43+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23253.0,
+      "training_elapsed_seconds": 22370.4849393568,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "fb343ff25bb00f78df8280eb49cc71f19ea0ea5b8bd9bb525e830d07b73b8755",
+      "completed_at": "2026-09-30T14:26:05+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold2_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391551571,
+      "output_files_verified": 23,
+      "output_marker_sha256": "00f290c6f5cfdbae3d79d2e8d82eb72f50981520dd6ddf52875c6e8a767a78fd",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold2/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:06:46+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 22759.0,
+      "training_elapsed_seconds": 21747.08713851217,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "1cb1d6b3a7bcc7e3bdde551bfd03dad415e272d36dbe25f047c034fbeff55842",
+      "completed_at": "2026-09-30T14:29:07+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold2_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391574774,
+      "output_files_verified": 23,
+      "output_marker_sha256": "91296c7957f3db50984f6cb2b412864c0190554514ec1c0892518385cef3687d",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold2/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:06:49+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 22938.0,
+      "training_elapsed_seconds": 22135.239429647103,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "bb94222715f9c06ac1f327e9686920c9a9385ea9f3d02fb56c107c25d6f09cdb",
+      "completed_at": "2026-09-30T14:14:55+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold3_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391552994,
+      "output_files_verified": 23,
+      "output_marker_sha256": "45bb777a15117c3904c4a6ab74f75638b792989e4b605ea55b8a050feb0eef3f",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold3/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:08:00+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 22015.0,
+      "training_elapsed_seconds": 20706.359687271062,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "b02599713796762bac9e523e7bdbbe8175e18132dfd5d527bc67966ce80df892",
+      "completed_at": "2026-09-30T14:37:10+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold3_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391550952,
+      "output_files_verified": 23,
+      "output_marker_sha256": "aa00a294db5230ef9609c3d42897708f059cab512f3c1a40ffa6fc131c30d493",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold3/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:08:08+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23342.0,
+      "training_elapsed_seconds": 22455.044145564083,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822702,
+      "checkpoint_sha256": "7c42ed1cc0344b325c22ff664f2571148c7f5470b7e24e3c66058e7e8548b103",
+      "completed_at": "2026-09-30T14:33:54+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_adjacent_fold3_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "adjacent"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391565778,
+      "output_files_verified": 23,
+      "output_marker_sha256": "055ccb98a84d8d9d848b40f4b2a7410de5b6f145d21086a721e4291473d4c6a2",
+      "physical_gpu": 0,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/adjacent/fold3/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:09:05+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23089.0,
+      "training_elapsed_seconds": 22212.3402725528,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "266ddef4f886f136f6d0e7989d9ef70cbf9d2b3caaa7afd27b89448228987515",
+      "completed_at": "2026-09-30T14:17:03+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold0_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391564733,
+      "output_files_verified": 23,
+      "output_marker_sha256": "5824332e8bcd50593620466e69617a4a2d6b4b881eb6c2224ec02872c362d11c",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold0/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:10:02+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 22021.0,
+      "training_elapsed_seconds": 20486.712537554093,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "b9a617ab727a44a3f82ede27d8bf1349ae4fdc6f821b13b1854812946603f56b",
+      "completed_at": "2026-09-30T14:39:00+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold0_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391558198,
+      "output_files_verified": 23,
+      "output_marker_sha256": "fa8e1940c922ed9bd0ff0000014b665b49f3354ae4694322938d6d0d40c6d8fe",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold0/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:11:34+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23246.0,
+      "training_elapsed_seconds": 22533.794957594946,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "b9de111a059a6415246554aaaee8e31c527a536c2fdbedc8e79ca625b77bbfb4",
+      "completed_at": "2026-09-30T14:39:31+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold0_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391566652,
+      "output_files_verified": 23,
+      "output_marker_sha256": "3ad94bcad58de04622d100136d16f11b17cee329edb03ce9ab1c9631b9e3ec86",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold0/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:11:40+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23271.0,
+      "training_elapsed_seconds": 22507.800816505216,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "4933d291342b68191ef0b460a36645808017284804acd8171dd9b8ba9eadef8a",
+      "completed_at": "2026-09-30T14:35:29+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold1_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391561382,
+      "output_files_verified": 23,
+      "output_marker_sha256": "3dd0197e71528bf187cabe0f8ddebcdcd9f9adf617c5dae07df835f6e9376c35",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold1/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:11:44+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23025.0,
+      "training_elapsed_seconds": 22080.3607208021,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "516b9f1c609c9a0eaf59d6c46a3bd7ecbecac79a53fdd53257af4cbcc0aa82d1",
+      "completed_at": "2026-09-30T14:39:04+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold1_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391566887,
+      "output_files_verified": 23,
+      "output_marker_sha256": "d8322bfe19955c9c376935b719878436854c58a4da62018a227b9467911bb746",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold1/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:11:49+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23235.0,
+      "training_elapsed_seconds": 22462.44712394895,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "eb64a3a604f9d418012d7efc196ac6ea2134a86d0b029faa1d9e264c42524042",
+      "completed_at": "2026-09-30T14:27:19+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold1_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391561528,
+      "output_files_verified": 23,
+      "output_marker_sha256": "74b3d3d17c4fa540646f83fa26c54a87d51372894f4a637bd80f29d3d51f507a",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold1/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:11:50+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 22529.0,
+      "training_elapsed_seconds": 21513.363104121294,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "74a2f228cf76ec0a6b3d9b971647cf8c95fe55dfc27c861395d9e426509365e3",
+      "completed_at": "2026-09-30T14:26:45+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold2_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391562555,
+      "output_files_verified": 23,
+      "output_marker_sha256": "47a3b29ae1138bfbe9fb4d3e7d8c38145769e22928206c19c49c6186a2a39087",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold2/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:11:55+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 22490.0,
+      "training_elapsed_seconds": 21449.81459769979,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "260cb87de1a1469218a3e7b42f25c21f88f96b7953193925b472aeca6f73df15",
+      "completed_at": "2026-09-30T14:12:39+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold2_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391557748,
+      "output_files_verified": 23,
+      "output_marker_sha256": "fae8b4d1dd345028e1aaf3f193fac48fdff3080d07fa1a89daa1819674a207be",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold2/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:12:02+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 21637.0,
+      "training_elapsed_seconds": 20266.668638754636,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "931e7e5a11c6b317351bbe09a7ae99689ea3ee64f7f4df9374c5c5d4b3cdcc54",
+      "completed_at": "2026-09-30T14:38:39+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold2_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391566413,
+      "output_files_verified": 23,
+      "output_marker_sha256": "812342e2a30c65908d5d384f88721ec742d9c642ce2aea6ba89994c4f88a950d",
+      "physical_gpu": 2,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold2/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:13:06+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23133.0,
+      "training_elapsed_seconds": 22371.74102377193,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "ded4427f937ba5632a8561f29f736f763ec064519fbb4c5f9c9298831390b080",
+      "completed_at": "2026-09-30T14:39:51+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold3_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391552461,
+      "output_files_verified": 23,
+      "output_marker_sha256": "12f8adad60daee80d568a030d457aa7a900902b342a94543a6db1803b52e595a",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold3/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:13:31+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23180.0,
+      "training_elapsed_seconds": 22381.626314993016,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "ee9627a4f774a062cf0ca15f183bb7898867d4008f390928e27dc24358f01ae0",
+      "completed_at": "2026-09-30T14:39:53+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold3_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391552642,
+      "output_files_verified": 23,
+      "output_marker_sha256": "5ee028c7fcf0462ce21edfc782fe75b2b5cd1667cb611bf79e7389e44f2f7ebb",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold3/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:13:36+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23177.0,
+      "training_elapsed_seconds": 22379.99812693894,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822766,
+      "checkpoint_sha256": "cf0c7394c9cbf15ffbd976a226f480ccb04e937de78a57cfa6ba3e15ea9f206c",
+      "completed_at": "2026-09-30T14:14:55+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_embargo_1000ms_fold3_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "embargo_1000ms"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391563115,
+      "output_files_verified": 23,
+      "output_marker_sha256": "534a26c5472f5624cdf88e19c53ddd57ca450aa342ece433f99062a092fb409c",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/embargo_1000ms/fold3/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:13:38+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 21677.0,
+      "training_elapsed_seconds": 20338.935583774,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "1fa56e457941b8f8a1a2a09998c577c4a82a1779519a5aeeb5d96d0ea774d883",
+      "completed_at": "2026-09-30T14:41:04+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold0_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391556006,
+      "output_files_verified": 23,
+      "output_marker_sha256": "4a96b4cb31df789b72b1a672aaeb80078e28accb92e4c1f52c030099174921d9",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold0/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:14:57+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23167.0,
+      "training_elapsed_seconds": 22483.246167156845,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "49d84b851caca96a5e26a6b3b0d11ac2e4cb321afb20db6f58f73f2be26341f7",
+      "completed_at": "2026-09-30T14:42:10+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold0_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391551699,
+      "output_files_verified": 23,
+      "output_marker_sha256": "7f8e9ba7ca231b6101889f718ce821960465b4507d41244dc5a43c7c50fcef7e",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold0/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:17:08+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23102.0,
+      "training_elapsed_seconds": 22520.15597640304,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "0112ec06b35520d41590898118b9e67bbff3817f82fcd6b46eb5b33283a16378",
+      "completed_at": "2026-09-30T14:14:26+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1478,
+      "fold_test_positive_work_groups": [
+        "W001",
+        "W002",
+        "W003",
+        "W004",
+        "W006",
+        "W015",
+        "W017",
+        "W051",
+        "W054",
+        "W056",
+        "W060"
+      ],
+      "fold_test_zero_work_groups": [
+        "W045"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 0,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold0_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391563615,
+      "output_files_verified": 23,
+      "output_marker_sha256": "7c4eda30be66abfb83cf5e653c1acdee996a03298b1e33fee1f77b2e96e20feb",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold0/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:17:06+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 21440.0,
+      "training_elapsed_seconds": 19951.49464806076,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "1f7577f845097da356c283256ec96450908d4306e76ea4d67a36dbc1d6664ec6",
+      "completed_at": "2026-09-30T14:16:59+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold1_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391568308,
+      "output_files_verified": 23,
+      "output_marker_sha256": "e129e8b567b72a322ddcb978a307636d254789d746f764ef33121e58583da8f9",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold1/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:17:10+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 21589.0,
+      "training_elapsed_seconds": 20042.405011200346,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "87243e86b5e5c0244a2e9bbfbbdd6d5a2a2522bde05695a5cd90dc2ff73c3596",
+      "completed_at": "2026-09-30T14:41:41+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold1_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391548453,
+      "output_files_verified": 23,
+      "output_marker_sha256": "44fdad0d1d9f31a08dd70bf56da5a34a697cd74a333b30d43ff3c2df9c778cd2",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold1/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:17:22+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23059.0,
+      "training_elapsed_seconds": 22443.587148549035,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "09fb4119b2253a3cbe5b25c964e6cb83527e8fc5c870eaa184cf952e817ac12e",
+      "completed_at": "2026-09-30T14:42:10+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1649,
+      "fold_test_positive_work_groups": [
+        "W007",
+        "W009",
+        "W010",
+        "W032",
+        "W034",
+        "W035",
+        "W038",
+        "W039",
+        "W043",
+        "W046",
+        "W053"
+      ],
+      "fold_test_zero_work_groups": [
+        "W013"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 1,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold1_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391567582,
+      "output_files_verified": 23,
+      "output_marker_sha256": "e71982245b9cf4d6cfbc17cf6985e40a5a11b4716bc727064cd3eb0aa63cdb05",
+      "physical_gpu": 3,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold1/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:17:14+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 23096.0,
+      "training_elapsed_seconds": 22522.638529981952,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "4a4ed6456944f845f56b83ba5f1f8ee63058b5bfaa14d39be4f4a3bf9b324167",
+      "completed_at": "2026-09-30T14:04:51+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold2_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391566587,
+      "output_files_verified": 23,
+      "output_marker_sha256": "82f5345326785cae16deece124367c4422356b3415575481dc4cc188ca39d172",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold2/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:18:11+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 20800.0,
+      "training_elapsed_seconds": 19420.59981690906,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "676a335a9b165ac6490899bd2a6e62621abc7064aaa4c82135372686934f839f",
+      "completed_at": "2026-09-30T14:03:06+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold2_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391553516,
+      "output_files_verified": 23,
+      "output_marker_sha256": "8205ee696a5e9704bc360cbc465f408c3345e26d95f663ff137acafb2fb1f965",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold2/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:18:04+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 20702.0,
+      "training_elapsed_seconds": 19326.431287949905,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "a7d8df272a4fb2748c6063c7536b8ba3da3b72014b86e5a989e55e541f93f16d",
+      "completed_at": "2026-09-30T13:38:39+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1548,
+      "fold_test_positive_work_groups": [
+        "W014",
+        "W016",
+        "W020",
+        "W022",
+        "W024",
+        "W033",
+        "W036",
+        "W040",
+        "W041",
+        "W044",
+        "W057",
+        "W058"
+      ],
+      "fold_test_zero_work_groups": [],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 2,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold2_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391571350,
+      "output_files_verified": 23,
+      "output_marker_sha256": "0bb07ed1749acf8368837bfc067bc86ae4341dc7d5c456420a11a4173381558b",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold2/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:18:07+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 19232.0,
+      "training_elapsed_seconds": 17899.962647461332,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "239258f0c2d2972ecde1536ce15b33079f1fa975396eacdba0bc54d01af79f1c",
+      "completed_at": "2026-09-30T14:02:32+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold3_seed17",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 17,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "80fb184af9825f11ed7efb3b64bca5732a8659494e717f2d166186df8f726c4f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391558034,
+      "output_files_verified": 23,
+      "output_marker_sha256": "d216f7e9cc8cfb65bdc48775365e5a306dc35226faca705200a9a69d5c1f919d",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold3/seed17/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:18:12+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 20660.0,
+      "training_elapsed_seconds": 19371.149765122216,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "188cd79356f909ccfb7772334904648b88d9c876fb220cc1c4d31849125d293c",
+      "completed_at": "2026-09-30T14:02:29+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold3_seed29",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 29,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "d1dd6db44f4bd9ba66395b46c877153c7c04427a3a645131fe1b82f1694edbf7",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391542855,
+      "output_files_verified": 23,
+      "output_marker_sha256": "9a84615c01bc9bf431e5683b3c9809c7f479392498a60af39c518b74281db787",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold3/seed29/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:19:16+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 20593.0,
+      "training_elapsed_seconds": 19226.550238521304,
+      "training_history_rows": 200
+    },
+    {
+      "checkpoint_bytes": 390822638,
+      "checkpoint_sha256": "b602e8d07d43aa7a2dbd3d662ddc0f6c601212c45d51977a115cdf918ff711cb",
+      "completed_at": "2026-09-30T14:02:40+00:00",
+      "epochs_started": 5,
+      "fold_test_frames": 1385,
+      "fold_test_positive_work_groups": [
+        "W018",
+        "W019",
+        "W021",
+        "W025",
+        "W027",
+        "W028",
+        "W031",
+        "W042",
+        "W048",
+        "W050",
+        "W052"
+      ],
+      "fold_test_zero_work_groups": [
+        "W055"
+      ],
+      "fresh_initialization": true,
+      "gpu_name": "NVIDIA H100 PCIe",
+      "history": {
+        "active_pre_scientific_attempt_id": null,
+        "attempts": 1,
+        "excluded_attempts": 0,
+        "exclusion_reasons": [],
+        "scientific_attempt_id": "attempt_0001",
+        "scientific_attempts": 1
+      },
+      "identity": {
+        "experiment_suite": "icce_model_extension_72",
+        "family": "leakage",
+        "fold": 3,
+        "model_name": "unet_resnet50",
+        "name": "rgb10k_unet_resnet50_w_excluded_fold3_seed41",
+        "optimizer_updates": 10000,
+        "scheduler_horizon_updates": 10000,
+        "seed": 41,
+        "variant": "w_excluded"
+      },
+      "initialization_sha256": "7f1f0d5b3011b713072aadf30e31428772b3de97e0e6e32da11931075fd4b78f",
+      "optimizer_parameter_state_steps": [
+        10000
+      ],
+      "output_bytes_verified": 391563028,
+      "output_files_verified": 23,
+      "output_marker_sha256": "752f1ad359a88e14a41892e3c482ad890fecf388ae5bc3f258e3b9b23c2ad07a",
+      "physical_gpu": 1,
+      "processed_samples": 160000,
+      "relative_attempt": "icce_2027/model_extension_72/runs/unet_resnet50/w_excluded/fold3/seed41/attempts/attempt_0001",
+      "started_at": "2026-09-30T08:19:19+00:00",
+      "status": "COMPLETE_INTEGRITY_PASS",
+      "terminal_update": 10000,
+      "total_elapsed_seconds": 20601.0,
+      "training_elapsed_seconds": 19227.119652011897,
+      "training_history_rows": 200
+    }
+  ],
+  "schema_version": "1.0",
+  "status": "PASS",
+  "summary": {
+    "calendar_span_hours": 83.48388888888888,
+    "checkpoint_bytes_verified": 15685486992,
+    "completed_and_verified": 72,
+    "conditions": {
+      "adjacent": 24,
+      "embargo_1000ms": 24,
+      "w_excluded": 24
+    },
+    "duplicate_scientific_attempts": 0,
+    "earliest_start_utc": "2026-09-27T03:13:08+00:00",
+    "excluded_attempts": 0,
+    "failed_attempt_files": 0,
+    "latest_completion_utc": "2026-09-30T14:42:10+00:00",
+    "matched_fold_seed_groups_verified": 24,
+    "models": {
+      "segformer_b0": 36,
+      "unet_resnet50": 36
+    },
+    "output_bytes_verified": 15739583355,
+    "output_files_verified": 1656,
+    "physical_gpu_counts": {
+      "0": 17,
+      "1": 13,
+      "2": 17,
+      "3": 25
+    },
+    "scientific_attempts": 72,
+    "total_attempts": 72,
+    "total_elapsed_hours_min_median_max": [
+      5.342222222222222,
+      7.969583333333333,
+      11.849722222222223
+    ],
+    "total_processed_samples": 11520000,
+    "total_updates": 720000,
+    "training_elapsed_hours_min_median_max": [
+      4.972211846517037,
+      7.7983931053940125,
+      11.707284650393607
+    ],
+    "training_elapsed_hours_sum": 602.8181401486031
+  },
+  "upstream_assets_verified": {
+    "asset_spec_path": "/ssd1/choi/nia_develop/leakage_72/frozen_assets.json",
+    "asset_spec_sha256": "e89656eb02a226623a03c732a1d475288e0f9f01eaceae4969bbe253eea6cc3f",
+    "assets": {
+      "archive_inventory": {
+        "path": "/ssd1/choi/nia_paper/manifests/g0_sources.csv",
+        "sha256": "8a376179fc5d432e3f02d2c75d09e3ae5540457fcc24d05b00d98815bd07e806",
+        "size_bytes": 3145
+      },
+      "c2_hash_marker": {
+        "path": "/ssd1/choi/nia_paper/artifacts/audit/v2_c2_output_sha256.csv",
+        "sha256": "7ca860cae9aedb3ba57c0bfb1e18c3c9d739b613b52020601329197d56561e83",
+        "size_bytes": 4261
+      },
+      "c3_hash_marker": {
+        "path": "/ssd1/choi/nia_paper/artifacts/audit/v2_c3_output_sha256.csv",
+        "sha256": "460430cd55986469bc70383f62c1b5a6862df9a6d9f37a559af2b6bfde3410b9",
+        "size_bytes": 4632
+      },
+      "confirmatory_roles": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_c2_confirmatory_roles.csv",
+        "sha256": "81c82fb9b4290291ef0437488e209386f6cff96719fd003d53ca095730927193",
+        "size_bytes": 30811
+      },
+      "confirmatory_work_groups": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_confirmatory_work_groups.csv",
+        "sha256": "71f702f248bdbfafbaa33cd75c7a4088da5b7e9a710cf1207c6c21a02be96f53",
+        "size_bytes": 2746
+      },
+      "development_work_groups": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_development_work_groups.csv",
+        "sha256": "2f00666fc43740cb4d895acd23011ed54c9b51c2f99d47dce6f35490e39938a7",
+        "size_bytes": 852
+      },
+      "evaluation_contract": {
+        "path": "/ssd1/choi/nia_paper/configs/evaluation_protocol_v2.yaml",
+        "sha256": "c2cde9ba4b188720e26c873eddd5a7fafdcbef86c94bccec15964855b7cc3e00",
+        "size_bytes": 36229
+      },
+      "exact_pair_index": {
+        "path": "/ssd1/choi/nia_paper/manifests/g1_pairs.csv.gz",
+        "sha256": "6c905691bf5df132b54ea4a1b360de0a4ace60f2531e2a46b89d20f399f9be37",
+        "size_bytes": 686665
+      },
+      "frame_support": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_c2_frame_support.csv.gz",
+        "sha256": "bf45b1903dd460f8bcdd9cbd1a4b07e23bed6c873b8a429e39a22e0f42e287df",
+        "size_bytes": 897966
+      },
+      "imagenet_resnet50": {
+        "path": "/home/choi/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth",
+        "sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a",
+        "size_bytes": 102530333
+      },
+      "label_contract": {
+        "path": "/ssd1/choi/nia_paper/configs/label_contract.yaml",
+        "sha256": "34b737009b124143e65a385ac7e9a3645316c10dca8546dbe6a51abe7a30bed3",
+        "size_bytes": 4277
+      },
+      "matched_common_base": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_c3_common_base.csv.gz",
+        "sha256": "7d870d281a6b3eb67477a2700787ce55eff6015c4e33a9e3830ca6c5ed24c736",
+        "size_bytes": 1444835
+      },
+      "matched_exposure_slots": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_c3_exposure_slots.csv.gz",
+        "sha256": "b33b8fdff3e784dd4aeeac678bf5b43b40004e4f6fd0a4a9df1c20c9b1b12680",
+        "size_bytes": 1103653
+      },
+      "matched_pool_contract": {
+        "path": "/ssd1/choi/nia_paper/configs/p1t_matched_pool_v2_a2.yaml",
+        "sha256": "cd0134a2fae1e03eef8353041a6c628f01d973c405c8a4902ecb03f63502b1f5",
+        "size_bytes": 15872
+      },
+      "matched_pool_summary": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_c3_pool_summary.csv",
+        "sha256": "60df0080a093a9d759baab1940dce36c910903e1305dcf190c32b086e3dac058",
+        "size_bytes": 3855
+      },
+      "metadata_contract": {
+        "path": "/ssd1/choi/nia_paper/configs/metadata_contract.yaml",
+        "sha256": "2be32e1744dcc4bf558eab9dd7bbe1b4560eae41ccf027e391781de982ee45bc",
+        "size_bytes": 6390
+      },
+      "p1t_candidates": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_c2_p1t_candidates.csv.gz",
+        "sha256": "6b436575069ce76438cb320f777fd5ed752d77d04451de86438ad55a590f648c",
+        "size_bytes": 1802203
+      },
+      "p2_folds": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_p2_folds.csv",
+        "sha256": "d587fc4ae0e169a94f9d5b7500950c3406c20cb8563c4b2d6ee0c9b80d90182f",
+        "size_bytes": 852
+      },
+      "p2s_folds": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_p2s_folds.csv",
+        "sha256": "4c4d039d7cb31ea593d442c7994bc00fbc5582fe988a287c4f7f6ff7fc8d8229",
+        "size_bytes": 853
+      },
+      "pair_metadata": {
+        "path": "/ssd1/choi/nia_paper/manifests/g3_pair_metadata.csv.gz",
+        "sha256": "897fc1c618eaa9936ca8ea574ecfd16b056671c7ec930da0ba3a1ad5bc0f3e75",
+        "size_bytes": 553661
+      },
+      "raw_asset_index": {
+        "path": "/ssd1/choi/nia_paper/manifests/g1_files.csv.gz",
+        "sha256": "7bad0b2284636f63537468b830d242c920a3f1cab26f9142e8dc561c0b7e865f",
+        "size_bytes": 18930202
+      },
+      "reference_positive": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_c2_reference_positive.csv",
+        "sha256": "ff6e6256cb61c25fbfc19be5607321ce7b47a4ea12840ae335e915ab4f368860",
+        "size_bytes": 24339
+      },
+      "sensor_target_contract_rows": {
+        "path": "/ssd1/choi/nia_paper/manifests/g2_pair_targets.csv.gz",
+        "sha256": "03e236d3baeb076b3b9e3e6163019149f6801fce5e3816b4c11acba1002511c9",
+        "size_bytes": 861605
+      },
+      "work_index": {
+        "path": "/ssd1/choi/nia_paper/manifests/v2_c2_work_index.csv",
+        "sha256": "126b84d0b6fb6a607018c24c79478ad956a77b0039138f028f1ae3cdb6b36499",
+        "size_bytes": 1715
+      }
+    },
+    "binding_overlap_verified": 13,
+    "binding_path": "/ssd1/choi/nia_develop/protocol/upstream_binding.json",
+    "binding_sha256": "94787b5a4dfff06c2a3d85e205e9e6e951a6e110a50040a9c365bf58b16ddc58",
+    "direct_assets_verified": 24,
+    "schema_version": "1.0",
+    "upstream_head": "8a777faa660eaf35f1607a9e026e35922dc9679b",
+    "upstream_root": "/ssd1/choi/nia_paper"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Post hoc descriptive decomposition of the stored primary endpoint; no checkpoint, prediction, training, new split or new hypothesis test.",
+  "identity": "1 - IoU = FN/U + FP/U with U = TP + FP + FN, per W x seed; seed-first within W, then mean over 45 reference-positive W. Contrasts: Delta IoU = -Delta miss_share - Delta fp_share.",
+  "recall": "TP/(TP+FN) per W x seed, same aggregation. Precision omitted: undefined in W x seed cells with no predicted abnormal pixels.",
+  "intervals": {
+    "method": "paired W-bootstrap percentile 95%, pointwise",
+    "resamples": 10000,
+    "seed": 20260804,
+    "multiplicity_claim": null,
+    "p_values": null
+  },
+  "reference_zero_W": "W013, W045, W055: predicted abnormal pixels per frame (all are false positives), seed-first within W then W-macro; descriptive only.",
+  "checks": {
+    "rows": 1296,
+    "iou_matches_stored_primary_estimates": true,
+    "per_W_identity_holds": true,
+    "contrast_additivity_holds": true,
+    "sources_unchanged": true
+  },
+  "sources": {
+    "deeplab_seed_W": {
+      "path": "icce_2027/long_budget_analysis_20260920/primary_seed_W.csv",
+      "sha256": "81a493a17f9ecc0909cfc4cc222e2820a7af223ac3957da453aec156be584b33"
+    },
+    "extension_seed_W": {
+      "path": "icce_2027/model_extension_analysis_20261007/primary_seed_W.csv",
+      "sha256": "0f7d214e3e0e339dcad30bc09a220f3e27070504a803194689906ba5469f5ece"
+    },
+    "deeplab_estimates": {
+      "path": "icce_2027/long_budget_analysis_20260920/primary_estimates.csv",
+      "sha256": "e88872d7620c972598cc27214d67ad4ed4763cde9216cf7eb429d50486ff2c41"
+    },
+    "extension_estimates": {
+      "path": "icce_2027/model_extension_analysis_20261007/primary_estimates.csv",
+      "sha256": "fc355ae49892f06004db7e1130b383d9206e7b41fad772317792271d77b010dc"
+    }
+  },
+  "script": "icce_2027/revision_analysis_20261019/error_decomposition.py",
+  "script_sha256": "f9c77022dc48e622134772e08fa634f2ff0ebb06c388ad05b21233b427ae57c2"
+}

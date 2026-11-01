@@ -1,0 +1,15 @@
+{
+  "date_kst": "2026-09-20",
+  "integrity": "PASS 36/36",
+  "analysis_input_output_checks": "PASS",
+  "independent_scalar_crosschecks": 217,
+  "report_relative_links": "PASS",
+  "maximum_overlapping_attempts_by_gpu": {
+    "0": 6,
+    "1": 6,
+    "2": 6,
+    "3": 6
+  },
+  "report_sha256": "d208c9d377abf7c797cb02c31569df20c4cf7a57b6cf5cbb6cf38445d4353f2a",
+  "independent_report_review": "PASS; scientific claims and official ICCE rules checked"
+}

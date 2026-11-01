@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "analysis_date_kst": "2026-08-30",
+  "authorization": "User explicitly requested joint result analysis and paper direction after all 222 trainings completed.",
+  "result_policy": {
+    "original_run_outputs_modified": false,
+    "checkpoints_loaded_for_inference": false,
+    "outer_test_reinference_performed": false,
+    "v1_extension_results_used": false,
+    "statistical_unit": "W/work-process group",
+    "seed_handling": "mean across seeds 17/29/41 inside W before inference",
+    "bootstrap": "10000 W-cluster resamples; seed 20260804",
+    "paired_test": "100000 sign-flip draws; seed 20260805",
+    "SESOI_or_equivalence_claim": false
+  },
+  "integrity": {
+    "planned_runs": 222,
+    "complete_runs": 222,
+    "missing_or_failed_runs": 0,
+    "leakage_72_complete": 72,
+    "core222_extension_v2_complete": 150,
+    "terminal_optimizer_update": 2000
+  },
+  "supports": {
+    "P1T_reference_positive_W": 45,
+    "P1T_zero_positive_W": 3,
+    "P2_reference_positive_W": 47,
+    "P2_zero_positive_W": 1,
+    "P2S_reference_positive_W": 47,
+    "P2S_zero_positive_W": 1,
+    "P0_reference_positive_W": 56,
+    "P0_zero_positive_W": 4
+  },
+  "bound_inputs": {
+    "leakage_72_freeze_sha256": "bf7140930d9a50093a7a567f95663feacc0624262d20ac7fa29971e4ebbb83b3",
+    "core222_extension_v2_freeze_sha256": "8d73325fc6f3d58ce0605fe61446cc62b6622186542cf37d1e196ddb721921d0",
+    "official_leakage72_aggregate_manifest_sha256": "ab387051a022f4e77d9c5734cf2f7bb5f31d21d1540113c3e396c25578f99b5a",
+    "official_leakage72_formal_analysis_sha256": "493a441db0006b0bf392bc41136fc2875529377b77c3823ccf8534918373528e",
+    "official_corrected72_formal_analysis_sha256": "bd8f685cc588adecabab9c4789826fb54dcbe37e53b4a9057603038ec7b2ff1e"
+  },
+  "analysis_order": [
+    "P1T matched primary",
+    "P1T natural sensitivity",
+    "P2 corrected benchmark and exact joint four-test Holm family",
+    "P2S stronger design-cell sensitivity",
+    "P0 released TS-to-VS descriptive anchor reviewed last"
+  ],
+  "outputs": [
+    "primary_estimates.csv",
+    "primary_contrasts.csv",
+    "p2_joint_holm.csv",
+    "key_secondary_estimates.csv",
+    "efficiency.csv",
+    "../RESULTS_AND_PAPER_DIRECTION.md"
+  ]
+}

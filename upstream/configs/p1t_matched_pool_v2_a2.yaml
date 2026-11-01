@@ -1,0 +1,370 @@
+schema_version: "1.0"
+contract_id: nia_spatter_p1t_matched_pool_v2_a2
+status: EXECUTABLE_CLOSURES_APPLIED_PENDING_REVIEWER_FREEZE
+drafted: "2026-07-23"
+frozen: null
+status_history:
+  - status: FROZEN_BEFORE_PARTITION_SOLVER
+    date: "2026-07-23"
+    note: >-
+      Self-declared. Independent review did NOT accept this label and identified two
+      execution blockers and two record closures. Retained here for provenance.
+  - status: EXECUTABLE_CLOSURES_APPLIED_PENDING_REVIEWER_FREEZE
+    date: "2026-07-23"
+    note: >-
+      All four reviewer closures implemented: geometry-bypass parameter removed from the
+      production builder, strict boolean eligibility validation, A1 dependency binding
+      and hash coverage, and explicit model-seed status. Awaiting reviewer freeze.
+      This status does NOT authorise partition-solver execution or any training run.
+status_semantics: >-
+  A status label in this file is a record of intent, never an authorisation. Execution
+  authority comes only from the reviewer judgement recorded in docs/PROJECT_STATUS.md.
+frozen_before:
+  - partition_solver_execution
+  - any_p1t_training
+  - any_confirmatory_inference
+supersedes_conflicting_prose: []
+depends_on:
+  a0_contract: configs/protocol_v2_a0.yaml
+  a1_support_manifest: manifests/v2_a1_p1t_support.csv.gz
+
+pre_result_state:
+  long_running_training_started: false
+  held_out_inference_performed: false
+  confirmatory_model_outputs_viewed: false
+  partition_solver_executed: false
+
+# ---------------------------------------------------------------------------
+# Design: paired-substitution matched pool
+# ---------------------------------------------------------------------------
+design:
+  name: paired_substitution_matched_pool
+  primary_analysis: matched_pool
+  sensitivity_analysis: natural_pool
+  matching_unit: test_work_group
+  rejected_alternatives:
+    global_quota_at_overall_minimum_118:
+      adopted: false
+      reason: discards far more information than per-W quotas
+    same_w_component_matching:
+      adopted: false
+      reason: >-
+        w_excluded has zero same-W support by definition, so equalising the same-W
+        component would force every condition to zero and collapse the contrast
+    incomplete_matching_with_pool_size_as_covariate:
+      adopted: false
+      reason: >-
+        leaves unique-pool size confounded with condition; the paired-substitution
+        design removes the confound instead of reporting it
+
+  held_constant_across_all_conditions:
+    - test_support
+    - common_non_test_base
+    - unique_training_pool_size
+    - optimizer_updates
+    - exposure_slot_size
+  deliberately_varied:
+    - exposure_slot_contents
+  interpretation: >-
+    The exposure slot is the experimentally manipulated component, not a confound.
+
+# ---------------------------------------------------------------------------
+# Quota
+# ---------------------------------------------------------------------------
+quota:
+  symbol: q_w
+  definition: eligible same-W official-TS frames retained after the 1 s union embargo
+  source_condition: embargo_1000ms
+  source_manifest: manifests/v2_a1_p1t_support.csv.gz
+  label_blind: true
+  timing_only: true
+  observed_all_60_w:
+    min: 118
+    median: 318
+    max: 621
+    sum: 20297
+  label_stratification:
+    adopted: false
+    reason: >-
+      three W have zero retained abnormal frames at 1 s; stratifying the quota on label
+      support would let outcome information drive sampling
+  abnormal_support_use: reporting_and_interpretation_only
+
+# ---------------------------------------------------------------------------
+# Pool construction
+# ---------------------------------------------------------------------------
+pool_construction:
+  notation:
+    w: test work group of the outer fold
+    t_w: non-test twin work group from the same design cell
+    q_w: exposure slot size for w
+    R_w: reserve of q_w eligible TS frames drawn from t(w)
+    B_f: common non-test base for fold f
+  fold_geometry:
+    test_work_groups_per_fold: 12
+    non_test_work_groups_per_fold: 36
+    inherited_from: P2 outer fold assignment
+  test_support_definition: >-
+    The eligible official VS frames of the 12 P2 outer-test W of the fold. Identical
+    across every condition of that fold.
+  common_base_definition: >-
+    All eligible official TS frames of the 36 non-test confirmatory W, minus the union
+    of the 12 reserves R_w of that fold.
+  embargo_definition: >-
+    Closed union boundary: a same-W official-TS frame is excluded when it lies within
+    |dt| <= threshold of any eligible official-VS frame of the same W AND the same
+    capture date. Frames on a different date or in a different W are never excluded.
+    Identical semantics to the V2-A1 audit.
+  conditions:
+    adjacent:
+      exposure_slot_source: same_work_group
+      candidate_set: eligible same-W TS with no embargo
+    embargo_100ms:
+      exposure_slot_source: same_work_group
+      candidate_set: eligible same-W TS surviving the 100 ms closed union embargo
+    embargo_500ms:
+      exposure_slot_source: same_work_group
+      candidate_set: eligible same-W TS surviving the 500 ms closed union embargo
+    embargo_1000ms:
+      exposure_slot_source: same_work_group
+      candidate_set: eligible same-W TS surviving the 1 s closed union embargo
+      note: at this condition the candidate set equals the quota, so all are used
+    w_excluded:
+      exposure_slot_source: same_design_cell_twin_reserve
+      candidate_set: R_w
+      note: contains no frame from the test W
+
+# ---------------------------------------------------------------------------
+# Hard constraints the partition solver must satisfy
+# ---------------------------------------------------------------------------
+solver_hard_constraints:
+  p1t_uses_p2_outer_fold_assignment: true
+  rules:
+    - id: twin_is_non_test_in_same_fold
+      statement: >-
+        For every P1T test W, its same-design-cell twin must be a non-test W of the same
+        outer fold, so the twin reserve always exists.
+    - id: cell_twins_never_share_a_test_fold
+      statement: >-
+        The two W of a design cell must never be assigned to the same P2 test fold.
+    - id: development_cells_stay_whole
+      statement: >-
+        Both W of a development design cell remain in the permanent development
+        population and never enter a confirmatory fold.
+    - id: p1g_feasibility_excluded
+      statement: >-
+        P1G feasibility must not appear in the solver objective or constraints (A0).
+  violation_behaviour: fail_fast_before_pool_construction
+  enforced_by: nia_spatter.audit.matched_pool.validate_fold_roles
+
+
+# ---------------------------------------------------------------------------
+# Estimands and contrasts (A0 contrast names)
+# ---------------------------------------------------------------------------
+estimands:
+  contrasts:
+    - id: local_temporal_redundancy
+      contrast: adjacent - embargo_1000ms
+      a0_name: local temporal-redundancy contrast
+      description: >-
+        Same W and same quota; only the temporal proximity composition of the exposure
+        slot changes.
+    - id: residual_same_group_context
+      contrast: embargo_1000ms - w_excluded
+      a0_name: residual same-W/context contrast
+      description: >-
+        Exchanges 1-s-eligible same-W support for same-design-cell cross-W reserve.
+      prohibited_name: identity effect / session effect
+    - id: total_split_dependence
+      contrast: adjacent - w_excluded
+      a0_name: total split-dependence
+      description: >-
+        The sum of both differences under the matched design; controlled total
+        split-dependence.
+      prohibited_name: temporal leakage effect
+  interpretation_constraint: >-
+    These are nested operational contrasts, not independent factorial effects and not
+    causal main effects. Attribution is order- and intervention-dependent.
+
+# ---------------------------------------------------------------------------
+# Feasibility (independently reproduced, all 60 W as hypothetical test W)
+# ---------------------------------------------------------------------------
+feasibility:
+  scope: all_60_w_structural_check_partition_independent
+  every_twin_can_supply_reserve: true
+  failing_work_groups: 0
+  min_twin_remaining_after_reserve: 96
+  median_twin_remaining_after_reserve: 680.5
+  tightest_case:
+    test_work_id: W013
+    twin_work_id: W031
+    quota_q_w: 294
+    twin_eligible_training: 390
+    twin_remaining_after_reserve: 96
+  audit_artifact: artifacts/audit/v2_a2_matched_pool_feasibility.json
+
+# ---------------------------------------------------------------------------
+# Deterministic sampling
+# ---------------------------------------------------------------------------
+sampling:
+  label_blind: true
+  priority_function: >-
+    SHA-256 over (contract_id, fold, replicate, work_id, pair_key, namespace).
+    Frames are ordered by ascending hex digest; pair_key breaks ties deterministically.
+  selection_rule: >-
+    Take the first q_w frames in ascending priority order (smallest digest first) from
+    the condition candidate set.
+  identical_priority_stream_across_temporal_conditions: true
+  namespaces:
+    exposure: used for same-work-group exposure slots
+    reserve: used for twin reserves, independent of the exposure stream
+
+  # --- training-time sampler, frozen ---
+  training_sampler:
+    scheme: uniform_without_replacement_within_epoch
+    reshuffle_between_epochs: true
+    reshuffle_seed: >-
+      derived deterministically from (contract_id, fold, replicate, model_seed, epoch)
+    cycling: >-
+      the pool is traversed repeatedly until the fixed optimizer-update budget is
+      reached
+    drop_last: true
+    drop_last_rationale: >-
+      Every optimizer step therefore consumes a full batch, and the epoch remainder is
+      discarded. With drop_last false, pools of different size (notably the natural
+      pools) would produce different partial-batch frequencies, so equal optimizer
+      updates would no longer imply an equal number of processed samples or a
+      comparable batch-size trajectory.
+    partial_batches: none
+    batch_size: identical across all conditions of a fold
+    optimizer_updates: fixed, identical across all conditions and across matched and
+      natural analyses
+    processed_samples_control: fixed_updates_times_fixed_batch_size
+    matches_runner_default: true  # src/nia_spatter/training/runner.py uses drop_last=training
+
+replicates:
+  pool_replicate_indices: [0, 1, 2]
+  paired_across_conditions: true
+  pairing_rule: >-
+    Replicate r is compared with replicate r of every other condition, so all condition
+    contrasts are paired at the replicate level.
+  model_seed_binding:
+    scheme: one_to_one_with_pool_replicate
+    statement: >-
+      Pool replicate r is trained with model seed s_r under a fixed 1:1 binding, so pool
+      resampling and optimisation noise are not crossed.
+  pool_replicates_increase_w_level_sample_size: false
+  seed_repeats_increase_w_level_sample_size: false
+  variance_decomposition:
+    performed: false
+    reporting_label: joint training stochasticity
+    statement: >-
+      Because pool replicate and model seed are bound 1:1, pool-sampling variability and
+      optimisation variability are not separately identified and are reported jointly.
+
+# ---------------------------------------------------------------------------
+# Natural-pool sensitivity
+# ---------------------------------------------------------------------------
+natural_pool:
+  role: sensitivity
+  definition: >-
+    All 36 non-test W eligible TS frames plus every same-W TS frame that the condition
+    admits, without quota or substitution.
+  intentionally_varies:
+    - unique_pool_size
+    - same_w_frame_proportion
+    - epoch_equivalent_exposure
+  rationale: >-
+    Closer to the real released-allocation mixture; the variation is a property of the
+    estimand, not a defect.
+  required_per_condition_reporting:
+    - unique_frames
+    - same_w_frame_proportion
+    - per_w_contribution
+    - abnormal_frame_support
+    - abnormal_pixel_support
+    - effective_passes_or_expected_draws_per_frame
+  conditions_executed:
+    - adjacent
+    - embargo_100ms
+    - embargo_500ms
+    - embargo_1000ms
+    - w_excluded
+  sampler_and_budget: >-
+    Identical optimizer updates, batch size, drop_last, and sampler rules as the matched
+    analysis; only the pool definition differs.
+  expected_draws_per_frame_reported: true
+  expected_draws_rationale: >-
+    Natural pools differ in size, so with fixed updates and full batches the expected
+    number of times each frame is drawn differs by condition. This is reported rather
+    than removed, because it is a property of the natural-pool estimand.
+  promotion_to_primary:
+    adopted: false
+    reason: >-
+      cannot separate pool size from same-W exposure, weakening RQ2 and the mechanism
+      claim
+
+# ---------------------------------------------------------------------------
+# Terminology
+# ---------------------------------------------------------------------------
+terminology:
+  one_second_condition_name: 1-s-eligible same-W support
+  prohibited_descriptions_of_1s:
+    - far
+    - context-purged
+    - independent
+  reason: >-
+    Every W still shares official-VS proxy-segment context after the 1 s embargo, as
+    formally established by V2-A1.
+
+# ---------------------------------------------------------------------------
+# Invariants enforced by tests
+# ---------------------------------------------------------------------------
+invariants:
+  - identical exposure slot size across all conditions
+  - identical unique pool size across all conditions
+  - identical common non-test base across all conditions
+  - w_excluded pool contains no frame from the test W
+  - temporal condition pools contain exactly q_w test-W frames
+  - no duplicate frames within a pool
+  - selection independent of input row order
+  - selection independent of label columns
+  - shared priority stream ranks common frames identically across conditions
+  - exposure and reserve namespaces are independent
+  - replicates are distinct yet individually reproducible
+  - insufficient candidates or unknown conditions fail fast
+  - every design cell contains exactly two W
+  - twin reserve feasible for all 60 W with minimum remaining 96
+
+not_yet_frozen:
+  - assignment of W to outer folds (requires the partition solver)
+  - family-specific optimizer update budget
+  - checkpoint rule
+  - SESOI and practical-equivalence margin
+  - exact model-seed values s_0, s_1, s_2 bound 1:1 to pool replicates 0, 1, 2
+
+model_seeds:
+  binding_scheme_frozen: true          # 1:1 with pool replicate; see replicates above
+  exact_values_frozen: false
+  values: null
+  freeze_requirement: >-
+    The exact integer seed values must be frozen, hashed, and included in the external
+    timestamp commitment before any confirmatory P1T training run. Until then the
+    binding scheme is frozen but the values are not, and this contract must not be read
+    as authorising a training run.
+
+# ---------------------------------------------------------------------------
+# Dependency binding
+# ---------------------------------------------------------------------------
+dependency_binding:
+  a1_hash_manifest: artifacts/audit/v2_a1_output_sha256.csv
+  bound_paths:
+    - src/nia_spatter/audit/p1t_feasibility.py
+    - manifests/v2_a1_p1t_support.csv.gz
+  rationale: >-
+    A2 reuses the V2-A1 embargo implementation (retained_training_frames) rather than
+    maintaining a second copy, so the A1 embargo code is an A2 dependency. It is covered
+    by the A2 hash manifest and additionally re-verified against the frozen A1 hash
+    manifest at audit time, so an A1 change cannot silently alter the A2 contract.
+  verification_behaviour: fail_fast_on_hash_drift
+  enforced_by: scripts/run_v2_a2_matched_pool_feasibility.py::verify_a1_binding

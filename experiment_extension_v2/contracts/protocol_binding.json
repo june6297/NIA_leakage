@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "suite_namespace": "core222_extension150_v2",
+  "decision_date": "2026-08-24",
+  "decision_basis": "User approved a clean, independent v2 redesign after the v1 validation-lineage implementation failure was diagnosed without performance aggregation or interpretation.",
+  "scientific_amendment": {
+    "reason_codes": [
+      "V1_VALIDATION_LINEAGE_PRODUCER_CONSUMER_MISMATCH",
+      "V1_OPERATOR_GPU_SCHEDULE_MISCLASSIFIED_AS_SCIENTIFIC_SOURCE"
+    ],
+    "matrix_changed": false,
+    "support_changed": false,
+    "numerical_recipe_changed": false,
+    "randomness_pairing_changed": false,
+    "execution_namespace_changed": true,
+    "v1_checkpoint_reuse": false,
+    "v1_resume_or_warm_start": false,
+    "v2_extension_runs_required_fresh": 150,
+    "v1_performance_aggregated_or_interpreted_for_this_decision": false
+  },
+  "semantic_golden": {
+    "extension_scientific_identity_sha256_v1_basis": "9a30c741c75964e36d2e4b079be37c6815137dc91906ce7f8327be44bbd38d4f",
+    "selector_semantic_sha256": "6b65c4d274f5015c03a5221c156712165c7cf62a1c25a210dcafddbfe55f8535",
+    "support_fingerprint_sha256": "c81fb686be37d3a2dd8d53f49a263b439157d1750d26df1945cf3d3597f4b9af",
+    "selectors": 50,
+    "extension_identities": 150,
+    "protected_minimal72_source_identities": 72,
+    "core_total": 222
+  },
+  "governing_document_snapshot": {
+    "policy": "historical_hash_binding_only; later edits to live governance documents are not executable-source drift for this already-versioned suite",
+    "files": {
+      "AGENTS.md": "61cb3f3adf140b4c1a533eb76e30b7924afb171c0ea32c95109ddf18ea60cc87",
+      "00_PROJECT_CHARTER.md": "e5aa6167d5e39541bc6e151bd1c146103df5d38a9b7bf1ccba92d4ab9153bc5b",
+      "01_CONFIRMATORY_PROTOCOL.md": "eadb4024a40780c4968ef933ae37b5adea3887a686609452f758bc8ae89e5a25",
+      "02_AI_HANDOFF.md": "3dea0141e6398ce18d4ec655c0fb3381b8da3b5574296065827536618224bd62",
+      "03_IMPLEMENTATION_GATES.md": "3d95e14fbac2d6b31bb78b3dd0a240ffb9cd0ac002c967a421db67d88aeef141",
+      "04_PAPER_DESIGN.md": "659b49d772030643daf5d6ddf0f1996749a543d1ff8dcef4b5be259b04edd2ed",
+      "CLAUDE.md": "59b0e7c5b0b81a9a25415ce5d517a598b51ec19e601803cfdbc459be9f9b9c84"
+    }
+  },
+  "live_scientific_anchors": {
+    "protocol/upstream_binding.json": "94787b5a4dfff06c2a3d85e205e9e6e951a6e110a50040a9c365bf58b16ddc58",
+    "leakage_72/configs/common.yaml": "a736004b4327ca04468823ae89860f54177b2a870a24d21ccd667355042e7da5",
+    "leakage_72/decisions/scientific_decision.json": "0b24574907ab20a2f12a4d88531c4d64ac740814dd2a49beae60e7b2d8141ce0",
+    "leakage_72/decisions/confirmatory_freeze.json": "bf7140930d9a50093a7a567f95663feacc0624262d20ac7fa29971e4ebbb83b3"
+  },
+  "operator_boundary": {
+    "gpu_assignment_is_scientific_coordinate": false,
+    "operator_commands_directory": "core222_extension_v2/operator_commands",
+    "operator_commands_in_source_snapshot": false,
+    "runner_requires_cuda_visible_devices_equal_physical_gpu": true,
+    "config_seed_identity_and_unique_log_remain_validated": true
+  }
+}

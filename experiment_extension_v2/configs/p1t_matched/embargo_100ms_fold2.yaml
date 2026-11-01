@@ -1,0 +1,9 @@
+block: p1t_matched
+protocol: p1t
+pool: matched
+model_family: deeplabv3_resnet50
+input_mode: rgb
+condition: embargo_100ms
+fold: 2
+fold_scope: outer4
+

@@ -1,0 +1,151 @@
+{
+  "schema_version": "1.0",
+  "upstream_root": "/ssd1/choi/nia_paper",
+  "upstream_head": "8a777faa660eaf35f1607a9e026e35922dc9679b",
+  "assets": [
+    {
+      "role": "archive_inventory",
+      "path": "manifests/g0_sources.csv",
+      "size_bytes": 3145,
+      "sha256": "8a376179fc5d432e3f02d2c75d09e3ae5540457fcc24d05b00d98815bd07e806"
+    },
+    {
+      "role": "raw_asset_index",
+      "path": "manifests/g1_files.csv.gz",
+      "size_bytes": 18930202,
+      "sha256": "7bad0b2284636f63537468b830d242c920a3f1cab26f9142e8dc561c0b7e865f"
+    },
+    {
+      "role": "exact_pair_index",
+      "path": "manifests/g1_pairs.csv.gz",
+      "size_bytes": 686665,
+      "sha256": "6c905691bf5df132b54ea4a1b360de0a4ace60f2531e2a46b89d20f399f9be37"
+    },
+    {
+      "role": "sensor_target_contract_rows",
+      "path": "manifests/g2_pair_targets.csv.gz",
+      "size_bytes": 861605,
+      "sha256": "03e236d3baeb076b3b9e3e6163019149f6801fce5e3816b4c11acba1002511c9"
+    },
+    {
+      "role": "pair_metadata",
+      "path": "manifests/g3_pair_metadata.csv.gz",
+      "size_bytes": 553661,
+      "sha256": "897fc1c618eaa9936ca8ea574ecfd16b056671c7ec930da0ba3a1ad5bc0f3e75"
+    },
+    {
+      "role": "label_contract",
+      "path": "configs/label_contract.yaml",
+      "size_bytes": 4277,
+      "sha256": "34b737009b124143e65a385ac7e9a3645316c10dca8546dbe6a51abe7a30bed3"
+    },
+    {
+      "role": "metadata_contract",
+      "path": "configs/metadata_contract.yaml",
+      "size_bytes": 6390,
+      "sha256": "2be32e1744dcc4bf558eab9dd7bbe1b4560eae41ccf027e391781de982ee45bc"
+    },
+    {
+      "role": "evaluation_contract",
+      "path": "configs/evaluation_protocol_v2.yaml",
+      "size_bytes": 36229,
+      "sha256": "c2cde9ba4b188720e26c873eddd5a7fafdcbef86c94bccec15964855b7cc3e00"
+    },
+    {
+      "role": "matched_pool_contract",
+      "path": "configs/p1t_matched_pool_v2_a2.yaml",
+      "size_bytes": 15872,
+      "sha256": "cd0134a2fae1e03eef8353041a6c628f01d973c405c8a4902ecb03f63502b1f5"
+    },
+    {
+      "role": "development_work_groups",
+      "path": "manifests/v2_development_work_groups.csv",
+      "size_bytes": 852,
+      "sha256": "2f00666fc43740cb4d895acd23011ed54c9b51c2f99d47dce6f35490e39938a7"
+    },
+    {
+      "role": "confirmatory_work_groups",
+      "path": "manifests/v2_confirmatory_work_groups.csv",
+      "size_bytes": 2746,
+      "sha256": "71f702f248bdbfafbaa33cd75c7a4088da5b7e9a710cf1207c6c21a02be96f53"
+    },
+    {
+      "role": "p2_folds",
+      "path": "manifests/v2_p2_folds.csv",
+      "size_bytes": 852,
+      "sha256": "d587fc4ae0e169a94f9d5b7500950c3406c20cb8563c4b2d6ee0c9b80d90182f"
+    },
+    {
+      "role": "p2s_folds",
+      "path": "manifests/v2_p2s_folds.csv",
+      "size_bytes": 853,
+      "sha256": "4c4d039d7cb31ea593d442c7994bc00fbc5582fe988a287c4f7f6ff7fc8d8229"
+    },
+    {
+      "role": "work_index",
+      "path": "manifests/v2_c2_work_index.csv",
+      "size_bytes": 1715,
+      "sha256": "126b84d0b6fb6a607018c24c79478ad956a77b0039138f028f1ae3cdb6b36499"
+    },
+    {
+      "role": "frame_support",
+      "path": "manifests/v2_c2_frame_support.csv.gz",
+      "size_bytes": 897966,
+      "sha256": "bf45b1903dd460f8bcdd9cbd1a4b07e23bed6c873b8a429e39a22e0f42e287df"
+    },
+    {
+      "role": "confirmatory_roles",
+      "path": "manifests/v2_c2_confirmatory_roles.csv",
+      "size_bytes": 30811,
+      "sha256": "81c82fb9b4290291ef0437488e209386f6cff96719fd003d53ca095730927193"
+    },
+    {
+      "role": "p1t_candidates",
+      "path": "manifests/v2_c2_p1t_candidates.csv.gz",
+      "size_bytes": 1802203,
+      "sha256": "6b436575069ce76438cb320f777fd5ed752d77d04451de86438ad55a590f648c"
+    },
+    {
+      "role": "reference_positive",
+      "path": "manifests/v2_c2_reference_positive.csv",
+      "size_bytes": 24339,
+      "sha256": "ff6e6256cb61c25fbfc19be5607321ce7b47a4ea12840ae335e915ab4f368860"
+    },
+    {
+      "role": "matched_common_base",
+      "path": "manifests/v2_c3_common_base.csv.gz",
+      "size_bytes": 1444835,
+      "sha256": "7d870d281a6b3eb67477a2700787ce55eff6015c4e33a9e3830ca6c5ed24c736"
+    },
+    {
+      "role": "matched_exposure_slots",
+      "path": "manifests/v2_c3_exposure_slots.csv.gz",
+      "size_bytes": 1103653,
+      "sha256": "b33b8fdff3e784dd4aeeac678bf5b43b40004e4f6fd0a4a9df1c20c9b1b12680"
+    },
+    {
+      "role": "matched_pool_summary",
+      "path": "manifests/v2_c3_pool_summary.csv",
+      "size_bytes": 3855,
+      "sha256": "60df0080a093a9d759baab1940dce36c910903e1305dcf190c32b086e3dac058"
+    },
+    {
+      "role": "c2_hash_marker",
+      "path": "artifacts/audit/v2_c2_output_sha256.csv",
+      "size_bytes": 4261,
+      "sha256": "7ca860cae9aedb3ba57c0bfb1e18c3c9d739b613b52020601329197d56561e83"
+    },
+    {
+      "role": "c3_hash_marker",
+      "path": "artifacts/audit/v2_c3_output_sha256.csv",
+      "size_bytes": 4632,
+      "sha256": "460430cd55986469bc70383f62c1b5a6862df9a6d9f37a559af2b6bfde3410b9"
+    },
+    {
+      "role": "imagenet_resnet50",
+      "path": "/home/choi/.cache/torch/hub/checkpoints/resnet50-0676ba61.pth",
+      "size_bytes": 102530333,
+      "sha256": "0676ba61b6795bbe1773cffd859882e5e297624d384b6993f7c9e683e722fb8a"
+    }
+  ]
+}

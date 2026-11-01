@@ -1,0 +1,772 @@
+# =============================================================================
+# V2 evaluation protocol — Phase C executable contract
+#
+# STATUS: DRAFT FOR REVIEW. This file is a design proposal. It is NOT frozen,
+# NOT hashed, and grants NO authorisation to train, infer, generate manifests,
+# or implement the sampler. Execution authority comes only from the reviewer
+# judgement recorded in docs/PROJECT_STATUS.md, never from a label in this file.
+#
+# Supersedes nothing yet. configs/evaluation_protocol.yaml (V1) is retained
+# unmodified as historical evidence and is not read by V2 code.
+# =============================================================================
+
+schema_version: "1.0"
+contract_id: nia_spatter_evaluation_protocol_v2
+status: DRAFT_FOR_REVIEWER_APPROVAL_NOT_EXECUTABLE
+frozen: null
+drafted: "2026-08-04"
+
+status_semantics: >-
+  A status label in this file is a record of intent, never an authorisation.
+  Execution authority comes only from the reviewer judgement recorded in
+  docs/PROJECT_STATUS.md. This mirrors the rule already carried by
+  configs/p1t_matched_pool_v2_a2.yaml.
+
+authorisation:
+  training_authorized: false
+  inference_authorized: false
+  manifest_generation_authorized: false
+  sampler_implementation_authorized: false
+  rationale: >-
+    This draft defines the evaluation contract only. Manifests, the matched-pool
+    sampler, validation tests, and the hash/gate report are separate Phase C steps,
+    each gated on approval of the step before it.
+
+# -----------------------------------------------------------------------------
+# Precedence and upstream dependencies
+# -----------------------------------------------------------------------------
+precedence:
+  defers_to:
+    - configs/protocol_v2_a0.yaml          # terminology, P0/P1G status, primary endpoint
+    - configs/p1t_matched_pool_v2_a2.yaml  # q_w, embargo, sampling, replicates
+    - configs/joint_partition_solver_v2_b1.yaml  # partition contract
+  supersedes_for_v2_execution:
+    - configs/evaluation_protocol.yaml     # V1: historical only, never modified
+  historical_v1_artifacts_immutable: true
+  conflict_rule: >-
+    On any conflict this file yields to A0, A2, and B1. This file never changes an
+    upstream contract: a discrepancy is a defect in this file, never a re-decision.
+    Where an upstream contract is silent, this file may add an operational closure
+    only after that closure is independently approved and recorded as such (see
+    operational_closures). Unapproved closures must not be introduced here.
+
+# Operational closures added by this file because the upstream contracts fix the
+# name or the principle but not the executable rule. Each requires explicit
+# independent approval; none may be treated as a mere restatement.
+operational_closures:
+  - id: reference_positive_support_definition
+    closes: >-
+      A0 freezes the endpoint name "on reference-positive W" but not how a W is
+      judged reference-positive for a given protocol, fold, and sensor.
+    defined_in: endpoints.primary.reference_positive_definition
+    approval_status: approved_with_wording_correction_2026-08-04
+
+# Every dependency is bound by content hash. The loader must re-verify each
+# digest at run time and fail fast on drift (see fail_fast.dependency_drift).
+depends_on:
+  contracts:
+    - path: configs/protocol_v2_a0.yaml
+      sha256: 2472da114898a5e8af4b1fe5f5b3e1555add0cc3b2dae8d3b03dce1ece2f8ad3
+    - path: configs/p1t_matched_pool_v2_a2.yaml
+      sha256: cd0134a2fae1e03eef8353041a6c628f01d973c405c8a4902ecb03f63502b1f5
+    - path: configs/joint_partition_solver_v2_b1.yaml
+      sha256: 8fec4f8d76705ff7590f0180d9c59a06e3543cbe5a946a8d38b21e54c1243fc6
+    - path: configs/label_contract.yaml
+      sha256: 34b737009b124143e65a385ac7e9a3645316c10dca8546dbe6a51abe7a30bed3
+    - path: configs/metadata_contract.yaml
+      sha256: 2be32e1744dcc4bf558eab9dd7bbe1b4560eae41ccf027e391781de982ee45bc
+  partition_manifests:
+    - path: manifests/v2_development_work_groups.csv
+      sha256: 2f00666fc43740cb4d895acd23011ed54c9b51c2f99d47dce6f35490e39938a7
+    - path: manifests/v2_confirmatory_work_groups.csv
+      sha256: 71f702f248bdbfafbaa33cd75c7a4088da5b7e9a710cf1207c6c21a02be96f53
+    - path: manifests/v2_p2_folds.csv
+      sha256: d587fc4ae0e169a94f9d5b7500950c3406c20cb8563c4b2d6ee0c9b80d90182f
+    - path: manifests/v2_p2s_folds.csv
+      sha256: 4c4d039d7cb31ea593d442c7994bc00fbc5582fe988a287c4f7f6ff7fc8d8229
+  input_manifests:
+    - path: manifests/g2_pair_targets.csv.gz
+      sha256: 03e236d3baeb076b3b9e3e6163019149f6801fce5e3816b4c11acba1002511c9
+    - path: manifests/g3_work_design_cells.csv
+      sha256: c6eee8f9befb01f7b9afb495e33d4abe07db9c11f72bfd8f72ebc09a71f620eb
+    - path: manifests/v2_a1_p1t_support.csv.gz
+      sha256: 7f126bcf271e0e2c8d46af0502b3dd772155a4d72ebb48fcfd9cdf81046bfca1
+  approval_records:
+    - path: artifacts/audit/v2_b1_output_sha256.csv
+      sha256: d3338249112140ca7a08c378715ff6922748dd3cbbe418e9011609bd636fb651
+    - path: artifacts/audit/v2_a2_reviewer_freeze.json
+      sha256: c13eba0a1554070d0c6d0d81f9dd007f0078c0ab10625de44e30ad69814098fe
+      role: a2_execution_authority
+    - path: artifacts/audit/v2_b1_official_run_authorization.json
+      sha256: 1f3c279232f33cf39208349ec3590786e6b09360530607832a76f7933c467ec9
+      role: partition_execution_authority
+
+binding_direction:
+  rule: >-
+    Binding is one-directional and backward-looking only. This config hashes
+    upstream records that were already frozen before it was written. A future
+    Phase C review record hashes this config; this config must never hash a future
+    review record, which would create an unsatisfiable cycle.
+  this_config_hashes: already-frozen upstream contracts, manifests, and approval records
+  this_config_is_hashed_by: the future Phase C review record and gate report
+  cycle_prohibited: true
+
+# -----------------------------------------------------------------------------
+# Populations — fixed by the frozen V2-B1 partition, never recomputed here
+# -----------------------------------------------------------------------------
+populations:
+  source_of_truth: the frozen V2-B1 partition manifests listed above
+  recomputation_allowed: false
+
+  development:
+    design_cells: 6
+    work_groups: 12
+    cell_ids: [C004, C008, C011, C013, C021, C030]
+    role: permanent_development
+    use: >-
+      All architecture, loss, budget, checkpoint-rule, and failure-mode decisions
+      are made here and nowhere else. Never reported as paper performance.
+
+  confirmatory:
+    design_cells: 24
+    work_groups: 48
+    role: model-output-blind_analysis-locked
+    data_blind: false   # label-blind audited summaries were used for partitioning
+    descriptor_rule: >-
+      Never describe the confirmatory population as untouched or data-blind.
+
+  frame_eligibility:
+    rgb_primary_eligible: 68814
+    ir_secondary_eligible: 68535
+    paired_phenotype_eligible: 68505
+    source: configs/label_contract.yaml and manifests/g2_pair_targets.csv.gz
+    w046_identity_conflict_excluded: true
+
+    # Which eligibility column defines the frame support of each analysis. A
+    # comparison must never move its test support between compared models.
+    support_by_analysis:
+      p0_rgb: {column: rgb_primary_eligible, allocation: [training, validation]}
+      p0_ir: {column: ir_secondary_eligible, allocation: [training, validation]}
+      p1t: {column: rgb_primary_eligible, allocation_train: training, allocation_test: validation}
+      p2_p2s_rgb_single_stream: {column: rgb_primary_eligible, allocation: [training, validation]}
+      p2_p2s_ir_single_stream: {column: ir_secondary_eligible, allocation: [training, validation]}
+      cross_sensor_or_modality_comparison: {column: paired_phenotype_eligible}
+    rules:
+      p1t_is_rgb_only: >-
+        P1T uses the RGB-primary eligible population exclusively, on official-TS for
+        training pools and official-VS for test support. It defines no IR condition.
+      single_stream_uses_own_sensor: >-
+        A single-sensor analysis uses that sensor's own eligible population. RGB and
+        IR single-stream results are therefore not evaluated on identical frames and
+        must not be differenced directly.
+      cross_sensor_uses_paired: >-
+        Every cross-sensor or modality comparison — including true paired, shuffled,
+        cross-W matched, null-noise, and target-sensor-only controls — is evaluated
+        on the common paired_phenotype_eligible support so that only the input
+        differs.
+      p0_separates_sensors: >-
+        P0 is reported separately per sensor with that sensor's eligibility; the two
+        are never pooled into one descriptive number.
+      test_support_constant_across_compared_models: >-
+        Within any comparison the test support is fixed. Changing eligibility,
+        allocation, or resolution between compared models is prohibited.
+
+# -----------------------------------------------------------------------------
+# Resolution and geometry — restated here because V2 never reads the V1 config
+# -----------------------------------------------------------------------------
+resolution:
+  target_height: 480
+  target_width: 640
+  evidence: artifacts/audit/g4_resolution_audit.json
+  evidence_sha256: bbb659ce7e4428fdcffafa26d29a10a64890badcf86eb67bba27444f5199ab45
+  restated_from_v1_decision: true
+  v1_config_not_read_by_v2: true
+
+  images:
+    rgb:
+      source: 1440x1080
+      operation: bilinear_resize_to_640x480
+      antialias: true
+    ir:
+      source: 640x480
+      operation: identity          # already at target; never resampled
+  masks:
+    operation: nearest_neighbor_resize
+    applies_to: [rgb_mask, ir_mask]
+    permitted_values: [0, 1, 2, 255]
+    ignore_value: 255
+    ignore_preserved: true
+    interpolation_that_blends_labels: prohibited
+
+  prohibited_geometry:
+    - crop
+    - random_crop
+    - center_crop
+    - square_warp
+    - aspect_ratio_change
+    - padding_that_alters_the_valid_region
+  rationale: >-
+    RGB 1440x1080 and IR 640x480 share the 4:3 aspect ratio, so a direct resize
+    preserves geometry. Cropping or square-warping would silently change which
+    pixels are evaluated and would break comparability across sensors and models.
+
+  joint_transform_rule: >-
+    An image and its own sensor's mask receive the identical geometric transform.
+    RGB and IR are never geometrically aligned to each other: spatial registration
+    is unproven, so no early spatial fusion is implemented or interpreted.
+
+  evaluation_resolution:
+    metrics_computed_at: 640x480
+    reference_positive_determined_at: 640x480
+    consistency_check_against_source_resolution: required
+    consistency_rule: >-
+      The set of reference-positive W computed on the 640x480 evaluation masks must
+      equal the set computed at source resolution. Any W that is positive at source
+      but empty after resize (a tiny-object loss) is a fail-fast condition, not a
+      silent reclassification.
+    source_class_assignment_unchanged: >-
+      Class membership is decided at source resolution by `spatter_type`; no
+      distance or temperature threshold is re-applied at 640x480.
+
+# -----------------------------------------------------------------------------
+# Protocol conditions and their confirmatory status
+# -----------------------------------------------------------------------------
+protocols:
+  p0:
+    name: official-like legacy condition
+    population: eligible_all_60_W_released_TS_VS
+    train_on: eligible public TS/TL
+    evaluate_on: eligible public VS/VL
+    status: non-confirmatory_descriptive
+    confirmatory_hypothesis_family_member: false
+    includes_development_W: true
+    official_vs_used_for_model_selection: false
+    official_vs_used_for_checkpoint_selection: false
+    official_vs_used_for_early_stopping: false
+    official_vs_used_for_hyperparameter_selection: false
+    primary_confirmatory_contrast_with_p2: false
+    interpretation_limit: >-
+      Apparent performance and ranking of the frame-interleaved split only. Never
+      main generalization or independent test performance. Because it includes the
+      12 development W it is outside the confirmatory family, and P0-P2 is not the
+      primary confirmatory split contrast.
+
+  p1t:
+    name: official-VS temporal / total split-dependence
+    population: confirmatory_48_W
+    status: confirmatory_core
+    fold_source: manifests/v2_p2_folds.csv   # P1T reuses the P2 outer folds
+    fold_reuse_rationale: >-
+      P1T and P2 share one outer-fold assignment so that every P1T contrast is a
+      within-fold comparison across P1T conditions.
+    fold_reuse_scope_limit: >-
+      Sharing the fold assignment does NOT make P1T and P2 a common-test-support
+      contrast. P1T is evaluated on official-VS support (45 reference-positive W)
+      and P2 on confirmatory TS+VS support (47), so a P1T-minus-P2 difference would
+      confound the split contrast with a change of evaluation support and of
+      denominator. Every confirmatory P1T contrast is between P1T conditions only.
+    prohibited_contrast: P1T versus P2 presented as a same-test-support comparison
+    test_support: >-
+      The eligible official VS frames of the 12 P2 outer-test W of the fold.
+      Identical across every condition of that fold (A2 pool_construction).
+    conditions: [adjacent, embargo_100ms, embargo_500ms, embargo_1000ms, w_excluded]
+    primary_analysis: matched_pool
+    sensitivity_analysis: natural_pool
+    contrasts:
+      - id: local_temporal_redundancy
+        contrast: adjacent - embargo_1000ms
+        label: local temporal-redundancy contrast
+        role: primary_local_temporal
+      - id: residual_same_group_context
+        contrast: embargo_1000ms - w_excluded
+        label: residual same-W/context contrast
+        prohibited_label: identity effect / session effect
+      - id: total_split_dependence
+        contrast: adjacent - w_excluded
+        label: total split-dependence
+        prohibited_label: temporal leakage effect / pure temporal effect
+      - id: dose_response
+        contrast: [embargo_100ms, embargo_500ms]
+        role: secondary_dose_response
+    interpretation_constraint: >-
+      Nested operational contrasts, not independent factorial or causal main
+      effects. No identity interpretation is available: all 60 W still share
+      official-VS proxy-segment context after a 1 s embargo (V2-A1).
+
+  p2:
+    name: main unseen-W benchmark
+    population: confirmatory_48_W
+    status: confirmatory_primary
+    scheme: four_fold_W_disjoint_grouped_CV
+    test_work_groups_per_fold: 12
+    non_test_work_groups_per_fold: 36
+    seeds_per_fold: 3
+    twin_placement: different_folds     # verified 24/24 in the frozen partition
+    same_W_all_dates_and_clips_same_fold: true
+    estimand: >-
+      An unseen documented work group whose same-design-cell process-condition
+      twin is present in training.
+
+  p2s:
+    name: unseen-design-cell sensitivity
+    population: confirmatory_24_cells
+    status: confirmatory_secondary_sensitivity
+    scheme: four_fold_design_cell_disjoint
+    test_cells_per_fold: 6
+    test_work_groups_per_fold: 12
+    twin_placement: same_fold           # verified 24/24 in the frozen partition
+    estimand: an unseen five-factor process-design combination
+    interpretation_limit: >-
+      With only 24 cells the effective sample size is low; non-significance must
+      never be read as equivalence.
+
+  p1g:
+    status: permanently_exploratory
+    implemented_in_phase_c: false
+    rationale: >-
+      Out of scope for this contract by decision. P1G cannot be promoted, cannot
+      influence the partition or any solver, and its support or balance must not
+      enter any objective or constraint. If it is ever executed it is descriptive
+      only, under a separate contract.
+
+# -----------------------------------------------------------------------------
+# Endpoints and aggregation
+# -----------------------------------------------------------------------------
+endpoints:
+  primary:
+    exact_name: W-macro pooled RGB distance-abnormal IoU on reference-positive W
+    target: rgb_distance_abnormal          # mask value 2
+    pooling_within_work_group: valid_pixel_confusion_counts
+    aggregation_across_work_groups: macro_mean_over_reference_positive_W
+    reference_positive_definition: >-
+      A W is reference-positive when, over the exactly frozen evaluation support of
+      that specific protocol x fold x sensor, it has at least one ground-truth
+      class-2 pixel after the ignore region is excluded. Determined from labels
+      only. It is fixed per protocol x fold x sensor and is invariant to condition,
+      model, seed, and pool replicate, so every condition of a fold shares one
+      denominator.
+    reference_positive_invariance:
+      condition: invariant
+      model: invariant
+      seed: invariant
+      pool_replicate: invariant
+      rationale: >-
+        If the denominator moved with the condition, a split-dependence contrast
+        would partly measure a change in which W are averaged.
+    reference_positive_support_by_protocol:
+      note: >-
+        The denominator differs by protocol because the evaluation support differs.
+        These counts are label-derived facts of the frozen populations, verified
+        against manifests/g2_pair_targets.csv.gz, and must be reproduced by the
+        Phase C validation tests rather than hard-coded as inputs.
+      rgb:
+        p0_official_vs_all_60_w: {positive: 56, zero: 4}
+        p1t_confirmatory_official_vs_48_w: {positive: 45, zero: 3}
+        p2_p2s_confirmatory_ts_plus_vs_48_w: {positive: 47, zero: 1}
+      ir:
+        p2_p2s_confirmatory_ts_plus_vs_48_w: {positive: 30, zero: 18}
+        all_60_w_ts_plus_vs_reference_only: {positive: 38, zero: 22}
+      scope_error_to_avoid: >-
+        The all-60-W IR figure 38/22 is a corpus-level reference and is NOT the
+        confirmatory denominator; P2/P2S IR is 30/18. Never carry an all-60-W count
+        into a confirmatory context.
+    ignore_index: 255
+    ignore_pixels_excluded_from_confusion: true
+    empty_abnormal_union_scored_as_iou_one: false
+    zero_positive_W_handling: >-
+      Excluded from the macro mean and reported separately as false-positive area
+      and false-positive frames per W. Never silently scored as 1.0 or 0.0.
+    statistical_unit: work_group
+    seeds_are_independent_samples: false
+    pool_replicates_are_independent_samples: false
+
+  secondary_segmentation:
+    - rgb_distance_normal_iou
+    - spatter_mIoU_excluding_background
+    - three_class_mIoU
+    - dice
+  object_level:
+    - component_recall
+    - centroid_matched_f1
+    - false_positive_components_per_frame
+    - size_stratified_recall
+  event_level:
+    - pr_auc
+    - recall
+    - precision
+    - false_positive_frames_per_W
+    - missed_frames_per_W
+  ir_secondary:
+    exact_name: W-macro pooled IR temperature-abnormal IoU on reference-positive W
+    reference_positive_rule: same as endpoints.primary.reference_positive_definition, on the IR mask
+    confirmatory_support_p2_p2s: {positive_W: 30, zero_positive_W: 18}
+    all_60_w_reference_only: {positive_W: 38, zero_positive_W: 22}
+    scope_warning: >-
+      38/22 is the all-60-W corpus figure and must never be used as the confirmatory
+      denominator. P2/P2S IR evaluates 48 confirmatory W with 30 positive and 18
+      zero-positive.
+    zero_positive_reporting: false_positive_area_and_frames_reported_separately
+    never_merged_with_rgb_ground_truth: true
+
+  aggregation_order_rule: >-
+    Confusion counts are pooled within a W across that W's frames first, then
+    macro-averaged across W. Never average per-frame IoU, and never pool all
+    frames across W before computing the metric.
+
+statistics:
+  # Frozen now — these do not depend on development evidence.
+  frozen:
+    resampling_unit: work_group
+    cluster_definition: >-
+      One W is one cluster. Resample W with replacement; every frame, seed, and pool
+      replicate of a resampled W travels with it.
+    bootstrap_method: percentile
+    bootstrap_replicates: 10000
+    confidence_level: 0.95
+    bootstrap_seed: 20260804
+    bootstrap_seed_scope: >-
+      One fixed seed for the whole analysis, so intervals are reproducible; it is a
+      resampling seed and never a model seed.
+    aggregation_order_within_W:
+      step_1: pool valid-pixel confusion counts over that W's frames
+      step_2: average the resulting per-W metric over seeds and pool replicates
+      step_3: macro-average across reference-positive W
+      rationale: >-
+        Seeds and pool replicates are repeated measurements of the same W, so they
+        are averaged inside the W before the W-level macro mean. Averaging them at
+        the top level would inflate the effective sample size.
+    seeds_increase_w_level_n: false
+    pool_replicates_increase_w_level_n: false
+    paired_comparison: same_W_paired
+    paired_comparison_rule: >-
+      Compared conditions are differenced within W on the same bootstrap resample,
+      preserving the pairing that the A2 replicate design creates.
+    secondary_family_correction: holm
+    strong_dependence_sensitivity: design_cell_clustered
+    frames_are_not_independent_samples: true
+    zero_positive_W_excluded_from_primary_mean: true
+
+  # Not frozen — depends on development evidence. Registered as a confirmatory
+  # blocker, not left implicit.
+  not_frozen:
+    - item: SESOI and practical-equivalence margin
+      freeze_source: Phase E development evidence
+      blocks: any rank-reversal or modality-reversal claim
+    - item: equivalence-aware rank grouping thresholds
+      freeze_source: Phase E development evidence
+      blocks: any equivalence-aware ranking statement
+    - item: exact secondary hypothesis family for the Holm correction
+      freeze_source: Phase E, once the model families are decided
+      blocks: any multiplicity-corrected secondary claim
+      raised_by: C1 config review, non-blocking observation
+  rank_reversal_requires_margin: true
+  margin_source: permanent_development_evidence_only
+
+# -----------------------------------------------------------------------------
+# Role separation — the leakage guards this paper is about
+# -----------------------------------------------------------------------------
+role_separation:
+  preprocessing_fit_scope: fold_train_partition_only
+  applies_to:
+    - normalisation statistics
+    - imputation
+    - scaling
+    - class weights
+    - any statistic derived from data
+  test_or_validation_data_in_fit: prohibited
+
+  checkpoint_selection:
+    allowed_candidate_rules:
+      - id: fixed_development_reference_set
+        description: >-
+          Select the checkpoint against a fixed reference set drawn from the 12
+          permanent development W, identical for every confirmatory fold, condition,
+          and seed.
+      - id: fixed_update_terminal_checkpoint
+        description: >-
+          Take the checkpoint at the frozen optimizer-update budget with no
+          selection step at all.
+    final_rule_chosen: null
+    final_rule_freeze_source: Phase E development evidence
+    confirmatory_test_W_allowed: false
+    confirmatory_internal_validation_allowed: false
+    official_vs_allowed: false
+    prohibited_sources:
+      - any validation split carved from the 36 confirmatory non-test W of a fold
+      - any confirmatory outer-test W
+      - official VS under any protocol
+    rationale: >-
+      Selecting a checkpoint on a validation split taken from the confirmatory 36 W
+      would let confirmatory data steer model selection, which the upstream
+      contracts forbid. Only the two candidate rules above are admissible, and the
+      choice between them is frozen on development evidence before confirmatory
+      execution and then applied unchanged.
+
+  early_stopping:
+    on_confirmatory_test_W: prohibited
+    on_official_vs: prohibited
+    adaptive_extension_of_confirmatory_budgets: prohibited
+
+  model_selection:
+    on_confirmatory_test_W: prohibited
+    representative_families_fixed_before_confirmatory: true
+
+  development_W_in_confirmatory_estimate: prohibited
+  outer_test_W_inspected_during_development: prohibited
+
+# -----------------------------------------------------------------------------
+# Development-only roles (D-P2 / D-P2S) — the 12 development W only
+#
+# These decide budgets, checkpoint rule, losses, and failure modes. They are NEVER
+# reported as paper performance and NEVER touch a confirmatory W.
+# -----------------------------------------------------------------------------
+development_roles:
+  population: the 12 development W over the 6 development cells
+  confirmatory_W_involved: false
+  reported_as_paper_performance: false
+
+  cells:
+    C004: [W005, W023]
+    C008: [W011, W029]
+    C011: [W012, W030]
+    C013: [W037, W049]
+    C021: [W008, W026]
+    C030: [W047, W059]
+  cell_source: manifests/v2_development_work_groups.csv
+  ordering_rule: >-
+    Within each cell the two W are ordered by ascending work_id; the first is
+    index 0 and the second index 1. This is a property of the frozen manifest and
+    involves no model output.
+
+  d_p2:
+    purpose: twin train/validation swap within each development cell
+    rotations: 2
+    assignment_rule: >-
+      Rotation r in {0, 1}: in every cell, the W at index r is the validation W and
+      the W at index 1-r is a training W. All six validation W of a rotation are
+      evaluated together.
+    rotation_0_validation: [W005, W011, W012, W037, W008, W047]
+    rotation_1_validation: [W023, W029, W030, W049, W026, W059]
+    validation_W_per_rotation: 6
+    training_W_per_rotation: 6
+    times_each_W_is_validation: 1
+    coverage: every development W is validation exactly once across the 2 rotations
+    deterministic: true
+    depends_on_model_output: false
+
+  d_p2s:
+    purpose: cell-disjoint rotation inside development
+    folds: 3
+    train_cells_per_fold: 4
+    validation_cells_per_fold: 2
+    validation_W_per_fold: 4
+    training_W_per_fold: 8
+    assignment_rule: >-
+      Order the 6 development cells by ascending design_cell_id, giving positions
+      0..5. Fold f in {0, 1, 2} takes positions (2f, 2f+1) as its validation cells
+      and the remaining four as training cells. Both W of a validation cell are
+      validation together, so cell disjointness holds.
+    ordered_cells: [C004, C008, C011, C013, C021, C030]
+    fold_0_validation_cells: [C004, C008]
+    fold_1_validation_cells: [C011, C013]
+    fold_2_validation_cells: [C021, C030]
+    times_each_cell_is_validation: 1
+    times_each_W_is_validation: 1
+    coverage: every development cell is validation exactly once across the 3 folds
+    deterministic: true
+    depends_on_model_output: false
+    ir_support_imbalance:
+      status: known and accepted
+      note: >-
+        IR positive support is not perfectly balanced across the three validation
+        folds, because the cells were selected for the confirmatory partition rather
+        than for development IR balance.
+      required_handling: >-
+        Phase E must use a prespecified aggregate over all three folds. Selecting or
+        reporting a single favourable D-P2S fold is prohibited, since fold choice
+        would then be made after seeing development results.
+      raised_by: C1 config review, non-blocking observation
+
+  invariants_to_test:
+    - D-P2 rotations partition the 12 W into 6 validation and 6 training each time
+    - each development W is D-P2 validation exactly once over the 2 rotations
+    - each development W is D-P2S validation exactly once over the 3 folds
+    - D-P2S validation cells are disjoint across folds and cover all 6 cells
+    - both W of a D-P2S validation cell are validation in the same fold
+    - no confirmatory W appears in any development role
+
+# -----------------------------------------------------------------------------
+# P1T pool construction — binds A2, adds nothing
+# -----------------------------------------------------------------------------
+pool_construction:
+  binds: configs/p1t_matched_pool_v2_a2.yaml
+  restates_only: true
+
+  matched_pool:
+    role: primary
+    quota_symbol: q_w
+    quota_definition: eligible same-W official-TS frames retained after the 1 s union embargo
+    quota_source_condition: embargo_1000ms
+    quota_source_manifest: manifests/v2_a1_p1t_support.csv.gz
+    quota_observed_all_60_w: {min: 118, median: 318, max: 621, sum: 20297}
+    quota_label_blind: true
+    quota_label_stratification: false
+    test_support_identical_across_conditions: true
+    common_base: >-
+      All eligible official TS frames of the 36 non-test confirmatory W of the
+      fold, minus the union of the 12 twin reserves R_w of that fold.
+    substitution_rule: >-
+      Under w_excluded, the q_w same-W exposure slots are replaced by q_w eligible
+      TS frames reserved from the same-design-cell twin t(w).
+
+  embargo:
+    boundary: closed          # excluded when |dt| <= threshold
+    scope: same_W_and_same_capture_date
+    union_over_official_vs_frames: true
+    thresholds_ms: [100, 500, 1000]
+    proxy_segment_gap_ms: 5000
+    proxy_segments_assigned_before_eligibility_filtering: true
+
+  deterministic_sampling:
+    priority_contract_id: nia_spatter_p1t_matched_pool_v2_a2
+    priority_contract_id_source: configs/p1t_matched_pool_v2_a2.yaml
+    priority_function: >-
+      SHA-256 over (priority_contract_id, fold, replicate, work_id, pair_key,
+      namespace); frames ordered by ascending hex digest, pair_key breaking ties.
+      The contract_id term is the A2 contract id above, NEVER this evaluation
+      config's own contract_id.
+    contract_id_substitution_prohibited: >-
+      Substituting nia_spatter_evaluation_protocol_v2 would change every digest and
+      therefore which frames are selected, silently producing a different pool from
+      the one the A2 contract froze. Fail fast if the value differs from the A2
+      contract id.
+    selection_rule: first q_w frames in ascending priority order
+    identical_priority_stream_across_temporal_conditions: true
+    namespaces: [exposure, reserve]
+    seed_free: true
+    training_reshuffle_derivation:
+      inputs: [priority_contract_id, fold, replicate, model_seed, epoch]
+      contract_id_used: nia_spatter_p1t_matched_pool_v2_a2
+      note: >-
+        The reshuffle stream uses the same A2 contract id as the selection stream,
+        for the same reason.
+
+  replicates:
+    pool_replicate_indices: [0, 1, 2]
+    paired_across_conditions: true
+    model_seed_binding: one_to_one_with_pool_replicate
+    variance_decomposition_performed: false
+    reporting_label: joint training stochasticity
+
+  training_budget_equivalence:
+    fixed_optimizer_updates: true
+    identical_batch_size_across_conditions: true
+    drop_last: true
+    rationale: >-
+      Conditions must differ only in pool composition, never in compute.
+
+  natural_pool:
+    role: sensitivity
+    definition: >-
+      All 36 non-test W eligible TS frames plus every same-W TS frame the
+      condition admits, without quota or substitution.
+    intentionally_varies: [unique_pool_size, same_w_frame_proportion, epoch_equivalent_exposure]
+    variation_is_a_property_of_the_estimand_not_a_defect: true
+
+# -----------------------------------------------------------------------------
+# Explicitly NOT frozen — must be frozen on development evidence before any
+# confirmatory run, then hashed. Listing them here is not freezing them.
+# -----------------------------------------------------------------------------
+not_yet_frozen:
+  - item: family-specific optimizer update budget
+    freeze_source: Phase E development learning curves on the 12 development W
+  - item: checkpoint rule
+    freeze_source: Phase E development evidence
+  - item: SESOI and practical-equivalence margin
+    freeze_source: Phase E development evidence
+    required_before: any rank or modality reversal claim
+  - item: exact model-seed values s_0, s_1, s_2
+    freeze_source: Phase E
+    binding_scheme_frozen: true
+    exact_values_frozen: false
+  - item: representative model families and mechanism baselines
+    freeze_source: Phase E development comparison
+blocking_rule: >-
+  While any entry above is unfrozen this contract must not be read as authorising
+  a confirmatory run. All entries above, together with every item in
+  statistics.not_frozen, must be frozen, hashed, and recorded before any
+  confirmatory 48-W model output is produced.
+
+# -----------------------------------------------------------------------------
+# Fail-fast — every violation aborts; none may be warned-and-continued
+# -----------------------------------------------------------------------------
+fail_fast:
+  dependency_drift: >-
+    Re-verify every sha256 in depends_on at load time; abort on any mismatch,
+    missing file, or malformed digest.
+  population_mismatch: >-
+    Abort unless development is exactly 12 W over 6 cells, confirmatory exactly
+    48 W over 24 cells, and the two sets are disjoint with union 60.
+  fold_geometry: >-
+    Abort unless every P2 fold has exactly 12 test and 36 non-test W, every P2S
+    fold exactly 6 test cells and 12 test W.
+  oof_coverage: >-
+    Abort unless every confirmatory W is an outer test exactly once under P2 and
+    exactly once under P2S.
+  twin_placement: >-
+    Abort unless all 24 cells have P2 twins in different folds and P2S twins in
+    the same fold.
+  development_leak: >-
+    Abort if any development W appears in any confirmatory training pool, test
+    support, or point estimate.
+  duplicate_keys: >-
+    Abort on any duplicated pair_key within a pool, test support, or manifest.
+  missing_keys: >-
+    Abort on any pair_key present in a role assignment but absent from the frame
+    manifest, and on any join that drops or multiplies rows.
+  eligibility_type: >-
+    Reject non-boolean or NA eligibility strictly, reusing
+    nia_spatter.audit.matched_pool._require_strict_boolean. No .astype(bool).
+  embargo_violation: >-
+    Abort if any frame within the closed embargo boundary of the test support
+    survives in a training pool for that condition.
+  pool_equivalence: >-
+    Abort if matched-pool conditions of the same fold and replicate differ in
+    unique pool size, batch size, or optimizer-update count.
+  nan_inf: >-
+    Abort on NaN or Inf in loss or metrics. Never zero the loss or skip a batch.
+  ignore_preservation: >-
+    Abort if mask resize introduces values outside {0,1,2,255} or alters the
+    ignore region.
+  priority_contract_id: >-
+    Abort unless the sampling priority and reshuffle streams use the A2 contract id
+    nia_spatter_p1t_matched_pool_v2_a2. Never this config's own contract_id.
+  resolution_geometry: >-
+    Abort on any crop, square warp, aspect-ratio change, or non-nearest mask
+    interpolation, and if IR is resampled at all.
+  reference_positive_resolution_consistency: >-
+    Abort if the reference-positive W set at 640x480 differs from the set computed
+    at source resolution.
+  checkpoint_source: >-
+    Abort if checkpoint selection reads any confirmatory W, including a validation
+    split carved from the fold's 36 non-test W, or any official VS.
+  development_role_coverage: >-
+    Abort unless each development W is D-P2 validation exactly once over the two
+    rotations and D-P2S validation exactly once over the three folds.
+  sensor_support_mismatch: >-
+    Abort if an analysis reads an eligibility column other than the one
+    populations.frame_eligibility.support_by_analysis assigns it, or if test support
+    changes between compared models.
+  no_silent_recovery: >-
+    No violation may be downgraded to a warning, retried, or auto-repaired.
+
+# -----------------------------------------------------------------------------
+# Phase C deliverables gated after this config is approved
+# -----------------------------------------------------------------------------
+phase_c_remaining_steps:
+  - V2 frame / work / fold / P1T manifests
+  - matched-pool sampler implementation
+  - validation tests: populations, role separation, embargo, OOF coverage, pool equivalence
+  - hash manifest and Phase C gate report
+  - independent re-review
+each_step_reviewed_before_the_next: true

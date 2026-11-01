@@ -1,0 +1,9 @@
+block: p2s
+protocol: p2s
+pool: paired
+model_family: segformer_mit_b3
+input_mode: rgb
+condition: null
+fold: 3
+fold_scope: outer4
+

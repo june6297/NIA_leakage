@@ -1,0 +1,9 @@
+block: p2_second_family
+protocol: p2
+pool: paired
+model_family: segformer_mit_b3
+input_mode: rgb_global_ir
+condition: null
+fold: 0
+fold_scope: outer4
+

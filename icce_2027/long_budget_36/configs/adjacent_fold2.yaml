@@ -1,0 +1,3 @@
+suite: leakage
+condition: adjacent
+fold: 2

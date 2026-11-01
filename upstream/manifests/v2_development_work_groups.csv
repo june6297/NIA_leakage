@@ -1,0 +1,13 @@
+work_id,design_cell_id,ir_stratum,rgb_positive,ir_positive,rgb_abn_frames,ir_abn_frames,rgb_abn_pixels,ir_abn_pixels,rgb_eligible_frames,work_method,work_location,material_type,material_max_thickness,material_min_thickness
+W005,C004,1,True,False,7,0,2182,0,593,1,1,2,3,3
+W023,C004,1,True,True,566,193,517640,4688,1164,1,1,2,3,3
+W011,C008,1,True,True,307,44,24879,1288,1167,2,1,1,6,3
+W029,C008,1,True,False,351,0,50370,0,1144,2,1,1,6,3
+W012,C011,2,True,True,297,28,46013,2248,1209,2,1,2,6,3
+W030,C011,2,True,True,457,2,61666,76,1186,2,1,2,6,3
+W037,C013,2,True,True,302,2,24637,32,1714,2,2,1,3,3
+W049,C013,2,True,True,357,1,23900,35,1143,2,2,1,3,3
+W008,C021,0,True,False,1,0,64,0,527,3,1,1,6,6
+W026,C021,0,True,False,13,0,1118,0,743,3,1,1,6,6
+W047,C030,2,True,True,433,75,69121,3632,877,4,2,1,6,6
+W059,C030,2,True,True,1112,58,313178,1732,1512,4,2,1,6,6

@@ -1,0 +1,9 @@
+block: p0
+protocol: p0
+pool: released
+model_family: deeplabv3_resnet50
+input_mode: rgb
+condition: null
+fold: null
+fold_scope: all60
+

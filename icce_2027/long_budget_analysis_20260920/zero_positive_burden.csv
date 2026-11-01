@@ -1,0 +1,7 @@
+endpoint,condition,W_count,estimate,per_W,role
+zero_components_per_1000,adjacent,3,1.3550135501355014,"{""W013"": 0.0, ""W045"": 4.065040650406504, ""W055"": 0.0}",descriptive_only
+zero_components_per_1000,embargo_1000ms,3,2.2510708978057523,"{""W013"": 0.0, ""W045"": 4.065040650406504, ""W055"": 2.6881720430107525}",descriptive_only
+zero_components_per_1000,w_excluded,3,1.3550135501355014,"{""W013"": 0.0, ""W045"": 4.065040650406504, ""W055"": 0.0}",descriptive_only
+zero_frames_per_1000,adjacent,3,2.710027100271003,"{""W013"": 0.0, ""W045"": 8.130081300813009, ""W055"": 0.0}",descriptive_only
+zero_frames_per_1000,embargo_1000ms,3,3.6060844479412535,"{""W013"": 0.0, ""W045"": 8.130081300813009, ""W055"": 2.6881720430107525}",descriptive_only
+zero_frames_per_1000,w_excluded,3,0.0,"{""W013"": 0.0, ""W045"": 0.0, ""W055"": 0.0}",descriptive_only

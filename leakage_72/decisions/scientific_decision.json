@@ -1,0 +1,107 @@
+{
+  "approved_by_user": true,
+  "class_weight_policy": "fixed_uniform",
+  "class_weights": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "decision_status": "APPROVED",
+  "evaluation_contract": {
+    "component": {
+      "component_recall_rule": "reference_component_has_any_valid_predicted_overlap",
+      "connectivity": 8,
+      "matching": "Hungarian_minimum_centroid_distance_then_filter_by_tolerance",
+      "overlap_matching_rule": "reference_component_has_at_least_one_predicted_overlap_pixel",
+      "primary_tolerance_px": 10,
+      "tolerance_sensitivity_px": [
+        5,
+        20
+      ],
+      "zero_positive_burden": "predicted_components_per_1000_frames"
+    },
+    "decision_status": "FROZEN",
+    "efficiency": {
+      "inference_batch_size": 1,
+      "measured_iterations": 1000,
+      "synchronize_each_iteration": true,
+      "synthetic_input_only": true,
+      "warmup_iterations": 100
+    },
+    "frame_event": {
+      "pr_auc_aggregation": "W_macro",
+      "score": "max_class_2_softmax_probability_over_valid_pixels",
+      "target": "valid_mask_contains_class_2",
+      "threshold_balance": "inverse_frame_count_per_W_then_pooled_F1",
+      "threshold_fit_partition": "permanent_development_monitor_only",
+      "threshold_rule": "maximize_W_balanced_F1",
+      "threshold_tie_breaker": "higher_threshold"
+    },
+    "primary": "W_macro_pooled_RGB_distance_abnormal_IoU_on_reference_positive_W",
+    "save_per_w_confusion": true,
+    "size_strata": {
+      "bins_inclusive_pixels": [
+        {
+          "maximum": 4,
+          "minimum": 1,
+          "name": "tiny"
+        },
+        {
+          "maximum": 16,
+          "minimum": 5,
+          "name": "small"
+        },
+        {
+          "maximum": 64,
+          "minimum": 17,
+          "name": "medium"
+        },
+        {
+          "maximum": null,
+          "minimum": 65,
+          "name": "large"
+        }
+      ],
+      "fit_partition": "none_result_independent_fixed_candidate",
+      "source_measure": "raster_component_area_pixels_at_640x480"
+    },
+    "statistics": {
+      "bootstrap_replicates": 10000,
+      "bootstrap_resampling_order": "seed_mean_within_W_then_resample_W",
+      "bootstrap_seed": 20260804,
+      "bootstrap_unit": "W",
+      "design_cell_cluster_sensitivity": true,
+      "design_cell_cluster_unit": "design_cell",
+      "multiplicity_adjustment": "Holm",
+      "paired_analysis": "sign_and_sign_flip_permutation",
+      "permutation_replicates": 100000,
+      "permutation_seed": 20260805,
+      "secondary_holm_family": [
+        "corrected:rgb_meta5_minus_rgb:abnormal_iou",
+        "corrected:rgb_global_ir_minus_rgb:abnormal_iou"
+      ],
+      "seed_first_within_W": true
+    },
+    "timing": "terminal_checkpoint_only",
+    "undefined_endpoints": {
+      "class_macro_empty_reference_class": "exclude_class_from_within_W_macro",
+      "eligibility_basis": "reference_support_only_never_prediction_or_score",
+      "insufficient_cluster_rule": "mark_sensitivity_UNAVAILABLE_do_not_abort_family",
+      "omission_rule": "only_mathematically_undefined_values_report_every_omission",
+      "paired_support_rule": "require_identical_defined_W_support_no_intersection",
+      "positive_W_precision_zero_denominator": "set_to_0",
+      "seed_rule": "include_W_only_if_endpoint_defined_for_all_three_seeds",
+      "size_stratum_zero_reference": "report_null_and_omit_W_with_explicit_reason",
+      "zero_positive_burden_support": "reference_zero_W_only"
+    }
+  },
+  "matrix_id": "minimal72",
+  "optimizer_updates": 2000,
+  "record_id": "LEAKAGE72-SCIENTIFIC-DECISION",
+  "scheduler_horizon_updates": 2000,
+  "schema_version": "1.0",
+  "sesoi": {
+    "result_independent": true,
+    "rule": "no_SESOI_no_equivalence_claim_report_effects_and_95pct_CI_only"
+  }
+}

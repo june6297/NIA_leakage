@@ -1,0 +1,29 @@
+{
+  "checked_date_kst": "2026-09-20",
+  "official_pages": [
+    {
+      "url": "https://icce.org/2027/",
+      "facts": {
+        "submission": "2026-10-15 final extension",
+        "notification": "2026-11-20",
+        "camera_ready": "2026-11-30",
+        "event": "2027-01-08 through 2027-01-11 Las Vegas"
+      }
+    },
+    {
+      "url": "https://icce.org/2027/call-for-papers-2/",
+      "facts": {
+        "AVS": "Audio/Video Systems and Signal Processing",
+        "acceptance_probability": "No individual probability estimate provided; report rating is qualitative judgment"
+      }
+    },
+    {
+      "url": "https://icce.org/2027/submission-guidelines/",
+      "facts": {
+        "initial_pages": "2 or up to 6, IEEE US Letter PDF",
+        "final_pages": "up to 6; 4 if intended TCE or associated journal extension",
+        "initial_pdf_express": "not required"
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+schema_version: "2.0"
+suite_id: core222_extension150_v2
+matrix:
+  protected_minimal72_source_inventory: 72
+  extension_runs: 150
+  core_total: 222
+  selector_count: 50
+  seeds: [17, 29, 41]
+  blocks:
+    p1t_matched: 24
+    p1t_natural: 60
+    p2_second_family: 36
+    p2s: 24
+    p0: 6
+
+inherited_recipe:
+  path: leakage_72/configs/common.yaml
+  sha256: a736004b4327ca04468823ae89860f54177b2a870a24d21ccd667355042e7da5
+  optimizer_updates: 2000
+  scheduler_horizon_updates: 2000
+  class_weights: [1.0, 1.0, 1.0]
+  checkpoint_rule: fixed_update_terminal_checkpoint
+  deterministic_policy: enabled_warn_only
+  scientific_decision_path: leakage_72/decisions/scientific_decision.json
+  scientific_decision_sha256: 0b24574907ab20a2f12a4d88531c4d64ac740814dd2a49beae60e7b2d8141ce0
+  confirmatory_freeze_path: leakage_72/decisions/confirmatory_freeze.json
+  confirmatory_freeze_sha256: bf7140930d9a50093a7a567f95663feacc0624262d20ac7fa29971e4ebbb83b3
+
+models:
+  deeplabv3_resnet50:
+    role: canonical_cnn
+    initialization: torchvision_resnet50_imagenet1k_v1_local_hash_verified
+    input_modes: [rgb, rgb_meta5, rgb_global_ir]
+  segformer_mit_b3:
+    role: second_transformer_family
+    initialization: nvidia_segformer_b3_ade20k_finetuned_encoder_decoder_features
+    input_modes: [rgb, rgb_meta5, rgb_global_ir]
+    discarded_pretrained_head: ade20k_150_class_classifier
+    fresh_head: three_class_rgb_distance_target
+    interpretation: architecture_pretraining_bundle_not_pure_architecture_effect
+    network_download: false
+
+sampler_contracts:
+  p1t_matched: nia_spatter_p1t_matched_pool_v2_a2
+  p1t_natural: nia_spatter_p1t_natural_pool_v2
+  p2: nia_spatter_p2_paired_v1
+  p2s: nia_spatter_p2s_paired_v1
+  p0: nia_spatter_p0_rgb_primary_v1
+
+p0_policy:
+  status: non_confirmatory_descriptive
+  train: public_TS_RGB_primary_eligible_all_60_W
+  test: public_VS_RGB_primary_eligible_all_60_W
+  checkpoint_selection_from_VS: false
+  threshold_selection_from_VS: false
+  frame_event_threshold: 0.5
+  threshold_rule: fixed_result_independent
+  thresholded_frame_endpoint_analysis_eligible: false
+  calibration_monitor: development_12_W_RGB_primary_eligible_TS_only_training_overlap
+  formal_endpoints: segmentation_only
+
+analysis_lock:
+  statistical_unit: W
+  seed_first_within_W: true
+  equivalence_policy: no_SESOI_no_equivalence_claim_report_effects_and_95pct_CI_only
+  p0_review: last_after_confirmatory_analysis_lock
+  joint_core222_aggregation_in_this_implementation_task: false
+  protected_minimal72_results_access_in_this_implementation_task: prohibited
+  secondary_holm_family:
+    - p2:deeplabv3_resnet50:rgb_meta5_minus_rgb:abnormal_iou
+    - p2:deeplabv3_resnet50:rgb_global_ir_minus_rgb:abnormal_iou
+    - p2:segformer_mit_b3:rgb_meta5_minus_rgb:abnormal_iou
+    - p2:segformer_mit_b3:rgb_global_ir_minus_rgb:abnormal_iou
+  p2s_conditions:
+    - deeplabv3_resnet50:rgb
+    - segformer_mit_b3:rgb
+  p0_references:
+    - deeplabv3_resnet50:rgb
+    - segformer_mit_b3:rgb
+
+execution:
+  conda_environment: nia
+  direct_python_module: core222_extension_v2.src.runner
+  launch_manifest: core222_extension_v2/contracts/launch_manifest.json
+  operator_commands_directory: core222_extension_v2/operator_commands
+  operator_commands_scientific_source: false
+  gpu_is_scientific_coordinate: false
+  foreground_and_nohup_required: true
+  gpu_assignment_order_concurrency_owned_by_user: true
+  automatic_gpu_scheduling: false
+  resume: false
+  warm_start: false
+  append_only_attempts: true

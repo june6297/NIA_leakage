@@ -1,0 +1,115 @@
+{
+  "approval_basis": "2026-08-24 user explicitly approved an independent Core222 extension v2 after the v1 implementation failure; v1 checkpoints are not reused",
+  "assets": {
+    "pretrained_spec_path": "core222_extension_v2/pretrained_assets.json",
+    "pretrained_spec_sha256": "c785d10b074afa24988a3ab60ac27fff0825676dcd5a1f4d6d5eb2e15a6d6d2e",
+    "pretrained_spec_size_bytes": 2065,
+    "upstream_binding_path": "protocol/upstream_binding.json",
+    "upstream_binding_sha256": "94787b5a4dfff06c2a3d85e205e9e6e951a6e110a50040a9c365bf58b16ddc58",
+    "upstream_binding_size_bytes": 6552,
+    "upstream_frozen_spec_path": "leakage_72/frozen_assets.json",
+    "upstream_frozen_spec_sha256": "e89656eb02a226623a03c732a1d475288e0f9f01eaceae4969bbe253eea6cc3f",
+    "upstream_frozen_spec_size_bytes": 5194
+  },
+  "cpu_evidence": {
+    "path": "core222_extension_v2/evidence/cpu_contract_smoke.json",
+    "payload_canonical_sha256": "ecc44b41667751237b3f37823c4e03cbfc3330c45a0d7dc02e7f049760f2ef31",
+    "sha256": "3f782e53cf0493c25ea40d73b4427aa9eb199f1558b022d6ca86eb455175b5db",
+    "size_bytes": 6414
+  },
+  "created_at": "2026-08-24T08:11:38+00:00",
+  "cuda_evidence": {
+    "path": "core222_extension_v2/evidence/cuda_contract_and_efficiency.json",
+    "payload_canonical_sha256": "a263b04000f6e938cc5570ace32a017745c659f94ba649301a53013bdedf17ea",
+    "sha256": "5412d9ce28272d8ea516b5d529d6b21a207704c346b5b02403d19f6b8130a8c3",
+    "size_bytes": 11881
+  },
+  "gate": "CORE222_EXTENSION_V2_G",
+  "identity_inventory": {
+    "core_total": 222,
+    "cross_suite_overlap": 0,
+    "execution_identity_sha256": "6da20ee16b6b4570b27422f8efda63d2fc5bed7e2c9b9ec68f2e72fe5c45da6e",
+    "extension_by_block": {
+      "p0": 6,
+      "p1t_matched": 24,
+      "p1t_natural": 60,
+      "p2_second_family": 36,
+      "p2s": 24
+    },
+    "extension_count": 150,
+    "protected_identity_basis": "source_declaration_only_no_result_tree_access",
+    "protected_minimal72_source_inventory_count": 72,
+    "scientific_identity_sha256": "9a30c741c75964e36d2e4b079be37c6815137dc91906ce7f8327be44bbd38d4f",
+    "suite_namespace": "core222_extension150_v2"
+  },
+  "launch_manifest": {
+    "gpu_is_scientific_coordinate": false,
+    "identity_count": 150,
+    "operator_schedule_is_scientific_source": false,
+    "path": "core222_extension_v2/contracts/launch_manifest.json",
+    "rows_canonical_sha256": "7e60c9b071e5a8824dd83a5cc5b191c3131e0bd18c9b4727e0bd6931d48b6b05",
+    "sha256": "b94bc4c631f3d5a132f98097e8540c1ec913bc982c40f8ca59c21b708c54c9ba",
+    "size_bytes": 148695
+  },
+  "operations": {
+    "corpus_inference_performed": false,
+    "gate_preparation_scientific_training_performed": false,
+    "gpu_assignment_order_concurrency": "user_managed_for_future_training",
+    "minimal72_results_modified_deleted_aggregated_or_viewed": false,
+    "operator_commands_scientific_source": false,
+    "synthetic_cuda_optimizer_step_required": true
+  },
+  "pytest_evidence": {
+    "errors": 0,
+    "failures": 0,
+    "path": "core222_extension_v2/evidence/pytest_junit.xml",
+    "sha256": "78aad4291ba6c9ff9331d925794db4d2392bb1cc12e10581dae4df48d901c0ba",
+    "size_bytes": 6446,
+    "skipped": 0,
+    "status": "PASS",
+    "tests": 37
+  },
+  "recipe": {
+    "combined_canonical_sha256": "bbd9509792c966746f87159398522aa275bef1ec064d23f40e5e03a0d0bf986b",
+    "optimizer_updates": 2000,
+    "path": "core222_extension_v2/configs/common.yaml",
+    "sha256": "edb9ebd9b9cb994b83c83d2a5baa9162e6012d839a65e85b240b2080b13e5bcf",
+    "size_bytes": 3488
+  },
+  "schema_version": "2.0",
+  "scientific_closure": {
+    "SESOI": "none_no_equivalence_claim",
+    "fresh_v2_extension_runs_required": 150,
+    "matrix": "protected minimal72 source inventory plus isolated extension150",
+    "p0_references": [
+      "deeplabv3_resnet50:rgb",
+      "segformer_mit_b3:rgb"
+    ],
+    "p0_thresholded_frame_endpoint_analysis_eligible": false,
+    "p2s_conditions": [
+      "deeplabv3_resnet50:rgb",
+      "segformer_mit_b3:rgb"
+    ],
+    "scientific_matrix_changed_from_v1": false,
+    "second_family": "segformer_mit_b3",
+    "second_family_interpretation": "architecture_pretraining_bundle_not_pure_architecture_effect",
+    "suite_namespace": "core222_extension150_v2",
+    "v1_checkpoint_resume_warm_start_or_output_mixing": false
+  },
+  "selector_inventory": {
+    "catalog_sha256": "7ce70420515cbffdb82d35891d39742452e83097647cffd09f22630e0504807f",
+    "selector_count": 50,
+    "semantic_sha256": "6b65c4d274f5015c03a5221c156712165c7cf62a1c25a210dcafddbfe55f8535"
+  },
+  "source_snapshot": {
+    "archive_path": "core222_extension_v2/evidence/source_snapshot_v2.tar",
+    "archive_sha256": "a7406f5e4e0d3a2d2a94ea7531cd25f448f2bbf8951ef276822e0534d481320c",
+    "archive_size_bytes": 1013760,
+    "manifest_path": "core222_extension_v2/evidence/source_snapshot_manifest.json",
+    "manifest_sha256": "333fded2ec42759b80866a35aa433e61d166070db111b5677f269cf121b9295b",
+    "manifest_size_bytes": 20890,
+    "member_count": 109,
+    "members_canonical_sha256": "a772c5e7c55ae23ad7cc1faf39c15cdc847bedd6979247a5b92c422acc668e0b"
+  },
+  "status": "PASS"
+}

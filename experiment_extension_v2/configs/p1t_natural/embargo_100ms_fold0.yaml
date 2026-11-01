@@ -1,0 +1,9 @@
+block: p1t_natural
+protocol: p1t
+pool: natural
+model_family: deeplabv3_resnet50
+input_mode: rgb
+condition: embargo_100ms
+fold: 0
+fold_scope: outer4
+
