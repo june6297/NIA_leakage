@@ -64,7 +64,7 @@ In the natural-pool sensitivity analysis, where the training set shrinks when fr
 
 <p align="center"><img src="figures/fig3_replication.png" width="900" alt="Contrasts across budgets and models"></p>
 
-The 10,000-update and two-architecture suites (108 runs) were planned after the 2,000-update results and frozen before their own results. Absolute scores rose with the longer budget (A: 30.42 → 37.60), but the pattern held: excluding the held-out group lowered the score in every setting, whereas the confidence interval of the ±1 s embargo contrast included zero in every setting.
+The 10,000-update and two-architecture suites (108 runs) were planned after the 2,000-update results and frozen before their own results. Absolute scores rose with the longer budget (A: 30.42 → 37.60), although these suites also ran on a different software environment (see Reproducing), so the change is descriptive. The pattern held: excluding the held-out group lowered the score in every setting, whereas the confidence interval of the ±1 s embargo contrast included zero in every setting.
 
 ### Corrected evaluation on unseen work groups (P2)
 
@@ -95,7 +95,7 @@ Each suite's `configs/`, `contracts/`, and `decisions/` hold the frozen run iden
 ## Reproducing
 
 - **Data.** Not included. Download the training and validation allocations from AI-Hub; use is subject to the AI-Hub terms.
-- **Environment.** Python 3.10 with `requirements.txt` (runs used PyTorch 2.9.1+cu128 on NVIDIA H100 PCIe GPUs).
+- **Environment.** Python 3.10 with `requirements.txt`, on NVIDIA H100 PCIe GPUs. The 222 Core222 runs used PyTorch 2.9.1+cu128 and torchvision 0.24.1. The 108 follow-up runs used PyTorch 2.5.1+cu121 and torchvision 0.20.1.
 - **Frozen inputs.** The runners read the files in `upstream/` from `upstream_root` in `leakage_72/frozen_assets.json`, which records the original workspace path. Place `upstream/` there or update that field; every file is verified against its pinned hash. Pretrained weights (torchvision ResNet-50, Hugging Face SegFormer) are downloaded separately and also hash-checked.
 - **Directory name.** The extension suite was executed as `core222_extension_v2` and its code still uses that name. Create a link before running it: `ln -s experiment_extension_v2 core222_extension_v2`.
 
