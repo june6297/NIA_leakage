@@ -1,0 +1,13 @@
+set,partition,quantity,n_W,n_W_zero,min,q25,median,q75,max,total
+P1T_10k,development,reference_negative_frames,12,0,400.0,571.0,727.5,796.5,1412.0,8710.0
+P1T_10k,development,reference_positive_frames,12,0,1.0,226.0,329.0,438.75,1112.0,4153.0
+P1T_10k,evaluation,reference_negative_frames,48,0,23.0,62.0,82.5,113.75,171.0,4240.0
+P1T_10k,evaluation,reference_positive_frames,48,3,0.0,5.75,43.5,55.5,127.0,1820.0
+P1T_2k_matched,development,reference_negative_frames,12,0,400.0,571.0,727.5,796.5,1412.0,8710.0
+P1T_2k_matched,development,reference_positive_frames,12,0,1.0,226.0,329.0,438.75,1112.0,4153.0
+P1T_2k_matched,evaluation,reference_negative_frames,48,0,23.0,62.0,82.5,113.75,171.0,4240.0
+P1T_2k_matched,evaluation,reference_positive_frames,48,3,0.0,5.75,43.5,55.5,127.0,1820.0
+P2,development,reference_negative_frames,12,0,400.0,571.0,727.5,796.5,1412.0,8710.0
+P2,development,reference_positive_frames,12,0,1.0,226.0,329.0,438.75,1112.0,4153.0
+P2,evaluation,reference_negative_frames,48,0,197.0,577.5,733.0,1047.75,1651.0,38919.0
+P2,evaluation,reference_positive_frames,48,1,0.0,71.5,417.0,520.25,1087.0,16723.0

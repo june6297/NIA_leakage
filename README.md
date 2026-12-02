@@ -16,7 +16,6 @@ The public download contains 68,844 exact-timestamp RGB–thermal pair candidate
 
 ## Study design
 
-<p align="center"><img src="figures/fig1_exposure_design.png" width="900" alt="Training exposure conditions around held-out test frames"></p>
 
 **Populations.** Twelve work groups (six process-design cells) are permanently reserved for development. The remaining 48 groups (24 cells) form the confirmatory population, split into four folds of 12 held-out groups and trained with seeds 17, 29, and 41.
 
@@ -42,7 +41,6 @@ The public download contains 68,844 exact-timestamp RGB–thermal pair candidate
 
 ### Split dependence (P1T matched, DeepLabV3-ResNet50, 2,000 updates)
 
-<p align="center"><img src="figures/fig2_exposure_profile.png" width="640" alt="Score difference between adjacent exposure and each condition"></p>
 
 | Condition | W-macro abnormal IoU, % (95% CI) |
 |---|---|
@@ -62,13 +60,11 @@ In the natural-pool sensitivity analysis, where the training set shrinks when fr
 
 ### Replication across training budget and architecture
 
-<p align="center"><img src="figures/fig3_replication.png" width="900" alt="Contrasts across budgets and models"></p>
 
 The 10,000-update and two-architecture suites (108 runs) were planned after the 2,000-update results and frozen before their own results. Absolute scores rose with the longer budget (A: 30.42 → 37.60), although these suites also ran on a different software environment (see Reproducing), so the change is descriptive. The pattern held: excluding the held-out group lowered the score in every setting, whereas the confidence interval of the ±1 s embargo contrast included zero in every setting.
 
 ### Corrected evaluation on unseen work groups (P2)
 
-<p align="center"><img src="figures/fig4_context_inputs.png" width="640" alt="Increment of context inputs over RGB on unseen work groups"></p>
 
 | Model bundle | RGB | RGB + META5 | RGB + global IR |
 |---|---|---|---|
@@ -86,17 +82,25 @@ W-macro abnormal IoU, %. The two bundles differ in both architecture and pretrai
 | `core222_analysis/` | Official aggregate of the 72-run suite and joint tables for all 222 runs |
 | `icce_2027/long_budget_36/`, `icce_2027/model_extension_72/` | Follow-ups: DeepLab at 10,000 updates (36 runs); SegFormer-B0 and U-Net-ResNet50 at 10,000 updates (72 runs) |
 | `icce_2027/*_analysis_*/`, `icce_2027/evidence/` | Integrity audits, estimates, and re-aggregation of the follow-ups |
-| `upstream/` | 23 frozen inputs (frame manifests, folds, matched pools, label, metadata, and evaluation contracts), each SHA-256-pinned in `leakage_72/frozen_assets.json` |
+| `upstream/` | Frozen inputs at the work-group level (roles, design cells, twins, P2 and P2S folds, matched-pool sizes) and the label, metadata, and evaluation contracts. Frame-level manifests and P1T slot lists are not included because they list file identifiers of the AI-Hub release; every frozen input, included or not, is SHA-256-pinned in `leakage_72/frozen_assets.json` |
 | `04_PAPER_DESIGN.md` | Study design specification (Korean) |
-| `figures/` | Figures in this README |
+| `IEEE Access/analysis/` | Journal extension: post hoc analyses (frame-level alarms, process-condition summaries, global-pooled IoU, FLOPs and latency) with integrity audit and input hashes; recording-structure and slot-composition summaries |
+| `IEEE Access/01_POSTHOC_ANALYSIS_PLAN.md` | Written plan of the post hoc analyses (Korean), SHA-256-pinned, with its change log |
+| `IEEE Access/figures/make_figures.py` | Script that regenerates the journal figures from the stored outputs |
+| `icce_2027/v3/evidence/consumed_exposure_*` | Reconstruction of the frames processed by every 2,000-update P1T run |
 
 Each suite's `configs/`, `contracts/`, and `decisions/` hold the frozen run identities and the pre-result freeze records; `experiment_extension_v2/ANALYSIS_LOCK.md` and the follow-up `PROTOCOL.md` files fix the analysis order before results.
+
+## Versions
+
+- Tag `icce2027`: code, frozen inputs, and results as used for the ICCE 2027 conference paper.
+- `main`: adds the post hoc analyses, their written plan, and the figure script of the extended journal version (`IEEE Access/`). The training runs and results are unchanged. The journal version calls the group-exclusion condition X, written W in this README.
 
 ## Reproducing
 
 - **Data.** Not included. Download the training and validation allocations from AI-Hub; use is subject to the AI-Hub terms.
 - **Environment.** Python 3.10 with `requirements.txt`, on NVIDIA H100 PCIe GPUs. The 222 Core222 runs used PyTorch 2.9.1+cu128 and torchvision 0.24.1. The 108 follow-up runs used PyTorch 2.5.1+cu121 and torchvision 0.20.1.
-- **Frozen inputs.** The runners read the files in `upstream/` from `upstream_root` in `leakage_72/frozen_assets.json`, which records the original workspace path. Place `upstream/` there or update that field; every file is verified against its pinned hash. Pretrained weights (torchvision ResNet-50, Hugging Face SegFormer) are downloaded separately and also hash-checked.
+- **Frozen inputs.** The runners read the files in `upstream/` from `upstream_root` in `leakage_72/frozen_assets.json`, which records the original workspace path. Place `upstream/` there or update that field. The frame-level manifests (frame keys, timestamps, label-derived support, and P1T common bases and slots) are available from the authors to users of the AI-Hub data; every file is verified against its pinned hash before use, so received files can be checked against those used here. Pretrained weights (torchvision ResNet-50, Hugging Face SegFormer) are downloaded separately and also hash-checked.
 - **Directory name.** The extension suite was executed as `core222_extension_v2` and its code still uses that name. Create a link before running it: `ln -s experiment_extension_v2 core222_extension_v2`.
 
 ## Scope
@@ -109,4 +113,7 @@ Each suite's `configs/`, `contracts/`, and `decisions/` hold the frozen run iden
 ## Related repositories
 
 - **NIA_v0** — journal paper comparing six RGB / thermal / metadata configurations under the earlier frame-level split.
-- **NIA_v1** — follow-up method study under the corrected, leakage-safe protocol (in progress).
+
+## License
+
+The code is released under the MIT License (see `LICENSE`). The frame manifests and other files derived from the AI-Hub dataset are provided only to reproduce this study and remain subject to the AI-Hub terms of use; no image or annotation file of the dataset is included.

@@ -1,0 +1,163 @@
+{
+  "plan": "IEEE Access/01_POSTHOC_ANALYSIS_PLAN.md",
+  "plan_sha256": "f8fd4e105e4716b924c313073d65f3a5148967e51e0796a834a468becccd430f",
+  "generated_utc": "2026-12-02T04:16:37+00:00",
+  "python": "3.10.19",
+  "numpy": "2.1.2",
+  "checks": {
+    "c1_run_counts": {
+      "pass": true,
+      "enumerated": 330,
+      "present": 330,
+      "per_block": {
+        "p1t_matched_2k_core": 36,
+        "p1t_matched_2k_ext": 24,
+        "p1t_natural_2k": 60,
+        "p2_deeplab_2k": 36,
+        "p2_segformer_b3_2k": 36,
+        "p2s_2k": 24,
+        "p0_2k": 6,
+        "p1t_matched_10k_deeplab": 36,
+        "p1t_matched_10k_segformer_b0": 36,
+        "p1t_matched_10k_unet": 36
+      },
+      "unexpected_complete_runs": []
+    },
+    "c1_complete_marker": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c1_single_attempt": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c2_file_present": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c2_hash_match": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c2_listed_in_output_sha256": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c3_threshold_contract": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c4_eval_decision_rule": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c4_eval_threshold_equals_json": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c4_validation_decision_rule": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c5_validation_w_is_development": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c6_evaluation_frame_internal": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c6_evaluation_recount": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c6_evaluation_w_equals_lineage_test": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c6_validation_frame_internal": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c6_validation_recount": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c8_development_w_not_trained": {
+      "pass": true,
+      "runs_checked": 330,
+      "runs_failed": 0,
+      "failures": {}
+    },
+    "c7_same_evaluation_frames": {
+      "pass": true,
+      "families": {
+        "P0|all60": "identical",
+        "P1T|fold0": "identical",
+        "P1T|fold1": "identical",
+        "P1T|fold2": "identical",
+        "P1T|fold3": "identical",
+        "P2|fold0": "identical",
+        "P2|fold1": "identical",
+        "P2|fold2": "identical",
+        "P2|fold3": "identical",
+        "P2S|fold0": "identical",
+        "P2S|fold1": "identical",
+        "P2S|fold2": "identical",
+        "P2S|fold3": "identical"
+      },
+      "runs_per_family": {
+        "P0|all60": 6,
+        "P1T|fold0": 57,
+        "P1T|fold1": 57,
+        "P1T|fold2": 57,
+        "P1T|fold3": 57,
+        "P2|fold0": 18,
+        "P2|fold1": 18,
+        "P2|fold2": 18,
+        "P2|fold3": 18,
+        "P2S|fold0": 6,
+        "P2S|fold1": 6,
+        "P2S|fold2": 6,
+        "P2S|fold3": 6
+      }
+    }
+  },
+  "supplementary_sanity": {
+    "P2_and_P2S_same_frames_over_folds": true,
+    "X_P2_P2S_test_w_absent_from_training": true,
+    "X_P2_P2S_violations": [],
+    "P0_threshold_is_0.5_all_runs": true
+  },
+  "all_pass": true
+}

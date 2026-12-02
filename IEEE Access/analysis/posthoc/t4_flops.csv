@@ -1,0 +1,9 @@
+model_bundle,input,parameters,flops_flopcounter,gflops_flopcounter,flops_conv_linear_only,non_conv_linear_share,flops_by_operator
+DeepLabV3-ResNet50,rgb,39634243,383344869376,383.3,383344869376,0.0,"{""aten.convolution"": 383344869376}"
+DeepLabV3-ResNet50,rgb_meta5,40180931,383345954048,383.3,383345954048,0.0,"{""aten.addmm"": 1084672, ""aten.convolution"": 383344869376}"
+DeepLabV3-ResNet50,rgb_global_ir,40171987,383589228544,383.6,383589228544,0.0,"{""aten.addmm"": 1056768, ""aten.convolution"": 383588171776}"
+SegFormer-MiT-B3,rgb,47224771,183113318400,183.1,166893158400,0.0886,"{""aten.addmm"": 39228211200, ""aten.bmm"": 16220160000, ""aten.convolution"": 100021862400, ""aten.mm"": 27643084800}"
+SegFormer-MiT-B3,rgb_meta5,47441219,183113747712,183.1,166893587712,0.0886,"{""aten.addmm"": 39228640512, ""aten.bmm"": 16220160000, ""aten.convolution"": 100021862400, ""aten.mm"": 27643084800}"
+SegFormer-MiT-B3,rgb_global_ir,47432275,183357022208,183.4,167136862208,0.0885,"{""aten.addmm"": 39228612608, ""aten.bmm"": 16220160000, ""aten.convolution"": 100265164800, ""aten.mm"": 27643084800}"
+SegFormer-B0,rgb,3714915,18632908800,18.6,15775948800,0.1533,"{""aten.addmm"": 2383872000, ""aten.bmm"": 2856960000, ""aten.convolution"": 11347353600, ""aten.mm"": 2044723200}"
+U-Net-ResNet50,rgb,32521395,99857203200,99.9,99857203200,0.0,"{""aten.convolution"": 99857203200}"

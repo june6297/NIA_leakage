@@ -5,9 +5,9 @@
 /*
 !/.gitignore
 !/README.md
+!/LICENSE
 !/requirements.txt
 !/04_PAPER_DESIGN.md
-!/figures/
 !/upstream/
 
 # 72-run confirmatory suite (P1T matched A/E1000/W, P2 DeepLab inputs)
@@ -75,3 +75,36 @@ __pycache__/
 *.log
 *.out
 .DS_Store
+
+# Journal extension (IEEE Access): post hoc analyses, their written plan, and the figure script.
+# Manuscript drafts, review notes, figures, references, the supplement, and the Korean search
+# record stay out.
+!/IEEE Access/
+/IEEE Access/*
+!/IEEE Access/01_POSTHOC_ANALYSIS_PLAN.md
+!/IEEE Access/analysis/
+!/IEEE Access/figures/
+/IEEE Access/figures/*
+!/IEEE Access/figures/make_figures.py
+
+# Reconstructed P1T training sequences (cited in the journal version)
+!/icce_2027/v3/
+/icce_2027/v3/*
+!/icce_2027/v3/evidence/
+/icce_2027/v3/evidence/*
+!/icce_2027/v3/evidence/consumed_exposure_*
+/icce_2027/v3/evidence/consumed_exposure_README.md
+
+# Frame-level manifests derived from the AI Hub release are not published (available on
+# request to users of the AI Hub data); their SHA-256 digests stay pinned in
+# leakage_72/frozen_assets.json.
+/upstream/manifests/g1_files.csv.gz
+/upstream/manifests/g1_pairs.csv.gz
+/upstream/manifests/g2_pair_targets.csv.gz
+/upstream/manifests/g3_pair_metadata.csv.gz
+/upstream/manifests/v2_c2_frame_support.csv.gz
+/upstream/manifests/v2_c2_p1t_candidates.csv.gz
+/upstream/manifests/v2_c3_common_base.csv.gz
+/upstream/manifests/v2_c3_exposure_slots.csv.gz
+/upstream/artifacts/audit/v2_c2_output_sha256.csv
+/upstream/artifacts/audit/v2_c3_output_sha256.csv

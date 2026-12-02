@@ -1,0 +1,36 @@
+{
+ "W_date_groups": 81,
+ "W_date_span_s": {
+  "median": 515.649,
+  "p25": 424.903,
+  "p75": 615.263,
+  "min": 3.269,
+  "max": 1588.041
+ },
+ "frames_per_W_date": {
+  "median": 877.0,
+  "min": 4,
+  "max": 1896
+ },
+ "proxy_segments_total": 804,
+ "proxy_segments_per_W_date_median": 9.0,
+ "proxy_segment_span_s": {
+  "median": 9.9505,
+  "p75": 32.262,
+  "max": 188.758
+ },
+ "validation_frames_in_segments_with_training_frames": 0.9982666666666666,
+ "validation_frames": 7500,
+ "matched_slots_vs_evaluation_bursts": {
+  "adjacent": {
+   "slot_frames_replicate0": 16964,
+   "share_in_burst_with_evaluation_frame": 0.9827281301579817,
+   "share_on_date_with_evaluation_frame": 0.9998821032775289
+  },
+  "embargo_1000ms": {
+   "slot_frames_replicate0": 16964,
+   "share_in_burst_with_evaluation_frame": 0.9549045036547984,
+   "share_on_date_with_evaluation_frame": 0.9997642065550578
+  }
+ }
+}

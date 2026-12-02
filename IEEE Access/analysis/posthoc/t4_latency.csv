@@ -1,0 +1,9 @@
+model_bundle,input,parameters,latency_p50_ms,latency_p95_ms,latency_mean_ms,throughput_fps,peak_VRAM_bytes,device,precision,measurement_scope,evidence_source
+DeepLabV3-ResNet50,rgb,39634243,6.997095,16.459598,8.414051,118.848811,327153152,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,ieee_access_posthoc_A4_single_session
+DeepLabV3-ResNet50,rgb_meta5,40180931,8.233551,18.894114,10.711686,93.355989,361744896,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,ieee_access_posthoc_A4_single_session
+DeepLabV3-ResNet50,rgb_global_ir,40171987,8.616228,26.976493,12.438999,80.392321,365771776,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,ieee_access_posthoc_A4_single_session
+SegFormer-MiT-B3,rgb,47224771,32.5285,74.256725,39.125692,25.558653,1103291392,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,ieee_access_posthoc_A4_single_session
+SegFormer-MiT-B3,rgb_meta5,47441219,27.077041,58.68668,33.859905,29.533456,1105902592,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,ieee_access_posthoc_A4_single_session
+SegFormer-MiT-B3,rgb_global_ir,47432275,30.821238,77.216842,39.908737,25.05717,1107881472,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,ieee_access_posthoc_A4_single_session
+SegFormer-B0,rgb,3714915,8.677529,22.744967,10.95436,91.287849,326241792,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,ieee_access_posthoc_A4_single_session
+U-Net-ResNet50,rgb,32521395,8.257282,23.480607,10.704936,93.414847,375096320,NVIDIA H100 PCIe,bfloat16,synthetic_batch1_model_forward,ieee_access_posthoc_A4_single_session

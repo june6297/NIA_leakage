@@ -1,0 +1,113 @@
+{
+  "plan": "IEEE Access/01_POSTHOC_ANALYSIS_PLAN.md",
+  "plan_sha256": "f8fd4e105e4716b924c313073d65f3a5148967e51e0796a834a468becccd430f",
+  "generated_utc": "2026-12-02T04:17:02+00:00",
+  "convention": "FLOPs = 2 x multiply-accumulates; FlopCounterMode counts convolution, mm/addmm/bmm and attention; elementwise, normalisation, softmax and interpolation are excluded.",
+  "input": {
+    "shape": [
+      1,
+      3,
+      480,
+      640
+    ],
+    "dtype": "float32",
+    "device": "cpu",
+    "values": "zeros",
+    "metadata_dimension_meta5": 13,
+    "pretrained": false
+  },
+  "environment": {
+    "python": "3.10.19",
+    "torch": "2.5.1+cu121",
+    "torch_build_cuda": "12.1",
+    "cudnn": 90100,
+    "torchvision": "0.20.1+cu121",
+    "transformers": "5.1.0",
+    "numpy": "2.1.2",
+    "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.35"
+  },
+  "script": "IEEE Access/analysis/posthoc/t4_efficiency.py",
+  "script_sha256": "7b1e21586bb13e557f0848deb35940c2b67c7ce4c9b49011f51366690823ad99",
+  "rows": [
+    {
+      "model_bundle": "DeepLabV3-ResNet50",
+      "input": "rgb",
+      "parameters": 39634243,
+      "flops_flopcounter": 383344869376,
+      "gflops_flopcounter": 383.3,
+      "flops_conv_linear_only": 383344869376,
+      "non_conv_linear_share": 0.0,
+      "flops_by_operator": "{\"aten.convolution\": 383344869376}"
+    },
+    {
+      "model_bundle": "DeepLabV3-ResNet50",
+      "input": "rgb_meta5",
+      "parameters": 40180931,
+      "flops_flopcounter": 383345954048,
+      "gflops_flopcounter": 383.3,
+      "flops_conv_linear_only": 383345954048,
+      "non_conv_linear_share": 0.0,
+      "flops_by_operator": "{\"aten.addmm\": 1084672, \"aten.convolution\": 383344869376}"
+    },
+    {
+      "model_bundle": "DeepLabV3-ResNet50",
+      "input": "rgb_global_ir",
+      "parameters": 40171987,
+      "flops_flopcounter": 383589228544,
+      "gflops_flopcounter": 383.6,
+      "flops_conv_linear_only": 383589228544,
+      "non_conv_linear_share": 0.0,
+      "flops_by_operator": "{\"aten.addmm\": 1056768, \"aten.convolution\": 383588171776}"
+    },
+    {
+      "model_bundle": "SegFormer-MiT-B3",
+      "input": "rgb",
+      "parameters": 47224771,
+      "flops_flopcounter": 183113318400,
+      "gflops_flopcounter": 183.1,
+      "flops_conv_linear_only": 166893158400,
+      "non_conv_linear_share": 0.0886,
+      "flops_by_operator": "{\"aten.addmm\": 39228211200, \"aten.bmm\": 16220160000, \"aten.convolution\": 100021862400, \"aten.mm\": 27643084800}"
+    },
+    {
+      "model_bundle": "SegFormer-MiT-B3",
+      "input": "rgb_meta5",
+      "parameters": 47441219,
+      "flops_flopcounter": 183113747712,
+      "gflops_flopcounter": 183.1,
+      "flops_conv_linear_only": 166893587712,
+      "non_conv_linear_share": 0.0886,
+      "flops_by_operator": "{\"aten.addmm\": 39228640512, \"aten.bmm\": 16220160000, \"aten.convolution\": 100021862400, \"aten.mm\": 27643084800}"
+    },
+    {
+      "model_bundle": "SegFormer-MiT-B3",
+      "input": "rgb_global_ir",
+      "parameters": 47432275,
+      "flops_flopcounter": 183357022208,
+      "gflops_flopcounter": 183.4,
+      "flops_conv_linear_only": 167136862208,
+      "non_conv_linear_share": 0.0885,
+      "flops_by_operator": "{\"aten.addmm\": 39228612608, \"aten.bmm\": 16220160000, \"aten.convolution\": 100265164800, \"aten.mm\": 27643084800}"
+    },
+    {
+      "model_bundle": "SegFormer-B0",
+      "input": "rgb",
+      "parameters": 3714915,
+      "flops_flopcounter": 18632908800,
+      "gflops_flopcounter": 18.6,
+      "flops_conv_linear_only": 15775948800,
+      "non_conv_linear_share": 0.1533,
+      "flops_by_operator": "{\"aten.addmm\": 2383872000, \"aten.bmm\": 2856960000, \"aten.convolution\": 11347353600, \"aten.mm\": 2044723200}"
+    },
+    {
+      "model_bundle": "U-Net-ResNet50",
+      "input": "rgb",
+      "parameters": 32521395,
+      "flops_flopcounter": 99857203200,
+      "gflops_flopcounter": 99.9,
+      "flops_conv_linear_only": 99857203200,
+      "non_conv_linear_share": 0.0,
+      "flops_by_operator": "{\"aten.convolution\": 99857203200}"
+    }
+  ]
+}

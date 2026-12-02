@@ -1,0 +1,89 @@
+{
+  "plan": "IEEE Access/01_POSTHOC_ANALYSIS_PLAN.md",
+  "plan_sha256": "f8fd4e105e4716b924c313073d65f3a5148967e51e0796a834a468becccd430f",
+  "plan_sha256_verified": true,
+  "plan_sha256_recorded_in_outline": true,
+  "script": "IEEE Access/analysis/posthoc/posthoc_analysis.py",
+  "script_sha256": "0e6bc69a2f096e0e1d3d887532f64492024104bb0c0c3655d1138d215b8568fa",
+  "bootstrap_source": "leakage_72/src/statistics.py",
+  "bootstrap_source_sha256": "2e786d28077011aa97ccc7aed60736d8579af946c17259e5eae923a39ee0bb2f",
+  "integrity_audit_sha256": "4af7e1c09be7e847e77da1043f73c01ccf01ae28e10aadb125db912a110f7a4e",
+  "input_sha256_csv_sha256": "4816d22840dd9a3a9ef1811b08aebb82361cb9258ff162a41acc22cb5ce1eb40",
+  "input_files_audited": 1980,
+  "files_read_in_this_stage_reverified_against_input_sha256_csv": true,
+  "label_inputs_sha256": {
+    "upstream/manifests/v2_confirmatory_work_groups.csv": "71f702f248bdbfafbaa33cd75c7a4088da5b7e9a710cf1207c6c21a02be96f53",
+    "upstream/manifests/v2_c2_reference_positive.csv": "ff6e6256cb61c25fbfc19be5607321ce7b47a4ea12840ae335e915ab4f368860",
+    "upstream/manifests/v2_development_work_groups.csv": "2f00666fc43740cb4d895acd23011ed54c9b51c2f99d47dce6f35490e39938a7",
+    "upstream/configs/metadata_contract.yaml": "2be32e1744dcc4bf558eab9dd7bbe1b4560eae41ccf027e391781de982ee45bc"
+  },
+  "reproduction_reference": {
+    "icce_2027/evidence/reaggregation_output.txt": "5f08e65ea0dd7212771e3b415c79d5b1434af6c0ce73f997a56c9adea502d03b"
+  },
+  "bootstrap": {
+    "resamples": 10000,
+    "random_seed": 20261201,
+    "interval": "percentile 2.5/97.5"
+  },
+  "implementation_notes": [
+    "FAR W-macro uses the plan 3.2 W set (>=1 reference-negative frame, reference-zero W included); frame_alarm_reference_zero_W.csv additionally lists reference-zero W one by one without averaging them.",
+    "Development W are the validation monitor of every fold, so within-W averaging for development-W rates uses all 12 runs (4 folds x 3 seeds) of one model x arm before the W-macro over the 12 development W.",
+    "PR-AUC does not depend on the decision rule; it is reported once, on R1 rows.",
+    "Every bootstrap interval calls leakage_72.src.statistics.w_cluster_bootstrap with a fresh numpy default_rng(20261201) and W sorted by work_id, so contrasts on the same W set share resamples.",
+    "CSV values are unrounded; plan 2 rounding (per-1000 rates 1 decimal, percentages 2 decimals) is applied when tables are generated. IoU values are in percent; PR-AUC is a fraction.",
+    "Quartiles (q25, q75) use numpy linear interpolation.",
+    "R1 frame FP/FN are recomputed from per_frame scores at the stored threshold and must equal the stored per_w counts; R2 uses per_frame predicted_abnormal_frame."
+  ],
+  "a3_reproduction_check": {
+    "A": {
+      "reference_global_pct": 38.12,
+      "recomputed_global_pct": 38.119837625821845,
+      "reference_w_macro_pct": 30.424,
+      "recomputed_w_macro_pct": 30.424047239789758,
+      "match_2dp": true
+    },
+    "E1000": {
+      "reference_global_pct": 38.129000000000005,
+      "recomputed_global_pct": 38.129099012734585,
+      "reference_w_macro_pct": 30.403999999999996,
+      "recomputed_w_macro_pct": 30.404292328277485,
+      "match_2dp": true
+    },
+    "X": {
+      "reference_global_pct": 36.543,
+      "recomputed_global_pct": 36.5431149996059,
+      "reference_w_macro_pct": 28.377000000000002,
+      "recomputed_w_macro_pct": 28.377386148810523,
+      "match_2dp": true
+    }
+  },
+  "a3_gap_ranges_pp": {
+    "2k_core": {
+      "min_gap_pp": 6.803202633605803,
+      "max_gap_pp": 10.765462270180684,
+      "cells": 20
+    },
+    "10k": {
+      "min_gap_pp": 7.121989786239737,
+      "max_gap_pp": 12.021098979785847,
+      "cells": 9
+    }
+  },
+  "software": {
+    "python": "3.10.19",
+    "numpy": "2.1.2",
+    "platform": "Linux-6.8.0-110-generic-x86_64-with-glibc2.35"
+  },
+  "generated_utc": "2026-12-02T04:16:47+00:00",
+  "outputs_sha256": {
+    "frame_alarm_per_W.csv": "6ba69e5333e12c8679183f12fa04fa42e189f5f0fdb8aa7d403baf392ab3d2a6",
+    "frame_alarm_estimates.csv": "0b698701bd07bdfb901b27a0a9b4f136c06e59e7e627f0d4405679441074f69e",
+    "frame_alarm_contrasts.csv": "03009136b2bd6f486821202bcec60c403c3f97a0cc9a9dc03636a0aab4d8bb8c",
+    "frame_alarm_thresholds.csv": "f117b894bc7d3a45b84d0e1eeb023f60b57ec55ec678117cf81a7e33d36e7d8b",
+    "frame_alarm_reference_zero_W.csv": "a6381f4d237c7a2d33031f54a213df3036f45bfc239156b40423dc9c2c5aaa6a",
+    "frame_alarm_denominators.csv": "f43ecde5045a2ed2eca30c40f7e45d6d7c19eb84d17bc077fe5dbca9cb81439f",
+    "subgroup_per_W.csv": "81ea2a6d0cb0e397676a15eb58786bba75b9ae2e5a8e791a735e616ab779b3ba",
+    "subgroup_summary.csv": "a902747b037f841ae53eff58431ef4abfe61bbc189299588e3882c06ee4c543d",
+    "global_pooled.csv": "4e9d698dbb45bd4be8dd175f089fcecdf67c6494acf699043b0296c0b71e3fca"
+  }
+}
