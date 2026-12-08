@@ -32,6 +32,7 @@ import matplotlib
 
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
+import matplotlib.transforms  # noqa: E402
 from matplotlib.lines import Line2D  # noqa: E402
 from matplotlib.patches import ConnectionPatch, FancyBboxPatch, Rectangle  # noqa: E402
 
@@ -721,6 +722,11 @@ def fig6() -> list[Path]:
                   ("P2", "rgb_global_ir", "P2, RGB + IR"), ("P2S", "rgb", "P2S, RGB"), ("P0", "rgb", "P0, RGB")]
     fig, (ax_a, ax_b) = plt.subplots(2, 1, figsize=(SINGLE, 4.0),
                                      gridspec_kw={"height_ratios": [1.65, 1.0], "hspace": 0.55})
+    # Keep tick labels, Holm p values, and panel titles inside one column: the axes leave room for
+    # the longest panel-(b) tick label on the left and the p values on the right, and the titles
+    # start at the figure's left edge instead of the axes' left edge.
+    fig.subplots_adjust(left=0.37, right=0.87)
+    title_at_edge = lambda ax: matplotlib.transforms.blended_transform_factory(fig.transFigure, ax.transAxes)
     y, ticks, labels = 0.0, [], []
     heads = []
     for bundle, name, _, _ in models:
@@ -746,7 +752,8 @@ def fig6() -> list[Path]:
     ax_a.set_ylim(y - 0.3, -0.6)
     ax_a.set_xlabel("W-macro abnormal IoU (%)")
     light_grid(ax_a, "x")
-    ax_a.set_title("(a) Level, 95% W-bootstrap interval (P0: 56 W, others: 47 W)", loc="left")
+    ax_a.text(0.005, 1.03, "(a) Level, 95% W-bootstrap interval (P0: 56 W, others: 47 W)",
+              transform=title_at_edge(ax_a), ha="left", va="bottom", fontsize=8, color=INK)
 
     y, ticks, labels = 0.0, [], []
     for bundle, name, cohort, holm_key in models:
@@ -771,7 +778,8 @@ def fig6() -> list[Path]:
     ax_b.set_ylim(y - 0.6, -0.6)
     ax_b.set_xlabel("Paired difference in W-macro abnormal IoU (pp)")
     light_grid(ax_b, "x")
-    ax_b.set_title("(b) Context increments in P2, 47 W, joint Holm over four tests", loc="left")
+    ax_b.text(0.005, 1.06, "(b) Context increments in P2, 47 W, joint Holm over four tests",
+              transform=title_at_edge(ax_b), ha="left", va="bottom", fontsize=8, color=INK)
     return save(fig, "fig6_p2_context")
 
 
